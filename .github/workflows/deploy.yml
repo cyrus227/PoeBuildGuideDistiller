@@ -1,0 +1,66 @@
+name: Validate & Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # Daily 04:00 UTC price refresh & rebuild (zero git noise)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate schemas and builds
+        run: python scripts/validate_builds.py
+
+      - name: Fetch poe.ninja economy prices (optional until M3)
+        run: |
+          if [ -f scripts/fetch_prices.py ]; then
+            python scripts/fetch_prices.py --out /tmp/prices.json || true
+          fi
+
+      - name: Assemble _dist
+        run: |
+          if [ -f /tmp/prices.json ]; then
+            python scripts/build_dist.py --prices-file /tmp/prices.json
+          else
+            python scripts/build_dist.py
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _dist
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
