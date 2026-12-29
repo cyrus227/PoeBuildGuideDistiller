@@ -45,7 +45,7 @@
         <button type="button" id="import-progress">匯入進度</button>
         <input type="file" id="import-file" accept="application/json,.json" hidden>
       </span>
-      <button type="button" id="pob-import" disabled title="PoB2 匯入將於 M3 提供">PoB2 匯入 (M3)</button>
+      <button type="button" id="pob-import">PoB2 匯入</button>
     </div>
     <div id="banners"></div>
     <div id="detail-status" class="state state-loading" role="status">載入中…</div>
@@ -60,6 +60,23 @@
     <input id="search-input" type="search" placeholder="搜尋流派／實體" aria-label="搜尋流派或實體">
     <div id="search-results"></div>
     <button type="button" id="search-close">關閉（Esc）</button>
+  </div>
+</div>
+<div id="pob-modal" class="pob-modal" hidden role="dialog" aria-modal="true" aria-label="PoB2 匯入">
+  <div class="pob-box">
+    <h2>PoB2 匯入</h2>
+    <p class="muted">貼上 Export Code，或選擇／拖放 .xml／.build 檔。僅在本機解析對照，不上傳、不儲存。</p>
+    <textarea id="pob-input" rows="6" placeholder="PoB2 Export Code 或 XML" aria-label="PoB2 Export Code 或 XML"></textarea>
+    <div id="pob-dropzone" class="pob-dropzone">
+      <label>選擇檔案 <input type="file" id="pob-file" accept=".xml,.build,.txt"></label>
+      <span class="muted">或拖放至此</span>
+    </div>
+    <div id="pob-error" class="banner banner-archived" role="alert" hidden></div>
+    <div class="pob-actions">
+      <button type="button" id="pob-parse">解析並對照</button>
+      <button type="button" id="pob-clear">清除匯入</button>
+      <button type="button" id="pob-close">關閉（Esc）</button>
+    </div>
   </div>
 </div>
 <script type="module" src="./app.js"></script>
