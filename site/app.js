@@ -14,6 +14,7 @@ import {
 import {
   decodePobCode, parsePobXml, comparePobWithBuild,
 } from "./pob-parser.js";
+import { computeTreeDiff, mountTreeCanvas } from "./tree-canvas.js";
 
 // ---- Pure view helpers (exported for Node tests) ----
 
@@ -615,7 +616,13 @@ function renderGear(build, state) {
     tablePanel("裝備", ["部位", "階段", "物品", "價格", "交易"], gearRows));
 }
 
+// Previous canvas mount; destroyed on every re-render so its observers and
+// listeners do not leak across pane rebuilds.
+let treeCanvasHandle = null;
+
 function renderTree(build, state) {
+  treeCanvasHandle?.destroy();
+  treeCanvasHandle = null;
   const pane = document.getElementById("pane-tree");
   const tree = build.tree ?? {};
   const treePanel = el("div", "panel");
@@ -645,7 +652,26 @@ function renderTree(build, state) {
     ? tree.ascendancy_order.join(" → ") : "?");
   fact("Anoint", tree.anoint ? renderRichText(tree.anoint, state.entityIndex) : "?");
   treePanel.append(facts);
-  treePanel.append(el("div", "muted", "互動式天賦樹畫布將於 M3 提供。"));
+  const buildNodes = (Array.isArray(tree.nodes) ? tree.nodes : [])
+    .filter((id) => Number.isInteger(id));
+  const userNodes = state.pob?.parsed?.treeNodes ?? null;
+  const treeNodeCount = state.treeData?.nodes != null
+    && typeof state.treeData.nodes === "object"
+    ? Object.keys(state.treeData.nodes).length : 0;
+  if (treeNodeCount > 0) {
+    const mountPoint = el("div");
+    treePanel.append(mountPoint);
+    treeCanvasHandle = mountTreeCanvas(mountPoint, {
+      treeData: state.treeData, buildNodes, userNodes,
+    });
+  } else {
+    treePanel.append(el("div", "muted", "尚未載入天賦樹座標檔 data/tree.json；可透過 scripts/build_tree_json.py 匯入 MIT PoB2 樹資料。"));
+    if (userNodes != null) {
+      const { counts } = computeTreeDiff(buildNodes, userNodes);
+      treePanel.append(el("div", "tree-legend",
+        `已點 ${counts.matched} · 漏點 ${counts.missing} · 多點 ${counts.extra}`));
+    }
+  }
 
   const levelingRows = (build.leveling ?? []).map((item) => [
     item.range ?? "?", renderRichText(item.note ?? "?", state.entityIndex)]);
@@ -742,7 +768,7 @@ async function initDetail() {
   // state.pob stays in memory only: never persisted to localStorage/export.
   const state = {
     budget: "all", variant: null, entityIndex: null, prices: null,
-    pob: null, clearPob: null,
+    pob: null, clearPob: null, treeData: null,
   };
   let rawBuild = null;
   let meta = {};
@@ -975,7 +1001,10 @@ async function initDetail() {
     catalog = await loadCatalogData();
     meta = catalog.meta;
     state.entityIndex = catalog.entityIndex;
-    state.prices = await fetchJsonOrNull("./data/prices.json");
+    [state.prices, state.treeData] = await Promise.all([
+      fetchJsonOrNull("./data/prices.json"),
+      fetchJsonOrNull("./data/tree.json"),
+    ]);
     const entry = catalog.buildsIndex.find((item) => item?.slug === slug);
     rawBuild = catalog.fullBuilds.find((build) => build?.slug === slug) ?? null;
     if (entry == null || rawBuild == null) {
