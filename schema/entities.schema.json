@@ -1,0 +1,75 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^(unique|base|skill_gem|support_gem|lineage_gem|rune|soul_core|keystone|notable|ascendancy|anoint):[a-z0-9][a-z0-9-]*$"
+      },
+      "name": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "name_zh": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "unique",
+          "base",
+          "skill_gem",
+          "support_gem",
+          "lineage_gem",
+          "rune",
+          "soul_core",
+          "keystone",
+          "notable",
+          "ascendancy",
+          "anoint"
+        ]
+      },
+      "poe2db_slug": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_'%()-]*$"
+      },
+      "icon": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^icons/.+\\.(webp|png|jpg|jpeg|svg)$"
+      },
+      "poe_ninja_name": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "pob_node_id": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "name_zh",
+      "kind",
+      "poe2db_slug",
+      "icon",
+      "poe_ninja_name",
+      "pob_node_id"
+    ]
+  }
+}

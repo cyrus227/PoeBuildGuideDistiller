@@ -1,0 +1,1304 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "class": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "ascendancy": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "league": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "patch": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "verified_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "price_snapshot_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "grade": {
+          "type": "string",
+          "enum": [
+            "proven",
+            "inferred",
+            "paper"
+          ]
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^https?://\\S+$"
+          }
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "grade",
+        "links",
+        "note"
+      ]
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "scores": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "survival": {
+              "type": "number"
+            },
+            "feel": {
+              "type": "number"
+            },
+            "growth": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "value",
+            "survival",
+            "feel",
+            "growth"
+          ]
+        },
+        "weights": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "number"
+            },
+            "survival": {
+              "type": "number"
+            },
+            "feel": {
+              "type": "number"
+            },
+            "growth": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "value",
+            "survival",
+            "feel",
+            "growth"
+          ]
+        },
+        "summary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rejected": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "reason"
+            ]
+          }
+        }
+      },
+      "required": [
+        "scores",
+        "weights",
+        "summary",
+        "rejected"
+      ]
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "guide": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://\\S+$"
+        },
+        "pob": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://\\S+$"
+        },
+        "poe_ninja_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://\\S+$"
+        },
+        "source_file": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^sources/.+"
+        },
+        "source_format": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "pob_xml",
+            "pob_code",
+            "build_file",
+            null
+          ]
+        }
+      },
+      "required": [
+        "guide",
+        "pob",
+        "poe_ninja_url",
+        "source_file",
+        "source_format"
+      ]
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "config": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dps": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "source",
+                "ninja",
+                "manual_pob",
+                "inferred",
+                null
+              ]
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            }
+          },
+          "required": [
+            "value",
+            "source",
+            "date"
+          ]
+        },
+        "ehp": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "source": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "source",
+                "ninja",
+                "manual_pob",
+                "inferred",
+                null
+              ]
+            },
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            }
+          },
+          "required": [
+            "value",
+            "source",
+            "date"
+          ]
+        },
+        "max_hit": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "phys": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "elemental": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "chaos": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "phys",
+            "elemental",
+            "chaos"
+          ]
+        },
+        "life": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "es": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "res": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fire": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "cold": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "lightning": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "chaos": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "fire",
+            "cold",
+            "lightning",
+            "chaos"
+          ]
+        },
+        "bottlenecks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unverified": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "config",
+        "dps",
+        "ehp",
+        "max_hit",
+        "life",
+        "es",
+        "res",
+        "bottlenecks",
+        "unverified"
+      ]
+    },
+    "defense_floor": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "res_min": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "chaos_min": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "life_min": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "res_min",
+        "chaos_min",
+        "life_min"
+      ]
+    },
+    "buttons": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mapping": {
+          "type": "integer"
+        },
+        "boss": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "mapping",
+        "boss"
+      ]
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+          },
+          "gem": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "role": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "supports": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "gem": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "priority": {
+                  "type": "integer"
+                },
+                "alt": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "required": [
+                "gem",
+                "priority",
+                "alt"
+              ]
+            }
+          },
+          "spirit": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "gem",
+          "role",
+          "supports",
+          "spirit"
+        ]
+      }
+    },
+    "gear": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+          },
+          "slot": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "budget",
+              "mid",
+              "endgame"
+            ]
+          },
+          "item": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "mods": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "price": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "value",
+              "currency",
+              "date"
+            ],
+            "properties": {
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[a-z][a-z_]*$"
+              },
+              "date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              }
+            }
+          },
+          "trade_query": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "required": [
+              "league",
+              "category",
+              "rarity",
+              "stats",
+              "weighted_sum",
+              "max_price",
+              "generated_date"
+            ],
+            "properties": {
+              "league": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-z][a-z0-9_.]*$"
+              },
+              "rarity": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "unique",
+                  "rare",
+                  null
+                ]
+              },
+              "stats": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "stat_id": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "min": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "max": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "stat_id",
+                    "min",
+                    "max"
+                  ]
+                }
+              },
+              "weighted_sum": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "min",
+                  "terms"
+                ],
+                "properties": {
+                  "min": {
+                    "type": "number"
+                  },
+                  "terms": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "stat_id": {
+                          "type": "string",
+                          "pattern": "\\S"
+                        },
+                        "weight": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "stat_id",
+                        "weight"
+                      ]
+                    }
+                  }
+                }
+              },
+              "max_price": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "value",
+                  "currency"
+                ],
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "currency": {
+                    "type": "string",
+                    "pattern": "^[a-z][a-z_]*$"
+                  }
+                }
+              },
+              "generated_date": {
+                "type": "string",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              }
+            }
+          },
+          "trade_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "trade_filters": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "slot",
+          "stage",
+          "item",
+          "mods",
+          "price",
+          "trade_query",
+          "trade_url",
+          "trade_filters"
+        ]
+      }
+    },
+    "tree": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "ascendancy_order": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "anoint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "keystones": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pob_tree_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://\\S+$"
+        },
+        "tree_image": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9/_.-]*\\.(webp|png|jpg|jpeg|svg)$"
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "ascendancy_order",
+        "anoint",
+        "keystones",
+        "pob_tree_url",
+        "tree_image",
+        "nodes"
+      ]
+    },
+    "leveling": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+          },
+          "range": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "range",
+          "note"
+        ]
+      }
+    },
+    "playstyle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "rotation": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "avoid_mods": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pitfalls": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "rotation",
+        "avoid_mods",
+        "pitfalls"
+      ]
+    },
+    "source_audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "adopted": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "creator": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "why": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "creator",
+              "why"
+            ]
+          }
+        },
+        "rejected": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "creator": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "why": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "creator",
+              "why"
+            ]
+          }
+        }
+      },
+      "required": [
+        "adopted",
+        "rejected"
+      ]
+    },
+    "checklist": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+          },
+          "label": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "budget",
+              "mid",
+              "endgame"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "stage"
+        ]
+      }
+    },
+    "variants": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "buttons": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "mapping": {
+                "type": "integer"
+              },
+              "boss": {
+                "type": "integer"
+              }
+            }
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+                },
+                "gem": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "role": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "supports": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "gem": {
+                        "type": "string",
+                        "pattern": "\\S"
+                      },
+                      "priority": {
+                        "type": "integer"
+                      },
+                      "alt": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "gem",
+                      "priority",
+                      "alt"
+                    ]
+                  }
+                },
+                "spirit": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "_remove": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "gear": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+                },
+                "slot": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "stage": {
+                  "type": "string",
+                  "enum": [
+                    "budget",
+                    "mid",
+                    "endgame"
+                  ]
+                },
+                "item": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "mods": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "price": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "additionalProperties": false,
+                  "required": [
+                    "value",
+                    "currency",
+                    "date"
+                  ],
+                  "properties": {
+                    "value": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "currency": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z_]*$"
+                    },
+                    "date": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                    }
+                  }
+                },
+                "trade_query": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "additionalProperties": false,
+                  "required": [
+                    "league",
+                    "category",
+                    "rarity",
+                    "stats",
+                    "weighted_sum",
+                    "max_price",
+                    "generated_date"
+                  ],
+                  "properties": {
+                    "league": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "category": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "pattern": "^[a-z][a-z0-9_.]*$"
+                    },
+                    "rarity": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "enum": [
+                        "unique",
+                        "rare",
+                        null
+                      ]
+                    },
+                    "stats": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "stat_id": {
+                            "type": "string",
+                            "pattern": "\\S"
+                          },
+                          "min": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          },
+                          "max": {
+                            "type": [
+                              "number",
+                              "null"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "stat_id",
+                          "min",
+                          "max"
+                        ]
+                      }
+                    },
+                    "weighted_sum": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "additionalProperties": false,
+                      "required": [
+                        "min",
+                        "terms"
+                      ],
+                      "properties": {
+                        "min": {
+                          "type": "number"
+                        },
+                        "terms": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                              "stat_id": {
+                                "type": "string",
+                                "pattern": "\\S"
+                              },
+                              "weight": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "stat_id",
+                              "weight"
+                            ]
+                          }
+                        }
+                      }
+                    },
+                    "max_price": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "additionalProperties": false,
+                      "required": [
+                        "value",
+                        "currency"
+                      ],
+                      "properties": {
+                        "value": {
+                          "type": "number"
+                        },
+                        "currency": {
+                          "type": "string",
+                          "pattern": "^[a-z][a-z_]*$"
+                        }
+                      }
+                    },
+                    "generated_date": {
+                      "type": "string",
+                      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+                    }
+                  }
+                },
+                "trade_url": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "trade_filters": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "_remove": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "leveling": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+                },
+                "range": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "note": {
+                  "type": "string"
+                },
+                "_remove": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          },
+          "checklist": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^(budget|mid|endgame)-[a-z][a-z0-9]*-[a-z0-9][a-z0-9-]*$"
+                },
+                "label": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "stage": {
+                  "type": "string",
+                  "enum": [
+                    "budget",
+                    "mid",
+                    "endgame"
+                  ]
+                },
+                "_remove": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "changelog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "date",
+          "note"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "slug",
+    "title",
+    "class",
+    "ascendancy",
+    "league",
+    "patch",
+    "verified_date",
+    "price_snapshot_date",
+    "evidence",
+    "decision",
+    "links",
+    "audit",
+    "defense_floor",
+    "buttons",
+    "skills",
+    "gear",
+    "tree",
+    "leveling",
+    "playstyle",
+    "source_audit",
+    "checklist",
+    "variants",
+    "changelog"
+  ]
+}
