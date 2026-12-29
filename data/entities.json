@@ -1,1 +1,672 @@
-[]
+[
+  {
+    "id": "ascendancy:spirit-walker",
+    "name": "Spirit Walker",
+    "name_zh": null,
+    "kind": "ascendancy",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:tame-beast",
+    "name": "Tame Beast",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Tame_Beast",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:wolf-pack",
+    "name": "Wolf Pack",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Wolf_Pack",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:wild-protector",
+    "name": "Wild Protector",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Wild_Protector",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:pain-offering",
+    "name": "Pain Offering",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Pain_Offering",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:snipers-mark",
+    "name": "Sniper's Mark",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:despair",
+    "name": "Despair",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Despair",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:intimidate",
+    "name": "Intimidate",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Intimidate",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:wind-dancer",
+    "name": "Wind Dancer",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Wind_Dancer",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:skeletal-cleric",
+    "name": "Skeletal Cleric",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": "Skeletal_Cleric",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:twister",
+    "name": "Twister",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:whirling-slash",
+    "name": "Whirling Slash",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:barrage",
+    "name": "Barrage",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:primal-bounty",
+    "name": "Primal Bounty",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:feeding-frenzy-ii",
+    "name": "Feeding Frenzy II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:hulking-minions",
+    "name": "Hulking Minions",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:supercritical",
+    "name": "Supercritical",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:rage-iii",
+    "name": "Rage III",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:rapid-attacks-ii",
+    "name": "Rapid Attacks II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:heavy-swing",
+    "name": "Heavy Swing",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:heft",
+    "name": "Heft",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:loyalty",
+    "name": "Loyalty",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:withering-touch",
+    "name": "Withering Touch",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:chaos-attunement",
+    "name": "Chaos Attunement",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:corrosion",
+    "name": "Corrosion",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:meat-shield-ii",
+    "name": "Meat Shield II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:danse-macabre",
+    "name": "Danse Macabre",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:prolonged-duration-ii",
+    "name": "Prolonged Duration II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:magnified-area-ii",
+    "name": "Magnified Area II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:cooldown-recovery-ii",
+    "name": "Cooldown Recovery II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:charged-mark",
+    "name": "Charged Mark",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:mark-for-death-ii",
+    "name": "Mark for Death II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:eternal-mark",
+    "name": "Eternal Mark",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:heightened-curse",
+    "name": "Heightened Curse",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:hex-bloom",
+    "name": "Hex Bloom",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:chaos-mastery",
+    "name": "Chaos Mastery",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:efficiency-ii",
+    "name": "Efficiency II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:maim",
+    "name": "Maim",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:blinding-potency",
+    "name": "Blinding Potency",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:knockback",
+    "name": "Knockback",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:last-gasp",
+    "name": "Last Gasp",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:elemental-army",
+    "name": "Elemental Army",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:minion-mastery",
+    "name": "Minion Mastery",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "lineage_gem:romiras-requital",
+    "name": "Romira's Requital",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:trenchtimbre",
+    "name": "Trenchtimbre",
+    "name_zh": "壕溝之音",
+    "kind": "unique",
+    "poe2db_slug": "Trenchtimbre",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:chainsting",
+    "name": "Chainsting",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:goldrim",
+    "name": "Goldrim",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:wake-of-destruction",
+    "name": "Wake of Destruction",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:riptide",
+    "name": "Riptide",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "base:shrine-sceptre",
+    "name": "Shrine Sceptre",
+    "name_zh": null,
+    "kind": "base",
+    "poe2db_slug": "Shrine_Sceptre",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "rune:greater-rune-of-leadership",
+    "name": "Greater Rune of Leadership",
+    "name_zh": null,
+    "kind": "rune",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "rune:primate-idol",
+    "name": "Primate Idol",
+    "name_zh": null,
+    "kind": "rune",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "rune:hawk-idol",
+    "name": "Hawk Idol",
+    "name_zh": null,
+    "kind": "rune",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "rune:idol-of-egrin",
+    "name": "Idol of Egrin",
+    "name_zh": null,
+    "kind": "rune",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "rune:cadigans-epiphany",
+    "name": "Cadigan's Epiphany",
+    "name_zh": null,
+    "kind": "rune",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:the-natural-order",
+    "name": "The Natural Order",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:idolatry",
+    "name": "Idolatry",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:wild-protector",
+    "name": "Wild Protector",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:the-morrigans-balance",
+    "name": "The Mórrigan's Balance",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:the-mhachas-gift",
+    "name": "The Mhacha's Gift",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:captivating-companionship",
+    "name": "Captivating Companionship",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:easy-going",
+    "name": "Easy Going",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:the-wild-cat",
+    "name": "The Wild Cat",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:staunch-deflection",
+    "name": "Staunch Deflection",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:enhanced-reflexes",
+    "name": "Enhanced Reflexes",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "keystone:trusted-kinship",
+    "name": "Trusted Kinship",
+    "name_zh": null,
+    "kind": "keystone",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "anoint:vile-mending",
+    "name": "Vile Mending",
+    "name_zh": null,
+    "kind": "anoint",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  }
+]

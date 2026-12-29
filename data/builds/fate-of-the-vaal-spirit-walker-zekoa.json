@@ -1,0 +1,781 @@
+{
+  "schema_version": 1,
+  "slug": "spirit-walker-zekoa",
+  "title": "Spirit Walker Zekoa",
+  "class": "Huntress",
+  "ascendancy": "[[Spirit Walker]]",
+  "league": "Fate of the Vaal",
+  "patch": "0.4.0",
+  "verified_date": "2026-12-29",
+  "price_snapshot_date": "2026-12-29",
+  "evidence": {
+    "grade": "inferred",
+    "links": [
+      "https://www.poebuilds.net/builds/huntress/primal-colossus",
+      "https://ninthskygames.com/en/poe2/guides/primal-colossus-spirit-walker",
+      "https://poebuilds.app/builds/minion-army-spirit-walker/"
+    ],
+    "note": "T15 實玩片（2026-12-20）＋預算分級；來源標示 1.0，與 meta 0.4.0 不符待重驗；無 PoB audit 數字，DPS/EHP/max hit 未驗證"
+  },
+  "decision": {
+    "scores": {
+      "value": 4,
+      "survival": 5,
+      "feel": 5,
+      "growth": 3
+    },
+    "weights": {
+      "value": 25,
+      "survival": 30,
+      "feel": 30,
+      "growth": 15
+    },
+    "summary": [
+      "[[Tame Beast]] 抓 Zekoa 主輸出，本體站後上 buff",
+      "清圖 7/10、Boss 10/10、生存 10/10（作者評分）",
+      "必備 unique 僅 [[Trenchtimbre]]；預算低階圖 2／中階 5／高階 10 Divine（作者估價）",
+      "閃避＋Deflection＋約 2500 Life＋全抗 75（含 Chaos）"
+    ],
+    "rejected": [
+      {
+        "name": "Idol Stacker Spirit Walker",
+        "reason": "約 100 Divine 起，超預算"
+      },
+      {
+        "name": "Twister Spirit Walker（終局）",
+        "reason": "來源 tier 表列 RIP；僅作練等"
+      },
+      {
+        "name": "Minion Army CI 版",
+        "reason": "後期轉 CI/ES，非 Zekoa 主軸"
+      }
+    ]
+  },
+  "links": {
+    "guide": "https://www.poebuilds.net/builds/huntress/primal-colossus",
+    "pob": null,
+    "poe_ninja_url": null,
+    "source_file": null,
+    "source_format": null
+  },
+  "audit": {
+    "config": [
+      "T15 實玩片 2026-12-20",
+      "來源標示 1.0／Conquerors of Wraeclast",
+      "無 PoB audit；數字為來源約值",
+      "Evasion 約 27000"
+    ],
+    "dps": {
+      "value": null,
+      "source": null,
+      "date": null
+    },
+    "ehp": {
+      "value": null,
+      "source": null,
+      "date": null
+    },
+    "max_hit": {
+      "phys": null,
+      "elemental": null,
+      "chaos": null
+    },
+    "life": 2500,
+    "es": null,
+    "res": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": 75
+    },
+    "bottlenecks": [
+      "清圖速度一般（7/10）",
+      "須先抓到好 Zekoa",
+      "[[notable:Idolatry]] 非 idol 增幅每件 -4% 元素抗"
+    ],
+    "unverified": [
+      "DPS／EHP／max hit",
+      "Spirit 總量與各技能 Spirit 成本",
+      "來源版本（1.0）與 meta（0.4.0）不符",
+      "Trade2 stat_id 未驗證，僅文字條件",
+      "部分 entity poe2db_slug 未驗證"
+    ]
+  },
+  "defense_floor": {
+    "res_min": 75,
+    "chaos_min": 75,
+    "life_min": 2500
+  },
+  "buttons": {
+    "mapping": 0,
+    "boss": 4
+  },
+  "skills": [
+    {
+      "id": "mid-skill-tame-beast",
+      "gem": "[[Tame Beast]]",
+      "role": "主輸出：Zekoa, the Headcrusher",
+      "supports": [
+        {
+          "gem": "[[Feeding Frenzy II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Hulking Minions]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Supercritical]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Rage III]]",
+          "priority": 4,
+          "alt": null
+        },
+        {
+          "gem": "[[Rapid Attacks II]]",
+          "priority": 5,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-wolf-pack",
+      "gem": "[[Wolf Pack]]",
+      "role": "清圖／Wither／破甲／分傷",
+      "supports": [
+        {
+          "gem": "[[Loyalty]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Rapid Attacks II]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Withering Touch]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Chaos Attunement]]",
+          "priority": 4,
+          "alt": null
+        },
+        {
+          "gem": "[[Corrosion]]",
+          "priority": 5,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-wild-protector",
+      "gem": "[[skill_gem:Wild Protector]]",
+      "role": "副輸出／承傷（昇華）",
+      "supports": [
+        {
+          "gem": "[[Hulking Minions]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Feeding Frenzy II]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Romira's Requital]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Meat Shield II]]",
+          "priority": 4,
+          "alt": null
+        },
+        {
+          "gem": "[[Rapid Attacks II]]",
+          "priority": 5,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-pain-offering",
+      "gem": "[[Pain Offering]]",
+      "role": "Boss 爆發 buff",
+      "supports": [
+        {
+          "gem": "[[Danse Macabre]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Prolonged Duration II]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Meat Shield II]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Magnified Area II]]",
+          "priority": 4,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-snipers-mark",
+      "gem": "[[Sniper's Mark]]",
+      "role": "Boss 標記（常駐）",
+      "supports": [
+        {
+          "gem": "[[Cooldown Recovery II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Charged Mark]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Mark for Death II]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Eternal Mark]]",
+          "priority": 4,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-despair",
+      "gem": "[[Despair]]",
+      "role": "Boss 詛咒",
+      "supports": [
+        {
+          "gem": "[[Heightened Curse]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Hex Bloom]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Chaos Mastery]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Prolonged Duration II]]",
+          "priority": 4,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-intimidate",
+      "gem": "[[Intimidate]]",
+      "role": "Boss 增傷／減傷",
+      "supports": [
+        {
+          "gem": "[[Cooldown Recovery II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Magnified Area II]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Efficiency II]]",
+          "priority": 3,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-wind-dancer",
+      "gem": "[[Wind Dancer]]",
+      "role": "閃避（常駐）",
+      "supports": [
+        {
+          "gem": "[[Maim]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Blinding Potency]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Knockback]]",
+          "priority": 3,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-skeletal-cleric",
+      "gem": "[[Skeletal Cleric]]",
+      "role": "召 2 隻供 [[Pain Offering]] 獻祭",
+      "supports": [
+        {
+          "gem": "[[Meat Shield II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Last Gasp]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Elemental Army]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Minion Mastery]]",
+          "priority": 4,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    }
+  ],
+  "gear": [
+    {
+      "id": "budget-gear-weapon",
+      "slot": "weapon",
+      "stage": "budget",
+      "item": "[[Trenchtimbre]]（Runeforged）",
+      "mods": [
+        "+2 to Level of all Minion Skills",
+        "鑲 [[Greater Rune of Leadership]]",
+        "唯一必備 unique"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Trenchtimbre +2 minion levels，Runeforged"
+    },
+    {
+      "id": "budget-gear-sceptre",
+      "slot": "offhand",
+      "stage": "budget",
+      "item": "稀有 [[Shrine Sceptre]]",
+      "mods": [
+        "+3 to Level of all Minion Skills",
+        "Allies in your Presence deal increased Damage",
+        "鑲 [[Primate Idol]]",
+        "隱含 Purity 光環補抗"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Shrine Sceptre +3 minion levels + allies damage"
+    },
+    {
+      "id": "budget-gear-body",
+      "slot": "body_armour",
+      "stage": "budget",
+      "item": "稀有閃避胸甲",
+      "mods": [
+        "Evasion ≥1800",
+        "Life ≥130",
+        "元素抗",
+        "鑲 [[Hawk Idol]]"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Evasion 1800+ / Life 130+ / 元素抗"
+    },
+    {
+      "id": "budget-gear-helmet",
+      "slot": "helmet",
+      "stage": "budget",
+      "item": "稀有閃避頭盔",
+      "mods": [
+        "+2 to Level of all Minion Skills",
+        "Evasion",
+        "元素抗／屬性",
+        "鑲 [[Idol of Egrin]]"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "+2 minion levels / Evasion / 抗性"
+    },
+    {
+      "id": "mid-gear-weapon",
+      "slot": "weapon",
+      "stage": "mid",
+      "item": "[[Trenchtimbre]]（Runeforged，2 孔）",
+      "mods": [
+        "+2 to Level of all Minion Skills",
+        "2 孔各鑲 [[Greater Rune of Leadership]]"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Trenchtimbre 2 sockets +2 minion levels"
+    },
+    {
+      "id": "mid-gear-sceptre",
+      "slot": "offhand",
+      "stage": "mid",
+      "item": "稀有 [[Shrine Sceptre]]",
+      "mods": [
+        "+3 to Level of all Minion Skills",
+        "Allies in your Presence increased Critical Damage Bonus"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Shrine Sceptre +3 minion levels + allies crit damage"
+    },
+    {
+      "id": "mid-gear-amulet",
+      "slot": "amulet",
+      "stage": "mid",
+      "item": "稀有項鍊",
+      "mods": [
+        "+3 to Level of all Minion Skills",
+        "Life",
+        "屬性（目標 72 Str／157 Dex／126 Int）",
+        "塗油 [[Vile Mending]]"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "+3 minion levels / Life / 屬性"
+    },
+    {
+      "id": "mid-gear-gloves",
+      "slot": "gloves",
+      "stage": "mid",
+      "item": "稀有閃避手套",
+      "mods": [
+        "Evasion／Life／元素抗",
+        "Chaos 抗",
+        "鑲 [[Cadigan's Epiphany]] 轉珠寶孔"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Evasion / Life / 全抗含 Chaos"
+    },
+    {
+      "id": "endgame-gear-sceptre",
+      "slot": "offhand",
+      "stage": "endgame",
+      "item": "稀有 [[Shrine Sceptre]]",
+      "mods": [
+        "+4 至 +5 to Level of all Minion Skills",
+        "Allies in your Presence increased Damage／Crit"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Shrine Sceptre +4~5 minion levels"
+    },
+    {
+      "id": "endgame-gear-rings",
+      "slot": "ring",
+      "stage": "endgame",
+      "item": "稀有戒指 ×2",
+      "mods": [
+        "Minion Critical Damage Bonus",
+        "Minion Damage",
+        "Life／Chaos 抗",
+        "Necrotic Catalyst 強化"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "minion crit damage + minion damage / Life / Chaos 抗"
+    },
+    {
+      "id": "endgame-gear-jewels",
+      "slot": "jewel",
+      "stage": "endgame",
+      "item": "稀有珠寶 ×3（+手套 1）",
+      "mods": [
+        "Minion Damage ≥12%",
+        "Minion Critical Damage Bonus ≥24%",
+        "Minion 元素抗"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "minion damage 12%+ / minion crit damage 24%+ / minion res"
+    },
+    {
+      "id": "endgame-gear-boots",
+      "slot": "boots",
+      "stage": "endgame",
+      "item": "稀有閃避鞋",
+      "mods": [
+        "Evasion",
+        "Movement Speed",
+        "Life",
+        "元素＋Chaos 抗"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Evasion / 移速 / Life / 全抗含 Chaos"
+    }
+  ],
+  "tree": {
+    "ascendancy_order": [
+      "[[notable:The Natural Order]]",
+      "[[notable:Idolatry]]",
+      "[[notable:Wild Protector]]",
+      "[[notable:The Mórrigan's Balance]]"
+    ],
+    "anoint": "[[Vile Mending]]",
+    "keystones": [
+      "[[Trusted Kinship]]"
+    ],
+    "pob_tree_url": null,
+    "tree_image": null,
+    "nodes": []
+  },
+  "leveling": [
+    {
+      "id": "budget-level-act1",
+      "range": "1-15",
+      "note": "[[Whirling Slash]] ×3 → [[Barrage]] → [[Twister]]；[[Chainsting]]／[[Goldrim]] 優先"
+    },
+    {
+      "id": "budget-level-act2-3",
+      "range": "16-45",
+      "note": "試煉 4 點先 [[Primal Bounty]]＋[[The Mhacha's Gift]]；16 級 [[Wake of Destruction]]"
+    },
+    {
+      "id": "budget-level-act4-6",
+      "range": "46-64",
+      "note": "同 [[Twister]] 連招；51 級 [[Riptide]]；54/60 級抗性懲罰先補抗"
+    },
+    {
+      "id": "mid-level-transition",
+      "range": "65+ 劇情後",
+      "note": "先點 [[notable:The Natural Order]]，Riverside／Rupture 抓 Zekoa；退 [[Primal Bounty]] 昇華＋重置天賦轉終局"
+    }
+  ],
+  "playstyle": {
+    "rotation": [
+      "清圖：前進即可，Zekoa＋[[Wolf Pack]] 自動清",
+      "Boss：[[Pain Offering]] → [[Despair]] → [[Sniper's Mark]]（掉標重上）",
+      "Pinnacle：主串換 [[Heavy Swing]]＋[[Heft]]，再加 [[Intimidate]]"
+    ],
+    "avoid_mods": [
+      "來源未列禁打詞綴",
+      "全抗未滿 75 勿打高階圖"
+    ],
+    "pitfalls": [
+      "[[Danse Macabre]] 需第 2 隻 [[Skeletal Cleric]]，否則 [[Pain Offering]] 無 buff",
+      "[[notable:Idolatry]]：每件非 idol 增幅 -4% 元素抗，抗性要超標預留",
+      "練等 [[Twister]] 與終局完全不同 build，劇情後重置天賦＋昇華",
+      "Zekoa 在 Riverside／Rupture；好詞綴需稀有詞綴 tablet 反覆刷"
+    ]
+  },
+  "source_audit": {
+    "adopted": [
+      {
+        "creator": "Path of Exile Builds（Primal Colossus／Boss Tamer）",
+        "why": "T15 實玩＋2/5/10 Divine 分級"
+      },
+      {
+        "creator": "9SKY 整理頁",
+        "why": "技能／裝備／練等逐段對照"
+      },
+      {
+        "creator": "helmbreaker（Maxroll Minion Army）",
+        "why": "交叉核對；昇華順序不同未採用"
+      }
+    ],
+    "rejected": [
+      {
+        "creator": "Mattjestic Life（Idol Stacker）",
+        "why": "約 100 Divine 起，超預算"
+      },
+      {
+        "creator": "舊 Loyalty 疊層版",
+        "why": "已修正／削弱，舊 PoB 不可照抄"
+      }
+    ]
+  },
+  "checklist": [
+    {
+      "id": "budget-check-trenchtimbre",
+      "label": "[[Trenchtimbre]] +2 minion levels",
+      "stage": "budget"
+    },
+    {
+      "id": "budget-check-zekoa",
+      "label": "[[notable:The Natural Order]] 後抓 Zekoa（Riverside／Rupture）",
+      "stage": "budget"
+    },
+    {
+      "id": "mid-check-res",
+      "label": "全抗 75×4（含 Chaos，預留 [[notable:Idolatry]] 懲罰）",
+      "stage": "mid"
+    },
+    {
+      "id": "mid-check-clerics",
+      "label": "[[Skeletal Cleric]] 常駐 2 隻",
+      "stage": "mid"
+    },
+    {
+      "id": "mid-check-notables",
+      "label": "[[Captivating Companionship]]／[[Easy Going]]／[[The Wild Cat]]／[[Staunch Deflection]]／[[Enhanced Reflexes]]",
+      "stage": "mid"
+    },
+    {
+      "id": "endgame-check-anoint",
+      "label": "項鍊塗油 [[Vile Mending]]",
+      "stage": "endgame"
+    },
+    {
+      "id": "endgame-check-jewels",
+      "label": "珠寶 minion damage／crit damage 達標",
+      "stage": "endgame"
+    }
+  ],
+  "variants": {
+    "mapping": {
+      "buttons": {
+        "mapping": 0
+      },
+      "skills": [
+        {
+          "id": "mid-skill-intimidate",
+          "_remove": true
+        }
+      ]
+    },
+    "bossing": {
+      "buttons": {
+        "boss": 4
+      },
+      "skills": [
+        {
+          "id": "mid-skill-tame-beast",
+          "gem": "[[Tame Beast]]",
+          "role": "主輸出：Zekoa（Pinnacle 換串）",
+          "supports": [
+            {
+              "gem": "[[Feeding Frenzy II]]",
+              "priority": 1,
+              "alt": null
+            },
+            {
+              "gem": "[[Hulking Minions]]",
+              "priority": 2,
+              "alt": null
+            },
+            {
+              "gem": "[[Supercritical]]",
+              "priority": 3,
+              "alt": null
+            },
+            {
+              "gem": "[[Heavy Swing]]",
+              "priority": 4,
+              "alt": null
+            },
+            {
+              "gem": "[[Heft]]",
+              "priority": 5,
+              "alt": null
+            }
+          ],
+          "spirit": null
+        }
+      ]
+    }
+  },
+  "changelog": [
+    {
+      "date": "2026-12-29",
+      "note": "初版策展：Primal Colossus 來源，版本不符與未驗證項已標示"
+    }
+  ]
+}
