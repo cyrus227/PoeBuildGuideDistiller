@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>流派詳情 — PoE 2 流派攻略</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="detail" class="fs-md">
+<div class="shell">
+  <aside class="rail">
+    <a href="./index.html">← 返回目錄</a>
+    <h1 id="rail-title">載入中…</h1>
+    <div id="rail-meta" class="rail-meta"></div>
+    <nav id="rail-links" class="rail-links" aria-label="外部連結"></nav>
+    <nav class="pane-nav" aria-label="焦點面板">
+      <button type="button" data-pane="overview" aria-pressed="true">① 戰情與檢核</button>
+      <button type="button" data-pane="gear" aria-pressed="false">② 技能與配裝</button>
+      <button type="button" data-pane="tree" aria-pressed="false">③ 天賦與操作</button>
+      <button type="button" data-pane="audit" aria-pressed="false">④ 審計與來源</button>
+    </nav>
+  </aside>
+  <main class="main-pane">
+    <div class="mini-hud">
+      <div id="hud-metrics" class="hud-metrics"></div>
+      <span class="seg" role="group" aria-label="預算階段">
+        <button type="button" data-budget="budget" aria-pressed="false">1</button>
+        <button type="button" data-budget="mid" aria-pressed="false">2</button>
+        <button type="button" data-budget="endgame" aria-pressed="false">3</button>
+        <button type="button" data-budget="all" aria-pressed="true">全部</button>
+      </span>
+      <label>變體
+        <select id="variant-select" aria-label="變體切換">
+          <option value="">Base</option>
+        </select>
+      </label>
+      <span class="seg" role="group" aria-label="字體大小">
+        <button type="button" data-font-tier="fs-sm" aria-label="小字">A-</button>
+        <button type="button" data-font-tier="fs-md" aria-label="中字">A</button>
+        <button type="button" data-font-tier="fs-lg" aria-label="大字">A+</button>
+      </span>
+      <button type="button" id="search-trigger">/ 搜尋</button>
+      <span class="seg">
+        <button type="button" id="export-progress">匯出進度</button>
+        <button type="button" id="import-progress">匯入進度</button>
+        <input type="file" id="import-file" accept="application/json,.json" hidden>
+      </span>
+      <button type="button" id="pob-import" disabled title="PoB2 匯入將於 M3 提供">PoB2 匯入 (M3)</button>
+    </div>
+    <div id="banners"></div>
+    <div id="detail-status" class="state state-loading" role="status">載入中…</div>
+    <section class="pane" data-pane-panel="overview" id="pane-overview"></section>
+    <section class="pane" data-pane-panel="gear" id="pane-gear" hidden></section>
+    <section class="pane" data-pane-panel="tree" id="pane-tree" hidden></section>
+    <section class="pane" data-pane-panel="audit" id="pane-audit" hidden></section>
+  </main>
+</div>
+<div id="search-popover" class="search-popover" hidden role="dialog" aria-modal="true" aria-label="搜尋">
+  <div class="search-box">
+    <input id="search-input" type="search" placeholder="搜尋流派／實體" aria-label="搜尋流派或實體">
+    <div id="search-results"></div>
+    <button type="button" id="search-close">關閉（Esc）</button>
+  </div>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
