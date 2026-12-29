@@ -37,7 +37,7 @@ body.fs-lg { font-size: 16px; }
 }
 a { color: var(--cyan); text-decoration: none; }
 a:hover { text-decoration: underline; }
-button, input, select { font: inherit; color: var(--text); }
+button, input, select, textarea { font: inherit; color: var(--text); }
 button {
   background: var(--surface-2);
   border: 1px solid var(--border);
@@ -55,14 +55,14 @@ button.active, button[aria-pressed="true"] {
   color: var(--gold);
 }
 :focus-visible { outline: 2px solid var(--cyan); outline-offset: 1px; }
-input[type="search"], input[type="text"], select {
+input[type="search"], input[type="text"], select, textarea {
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: 6px;
   padding: 5px 9px;
   min-width: 0;
 }
-input:hover, select:hover { border-color: var(--border-hi); }
+input:hover, select:hover, textarea:hover { border-color: var(--border-hi); }
 [hidden] { display: none !important; }
 .muted { color: var(--text-muted); }
 .dim { color: var(--text-dim); }
@@ -213,6 +213,35 @@ ul.plain li:last-child { border-bottom: none; }
 .search-box input[type="search"] { width: 100%; margin-bottom: 8px; }
 .copy-fallback { overflow-wrap: anywhere; }
 
+/* PoB2 import modal (same overlay pattern as the search popover) */
+.pob-modal {
+  position: fixed; inset: 0; z-index: 20;
+  background: rgba(11, 14, 20, 0.8);
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 48px 12px 12px;
+}
+.pob-box {
+  background: var(--surface); border: 1px solid var(--border-hi);
+  border-radius: 8px; padding: 12px; width: min(640px, 100%);
+  max-height: calc(100vh - 72px); overflow-y: auto;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.pob-box h2 { font-size: 1.05em; margin: 0; }
+.pob-box p { margin: 0; }
+.pob-box textarea { width: 100%; resize: vertical; min-height: 96px; }
+.pob-dropzone {
+  border: 1px dashed var(--border-hi); border-radius: 8px;
+  padding: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  transition: border-color 120ms, background-color 120ms;
+}
+.pob-dropzone.dragover { border-color: var(--cyan); background: var(--surface-2); }
+.pob-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pob-source {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px;
+}
+.panel h3 { font-size: 1em; margin: 12px 0 4px; color: var(--text); }
+.panel h3:first-of-type { margin-top: 4px; }
+
 @media (max-width: 680px) {
   .shell { grid-template-columns: minmax(0, 1fr); }
   .rail {
@@ -230,6 +259,8 @@ ul.plain li:last-child { border-bottom: none; }
   .mini-hud { position: static; }
   .main-pane { padding: 8px 8px 24px; }
   .catalog-wrap { padding: 8px; }
+  .pob-modal { padding: 12px 8px; }
+  .pob-box { max-height: calc(100vh - 24px); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }

@@ -11,6 +11,9 @@ import {
   getChecklistState, toggleChecklistItem, getFontTier, setFontTier,
   getRecentBuilds, recordRecentBuild, exportProgress, importProgress,
 } from "./lib/storage.js";
+import {
+  decodePobCode, parsePobXml, comparePobWithBuild,
+} from "./pob-parser.js";
 
 // ---- Pure view helpers (exported for Node tests) ----
 
@@ -360,13 +363,7 @@ function stageVisible(item, budget) {
   return budget === "all" || item?.stage === budget;
 }
 
-function tablePanel(title, headers, rows) {
-  const panel = el("div", "panel");
-  panel.append(el("h2", null, title));
-  if (rows.length === 0) {
-    panel.append(el("div", "state", "無資料 ?"));
-    return panel;
-  }
+function makeTable(headers, rows) {
   const scroll = el("div", "table-scroll");
   const table = el("table");
   const head = el("tr");
@@ -382,12 +379,69 @@ function tablePanel(title, headers, rows) {
     table.append(tr);
   }
   scroll.append(table);
-  panel.append(scroll);
+  return scroll;
+}
+
+function tablePanel(title, headers, rows) {
+  const panel = el("div", "panel");
+  panel.append(el("h2", null, title));
+  if (rows.length === 0) {
+    panel.append(el("div", "state", "無資料 ?"));
+    return panel;
+  }
+  panel.append(makeTable(headers, rows));
+  return panel;
+}
+
+function flagCell(status) {
+  if (status === "ok") return el("span", "flag-ok", "✓");
+  if (status === "fail") return el("span", "flag-bad", "✗");
+  return el("span", "flag-unknown", "?");
+}
+
+function pobComparisonPanel(comparison) {
+  const panel = el("div", "panel");
+  panel.append(el("h2", null, "PoB2 對照結果"));
+  panel.append(el("h3", null, "裝備逐槽"));
+  panel.append(comparison.gearChecks.length > 0
+    ? makeTable(["部位", "預期", "實際", "狀態"],
+      comparison.gearChecks.map((check) => [
+        check.slot ?? "?", check.expected ?? "?", check.actual ?? "?",
+        flagCell(check.status),
+      ]))
+    : el("div", "state", "無資料 ?"));
+  panel.append(el("h3", null, "技能串法逐組"));
+  panel.append(comparison.skillChecks.length > 0
+    ? makeTable(["技能", "已配", "缺失", "狀態"],
+      comparison.skillChecks.map((check) => [
+        check.expected ?? "?",
+        check.matched.length > 0 ? check.matched.join(" · ") : "—",
+        check.missing.length > 0 ? check.missing.join(" · ") : "—",
+        flagCell(check.status),
+      ]))
+    : el("div", "state", "無資料 ?"));
+  panel.append(el("h3", null, "Config 灌水開關"));
+  if (comparison.configWarnings.length > 0) {
+    const list = el("ul", "plain");
+    for (const warning of comparison.configWarnings) {
+      const li = el("li");
+      li.append(el("span", "flag-warn", "! "),
+        document.createTextNode(warning.label ?? warning.name ?? "?"));
+      list.append(li);
+    }
+    panel.append(list);
+  } else {
+    const row = el("div");
+    row.append(el("span", "flag-ok", "✓ "),
+      document.createTextNode("無灌水開關"));
+    panel.append(row);
+  }
   return panel;
 }
 
 function renderOverview(build, state) {
-  const audit = build.audit ?? {};
+  const pob = state.pob ?? null;
+  const audit = pob != null ? pob.comparison.auditOverride : build.audit ?? {};
   const pane = document.getElementById("pane-overview");
   const kpiPanel = el("div", "panel");
   kpiPanel.append(el("h2", null, "審計指標"));
@@ -400,6 +454,9 @@ function renderOverview(build, state) {
     ["Life", audit.life], ["ES", audit.es],
     ["Fire Res", audit.res?.fire], ["Cold Res", audit.res?.cold],
     ["Lightning Res", audit.res?.lightning], ["Chaos Res", audit.res?.chaos],
+    ...(pob != null
+      ? [["Spirit", audit.spirit], ["Spirit 未保留", audit.spiritUnreserved]]
+      : []),
   ];
   for (const [label, value] of kpis) {
     const kpi = el("div", "kpi");
@@ -408,22 +465,39 @@ function renderOverview(build, state) {
     grid.append(kpi);
   }
   kpiPanel.append(grid);
-  if (Array.isArray(audit.config) && audit.config.length > 0) {
+  if (pob != null) {
+    const parsed = pob.parsed;
+    kpiPanel.append(el("div", "muted",
+      [parsed.className, parsed.ascendancy,
+        parsed.level != null ? `Lv ${parsed.level}` : null]
+        .filter(Boolean).join(" · ") || "?"));
+  } else if (Array.isArray(audit.config) && audit.config.length > 0) {
     kpiPanel.append(el("div", "muted", `設定：${audit.config.join(" · ")}`));
   }
 
   const gapLabels = {
     fire: "Fire Res", cold: "Cold Res", lightning: "Lightning Res",
-    chaos: "Chaos Res", life: "Life",
+    chaos: "Chaos Res", life: "Life", spirit: "Spirit 未保留",
   };
-  const gapRows = evaluateDefenseGaps(audit, build.defense_floor).map((gap) => {
-    const flag = gap.status === "ok" ? ["✓", "flag-ok"]
-      : gap.status === "fail" ? ["✗", "flag-bad"] : ["?", "flag-unknown"];
-    const statusCell = el("span", flag[1], flag[0]);
-    return [gapLabels[gap.key] ?? gap.key,
-      el("span", "num", gap.displayActual),
-      el("span", "num", formatMetric(gap.target)), statusCell];
-  });
+  const gaps = pob != null
+    ? pob.comparison.defenseGaps
+    : evaluateDefenseGaps(audit, build.defense_floor);
+  const gapRows = gaps.map((gap) => [
+    gapLabels[gap.key] ?? gap.key,
+    el("span", "num", gap.displayActual),
+    el("span", "num", formatMetric(gap.target)),
+    flagCell(gap.status),
+  ]);
+  const gapPanel = tablePanel("防禦缺口", ["項目", "現況", "門檻", "狀態"], gapRows);
+  if (pob != null) {
+    const sourceRow = el("div", "pob-source");
+    sourceRow.append(el("span", "badge badge-ok", "來源：已匯入 PoB2"));
+    const clearButton = el("button", null, "清除匯入");
+    clearButton.type = "button";
+    clearButton.addEventListener("click", () => state.clearPob?.());
+    sourceRow.append(clearButton);
+    gapPanel.insertBefore(sourceRow, gapPanel.children[1] ?? null);
+  }
 
   const checklistState = getChecklistState();
   const checklistPanel = el("div", "panel checklist");
@@ -452,7 +526,8 @@ function renderOverview(build, state) {
 
   pane.replaceChildren(
     kpiPanel,
-    tablePanel("防禦缺口", ["項目", "現況", "門檻", "狀態"], gapRows),
+    gapPanel,
+    ...(pob != null ? [pobComparisonPanel(pob.comparison)] : []),
     checklistPanel,
     listPanel("避開地圖詞綴", build.playstyle?.avoid_mods, (mod) => {
       const row = el("span");
@@ -664,7 +739,11 @@ function renderAudit(build, state) {
 async function initDetail() {
   const status = document.getElementById("detail-status");
   const slug = parseBuildSlug(window.location.search);
-  const state = { budget: "all", variant: null, entityIndex: null, prices: null };
+  // state.pob stays in memory only: never persisted to localStorage/export.
+  const state = {
+    budget: "all", variant: null, entityIndex: null, prices: null,
+    pob: null, clearPob: null,
+  };
   let rawBuild = null;
   let meta = {};
 
@@ -682,7 +761,12 @@ async function initDetail() {
       ["PoB ↗", build.links?.pob], ["poe.ninja ↗", build.links?.poe_ninja_url]]) {
       if (isSafeHttpUrl(href)) links.append(safeLink(href, label));
     }
-    const audit = build.audit ?? {};
+    if (state.pob != null) {
+      state.pob.comparison = comparePobWithBuild(
+        state.pob.parsed, build, state.entityIndex);
+    }
+    const audit = state.pob != null
+      ? state.pob.comparison.auditOverride : build.audit ?? {};
     const hud = document.getElementById("hud-metrics");
     hud.replaceChildren();
     const metrics = [
@@ -726,17 +810,18 @@ async function initDetail() {
   for (const button of document.querySelectorAll("[data-budget]")) {
     button.addEventListener("click", () => setBudget(button.dataset.budget));
   }
+  const setPane = (paneName) => {
+    for (const button of document.querySelectorAll("[data-pane]")) {
+      const active = button.dataset.pane === paneName;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    }
+    for (const panel of document.querySelectorAll("[data-pane-panel]")) {
+      panel.hidden = panel.dataset.panePanel !== paneName;
+    }
+  };
   for (const button of document.querySelectorAll("[data-pane]")) {
-    button.addEventListener("click", () => {
-      for (const other of document.querySelectorAll("[data-pane]")) {
-        const active = other === button;
-        other.classList.toggle("active", active);
-        other.setAttribute("aria-pressed", String(active));
-      }
-      for (const panel of document.querySelectorAll("[data-pane-panel]")) {
-        panel.hidden = panel.dataset.panePanel !== button.dataset.pane;
-      }
-    });
+    button.addEventListener("click", () => setPane(button.dataset.pane));
   }
   document.querySelector('[data-pane="overview"]')?.classList.add("active");
   document.getElementById("variant-select").addEventListener("change", (event) => {
@@ -744,6 +829,86 @@ async function initDetail() {
     renderAll();
   });
   wireFontAndProgress(renderAll);
+
+  // PoB2 import modal (in-memory only; raw XML is never persisted)
+  const pobModal = document.getElementById("pob-modal");
+  const pobInput = document.getElementById("pob-input");
+  const pobFile = document.getElementById("pob-file");
+  const pobDropzone = document.getElementById("pob-dropzone");
+  const pobError = document.getElementById("pob-error");
+  const pobImportButton = document.getElementById("pob-import");
+  const showPobError = (message) => {
+    pobError.textContent = message;
+    pobError.hidden = message === "";
+  };
+  const closePobModal = () => {
+    if (pobModal.hidden) return;
+    pobModal.hidden = true;
+    pobImportButton.focus();
+  };
+  const openPobModal = () => {
+    showPobError("");
+    pobModal.hidden = false;
+    pobInput.focus();
+  };
+  const importPobText = async (text) => {
+    if (rawBuild == null) {
+      showPobError("流派尚未載入，請稍候再試。");
+      return;
+    }
+    try {
+      const parsed = parsePobXml(await decodePobCode(text));
+      const build = mergeVariant(rawBuild, state.variant);
+      state.pob = {
+        parsed,
+        comparison: comparePobWithBuild(parsed, build, state.entityIndex),
+      };
+      showPobError("");
+      pobModal.hidden = true;
+      setPane("overview");
+      renderAll();
+    } catch (error) {
+      showPobError(error.message);
+    }
+  };
+  state.clearPob = () => {
+    state.pob = null;
+    pobInput.value = "";
+    showPobError("");
+    renderAll();
+  };
+  pobImportButton.addEventListener("click", openPobModal);
+  document.getElementById("pob-close").addEventListener("click", closePobModal);
+  document.getElementById("pob-clear").addEventListener("click", () => {
+    state.clearPob();
+    pobInput.focus();
+  });
+  document.getElementById("pob-parse").addEventListener("click",
+    () => importPobText(pobInput.value));
+  pobModal.addEventListener("click", (event) => {
+    if (event.target === pobModal) closePobModal();
+  });
+  pobFile.addEventListener("change", async () => {
+    const file = pobFile.files?.[0];
+    pobFile.value = "";
+    if (file) await importPobText(await file.text());
+  });
+  pobDropzone.addEventListener("dragover", (event) => {
+    event.preventDefault();
+    pobDropzone.classList.add("dragover");
+  });
+  pobDropzone.addEventListener("dragleave", () => {
+    pobDropzone.classList.remove("dragover");
+  });
+  pobDropzone.addEventListener("drop", async (event) => {
+    event.preventDefault();
+    pobDropzone.classList.remove("dragover");
+    const file = event.dataTransfer?.files?.[0];
+    if (file) await importPobText(await file.text());
+    else if (event.dataTransfer?.getData("text")) {
+      await importPobText(event.dataTransfer.getData("text"));
+    }
+  });
 
   // Search popover
   const popover = document.getElementById("search-popover");
@@ -785,8 +950,10 @@ async function initDetail() {
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
       closeSearch();
+      closePobModal();
       return;
     }
+    if (!pobModal.hidden) return;
     if (isTypingTarget(event.target)) return;
     if (event.key === "/") {
       event.preventDefault();
