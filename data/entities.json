@@ -557,7 +557,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 39887
   },
   {
     "id": "notable:idolatry",
@@ -567,7 +567,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 56489
   },
   {
     "id": "notable:wild-protector",
@@ -577,7 +577,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 62743
   },
   {
     "id": "notable:the-morrigans-balance",
@@ -587,7 +587,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 765
   },
   {
     "id": "notable:the-mhachas-gift",
@@ -607,7 +607,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 32799
   },
   {
     "id": "notable:easy-going",
@@ -617,7 +617,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 10315
   },
   {
     "id": "notable:the-wild-cat",
@@ -627,7 +627,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 22811
   },
   {
     "id": "notable:staunch-deflection",
@@ -637,7 +637,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 34908
   },
   {
     "id": "notable:enhanced-reflexes",
@@ -647,7 +647,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 51707
   },
   {
     "id": "keystone:trusted-kinship",
@@ -657,7 +657,7 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 41861
   },
   {
     "id": "anoint:vile-mending",
@@ -667,6 +667,6 @@
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 36507
   }
 ]

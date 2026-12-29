@@ -4,10 +4,10 @@
   "title": "Spirit Walker Zekoa",
   "class": "Huntress",
   "ascendancy": "[[Spirit Walker]]",
-  "league": "Fate of the Vaal",
-  "patch": "0.4.0",
-  "verified_date": "2026-12-29",
-  "price_snapshot_date": "2026-12-29",
+  "league": "Conquerors of Wraeclast",
+  "patch": "1.0.0",
+  "verified_date": "2026-12-30",
+  "price_snapshot_date": "2026-12-30",
   "evidence": {
     "grade": "inferred",
     "links": [
@@ -15,7 +15,7 @@
       "https://ninthskygames.com/en/poe2/guides/primal-colossus-spirit-walker",
       "https://poebuilds.app/builds/minion-army-spirit-walker/"
     ],
-    "note": "T15 實玩片（2026-12-20）＋預算分級；來源標示 1.0，與 meta 0.4.0 不符待重驗；無 PoB audit 數字，DPS/EHP/max hit 未驗證"
+    "note": "T15 實玩片（2026-12-20）＋預算分級；對齊 1.0.0／Conquerors of Wraeclast；無 PoB audit 數字，DPS/EHP/max hit 未驗證"
   },
   "decision": {
     "scores": {
@@ -96,7 +96,7 @@
     "unverified": [
       "DPS／EHP／max hit",
       "Spirit 總量與各技能 Spirit 成本",
-      "來源版本（1.0）與 meta（0.4.0）不符",
+      "完整天賦過路節點（目前僅標註核心 Notable／Keystone／昇華節點）",
       "Trade2 stat_id 未驗證，僅文字條件",
       "部分 entity poe2db_slug 未驗證"
     ]
@@ -615,7 +615,18 @@
     ],
     "pob_tree_url": null,
     "tree_image": null,
-    "nodes": []
+    "nodes": [
+      765,
+      10315,
+      22811,
+      32799,
+      34908,
+      39887,
+      41861,
+      51707,
+      56489,
+      62743
+    ]
   },
   "leveling": [
     {
@@ -773,6 +784,10 @@
     }
   },
   "changelog": [
+    {
+      "date": "2026-12-30",
+      "note": "對齊 1.0.0／Conquerors of Wraeclast，補齊 PoB2 1.0 核心天賦節點 ID"
+    },
     {
       "date": "2026-12-29",
       "note": "初版策展：Primal Colossus 來源，版本不符與未驗證項已標示"

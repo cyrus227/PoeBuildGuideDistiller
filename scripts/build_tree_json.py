@@ -50,12 +50,12 @@ def as_int(value):
 
 
 def index_by_id(items):
-    """Accept a dict keyed by id or a list; return {int_id: item}."""
+    """Accept a dict keyed by id or a 1-based Lua-exported list; return {int_id: item}."""
     indexed = {}
     if isinstance(items, dict):
         pairs = items.items()
     elif isinstance(items, list):
-        pairs = enumerate(items)
+        pairs = enumerate(items, start=1)
     else:
         return indexed
     for key, item in pairs:
@@ -78,7 +78,9 @@ def classify_kind(node):
         return "mastery"
     if node.get("isJewelSocket"):
         return "socket"
-    if node.get("classStartIndex") is not None or node.get("isAscendancyStart"):
+    if (node.get("classStartIndex") is not None
+            or node.get("isAscendancyStart")
+            or bool(node.get("classesStart"))):
         return "start"
     if node.get("ascendancyName"):
         return "ascendancy"
@@ -127,7 +129,9 @@ def convert(upstream, patch=None):
 
     nodes = {}
     for key, node in node_items:
-        if not isinstance(node, dict) or node.get("isProxy"):
+        if (not isinstance(node, dict)
+                or node.get("isProxy")
+                or node.get("isOnlyImage")):
             continue
         node_id = as_int(node.get("skill", key))
         if node_id is None:
@@ -144,7 +148,10 @@ def convert(upstream, patch=None):
         if kind == "normal" and name == "" and not stats:
             continue  # empty placeholder node
         out = []
-        for target in node.get("out") or []:
+        raw_targets = list(node.get("out") or [])
+        for conn in node.get("connections") or []:
+            raw_targets.append(conn.get("id") if isinstance(conn, dict) else conn)
+        for target in raw_targets:
             target_id = as_int(target)
             if target_id is not None and target_id != node_id \
                     and target_id not in out:

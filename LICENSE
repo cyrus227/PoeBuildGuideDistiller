@@ -21,6 +21,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
+Third-Party Data Notice:
+`data/tree.json` is derived from passive skill tree data in
+PathOfBuildingCommunity/PathOfBuilding-PoE2 (MIT License).
+
+---
 Note on Game Assets:
 This MIT License applies strictly to the source code and documentation in this
 repository. Path of Exile 2 icons, game data, and trademarks are the property

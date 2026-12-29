@@ -244,3 +244,52 @@ test("build_tree_json.py: orbit math, kinds, filtering, MIT license", (t) => {
   assert.equal(tree.nodes["16"].kind, "ascendancy");
   assert.deepEqual(tree.nodes["11"].out, [10, 12]);
 });
+
+test("build_tree_json.py: PoB2 1.0 1-based groups, connections, classesStart, isOnlyImage", (t) => {
+  const upstream = {
+    constants: { orbitRadii: [0, 100], skillsPerOrbit: [1, 4] },
+    groups: [
+      { x: 500, y: 600, nodes: [100, 101] },
+      null,
+    ],
+    nodes: {
+      100: {
+        skill: 100, name: "HUNTRESS", group: 1, orbit: 0, orbitIndex: 0,
+        classesStart: ["Huntress"], connections: [{ id: 101, orbit: 0 }],
+      },
+      101: {
+        skill: 101, name: "Test Notable", isNotable: true, group: 1,
+        orbit: 1, orbitIndex: 1, stats: ["+10% Damage"],
+        connections: [{ id: 100, orbit: 0 }],
+      },
+      102: {
+        skill: 102, name: "Deco", isOnlyImage: true, group: 1,
+        orbit: 0, orbitIndex: 0,
+      },
+    },
+  };
+  const dir = mkdtempSync(join(tmpdir(), "tree-pob2-"));
+  const input = join(dir, "upstream.json");
+  const out = join(dir, "tree.json");
+  writeFileSync(input, JSON.stringify(upstream), "utf8");
+  const script = join(repoRoot, "scripts", "build_tree_json.py");
+  let result = spawnSync("python3", [script, "--input", input, "--out", out, "--patch", "1.0"],
+    { encoding: "utf8" });
+  if (result.error?.code === "ENOENT") {
+    result = spawnSync("python", [script, "--input", input, "--out", out, "--patch", "1.0"],
+      { encoding: "utf8" });
+  }
+  if (result.error?.code === "ENOENT") {
+    t.skip("python not available");
+    return;
+  }
+  assert.equal(result.status, 0, result.stderr);
+  const tree = JSON.parse(readFileSync(out, "utf8"));
+  assert.equal(tree.patch, "1.0");
+  assert.deepEqual(Object.keys(tree.nodes), ["100", "101"]);
+  assert.equal(tree.nodes["100"].kind, "start");
+  assert.deepEqual([tree.nodes["100"].x, tree.nodes["100"].y], [500, 600]);
+  assert.deepEqual(tree.nodes["100"].out, [101]);
+  assert.deepEqual([tree.nodes["101"].x, tree.nodes["101"].y], [600, 600]);
+  assert.deepEqual(tree.nodes["101"].out, [100]);
+});
