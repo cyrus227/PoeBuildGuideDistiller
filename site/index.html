@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE 2 流派攻略</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body data-page="catalog" class="fs-md">
+<div class="catalog-wrap">
+  <header class="toolbar">
+    <h1>PoE 2 流派攻略</h1>
+    <span id="meta-badge" class="badge badge-gold">載入中…</span>
+    <input id="search-input" type="search" placeholder="搜尋流派／實體（/）" aria-label="搜尋流派或實體">
+    <span class="seg" role="group" aria-label="賽季篩選">
+      <button type="button" data-league-filter="current" aria-pressed="true">本季</button>
+      <button type="button" data-league-filter="all" aria-pressed="false">全部含封存</button>
+    </span>
+    <span class="seg" role="group" aria-label="字體大小">
+      <button type="button" data-font-tier="fs-sm" aria-label="小字">A-</button>
+      <button type="button" data-font-tier="fs-md" aria-label="中字">A</button>
+      <button type="button" data-font-tier="fs-lg" aria-label="大字">A+</button>
+    </span>
+    <span class="seg">
+      <button type="button" id="export-progress">匯出進度</button>
+      <button type="button" id="import-progress">匯入進度</button>
+      <input type="file" id="import-file" accept="application/json,.json" hidden>
+    </span>
+  </header>
+  <div id="status" class="state state-loading" role="status">載入中…</div>
+  <section id="recent-section" hidden>
+    <h2 class="section-title">最近瀏覽</h2>
+    <div id="recent-strip" class="recent-strip"></div>
+  </section>
+  <section id="entity-section" hidden>
+    <h2 class="section-title">實體搜尋結果</h2>
+    <div id="entity-results" class="entity-results"></div>
+  </section>
+  <section>
+    <h2 class="section-title">流派</h2>
+    <div id="catalog-grid" class="cards"></div>
+    <div id="catalog-empty" class="state" hidden>尚無流派。</div>
+  </section>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
