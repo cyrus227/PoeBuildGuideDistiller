@@ -114,6 +114,16 @@ test("app.js imports cleanly in Node without DOM or Node-only imports", () => {
   assert.ok(!/from\s+["'](fs|path)["']/.test(source));
   assert.ok(source.includes('typeof document !== "undefined"'));
   assert.ok(!/\.innerHTML\b/.test(source), "innerHTML must not be used");
+  // poe2db slugs may already be percent-encoded; never double-encode.
+  assert.ok(source.includes("https://poe2db.tw/us/${entity.poe2db_slug}"));
+  assert.ok(!source.includes("encodeURIComponent(entity.poe2db_slug)"));
+});
+
+test("mobile rail does not occlude the mini-HUD", () => {
+  const css = read("site/styles.css");
+  const mobile = css.slice(css.indexOf("@media (max-width: 680px)"));
+  assert.ok(mobile.includes(".mini-hud { position: static; }"));
+  assert.ok(mobile.includes(".rail-links, .rail .rail-meta { display: none; }"));
 });
 
 test("build_dist.py assembles the frontend into a temp output dir", () => {

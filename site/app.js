@@ -249,7 +249,7 @@ function entityResultRow(entity, buildsIndex) {
   const row = el("div", "entity-row");
   const name = el("span");
   const poe2dbUrl = typeof entity.poe2db_slug === "string" && entity.poe2db_slug !== ""
-    ? `https://poe2db.tw/us/${encodeURIComponent(entity.poe2db_slug)}` : null;
+    ? `https://poe2db.tw/us/${entity.poe2db_slug}` : null;
   name.append(poe2dbUrl != null && isSafeHttpUrl(poe2dbUrl)
     ? safeLink(poe2dbUrl, entity.name ?? "?", "entity")
     : el("span", "entity", entity.name ?? "?"));
@@ -511,9 +511,6 @@ function renderGear(build, state) {
       const price = resolveGearPrice(item, state.entityIndex, state.prices);
       const priceCell = el("span");
       priceCell.append(el("span", "price num", formatPriceDisplay(price)));
-      priceCell.append(document.createTextNode(" "));
-      priceCell.append(el("span", "badge", price.source));
-      if (price.stale) priceCell.append(el("span", "flag-warn", " ! 價格過期"));
       if (price.date) priceCell.append(el("div", "dim", price.date));
       const trade = resolveGearTrade(item);
       const tradeCell = el("span");

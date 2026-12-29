@@ -225,8 +225,9 @@ ul.plain li:last-child { border-bottom: none; }
     margin-top: 4px; padding-bottom: 2px;
   }
   .pane-nav button { white-space: nowrap; flex: none; }
-  .rail-links { flex-direction: row; flex-wrap: wrap; }
-  .mini-hud { top: 0; }
+  .rail-links, .rail .rail-meta { display: none; }
+  .rail h1 { font-size: 1em; }
+  .mini-hud { position: static; }
   .main-pane { padding: 8px 8px 24px; }
   .catalog-wrap { padding: 8px; }
 }
