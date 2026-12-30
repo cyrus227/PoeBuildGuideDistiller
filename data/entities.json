@@ -930,10 +930,10 @@
     "pob_node_id": null
   },
   {
-    "id": "support_gem:explosive-shot",
+    "id": "skill_gem:explosive-shot",
     "name": "Explosive Shot",
     "name_zh": null,
-    "kind": "support_gem",
+    "kind": "skill_gem",
     "poe2db_slug": null,
     "icon": null,
     "poe_ninja_name": null,

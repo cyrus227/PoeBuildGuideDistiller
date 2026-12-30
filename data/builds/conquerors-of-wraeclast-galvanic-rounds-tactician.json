@@ -34,7 +34,7 @@
       "全套來源稱 10 Divine 內，5 Divine 可打 T15（作者估價）",
       "清圖 2 鍵：[[Galvanic Rounds]] 連鎖閃電＋[[Supporting Fire]]",
       "Boss：[[Oil Grenade]]→疊 30 [[Stormblast Bolts]]→翻滾引爆；Pin 令 Boss 停手",
-      "脆：EHP 低，Life 先過 2200；唔啱 HC 首選"
+      "脆：EHP 低，Life 先過 2200；不適合 HC 首選"
     ],
     "rejected": [
       {
@@ -422,7 +422,7 @@
       "id": "endgame-gear-jewel",
       "slot": "jewel",
       "stage": "endgame",
-      "item": "[[Against the Darkness]]（最後先買）",
+      "item": "[[Against the Darkness]]（最後再買）",
       "mods": [
         "來源價約 4 Divine（12-25）",
         "未買先用普通 Emerald"
@@ -515,10 +515,10 @@
       "Life 未過 2200／全抗未滿勿打高階圖"
     ],
     "pitfalls": [
-      "[[Painter's Servant]] Lightning 必須最低，否則 [[Trinity]] 唔平衡",
+      "[[Painter's Servant]] Lightning 必須最低，否則 [[Trinity]] 不平衡",
       "所有彈藥技能放同一武器組，背景裝填先有效",
-      "[[Projected Mirage]] 要翻滾先出，唔翻滾唔引爆",
-      "脆：常死改 [[notable:Polish That Gear]] 換走 [[notable:Unleash Hell!]] 攞 Deflection"
+      "[[Projected Mirage]] 要翻滾才會觸發，沒翻滾不會引爆",
+      "脆：常死改 [[notable:Polish That Gear]] 換掉 [[notable:Unleash Hell!]] 拿 Deflection"
     ]
   },
   "source_audit": {
@@ -580,7 +580,7 @@
     },
     {
       "id": "endgame-check-darkness",
-      "label": "[[Against the Darkness]]（最後先買）",
+      "label": "[[Against the Darkness]]（最後再買）",
       "stage": "endgame"
     }
   ],
