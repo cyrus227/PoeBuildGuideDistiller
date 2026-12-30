@@ -668,5 +668,835 @@
     "icon": null,
     "poe_ninja_name": null,
     "pob_node_id": 36507
+  },
+  {
+    "id": "notable:a-solid-plan",
+    "name": "A Solid Plan",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 15044
+  },
+  {
+    "id": "unique:against-the-darkness",
+    "name": "Against the Darkness",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "lineage_gem:ahn-s-citadel",
+    "name": "Ahn's Citadel",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:anvil-s-weight",
+    "name": "Anvil's Weight",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 58704
+  },
+  {
+    "id": "support_gem:bidding-i",
+    "name": "Bidding I",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:blade-catcher",
+    "name": "Blade Catcher",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 17029
+  },
+  {
+    "id": "skill_gem:boneshatter",
+    "name": "Boneshatter",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:brutal",
+    "name": "Brutal",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 5710
+  },
+  {
+    "id": "support_gem:brutality-ii",
+    "name": "Brutality II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:cacophony",
+    "name": "Cacophony",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 6514
+  },
+  {
+    "id": "support_gem:close-combat-ii",
+    "name": "Close Combat II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:concentrated-area",
+    "name": "Concentrated Area",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:constricting-command",
+    "name": "Constricting Command",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:crystal-elixir",
+    "name": "Crystal Elixir",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 38895
+  },
+  {
+    "id": "lineage_gem:daresso-s-passion",
+    "name": "Daresso's Passion",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:deliberation",
+    "name": "Deliberation",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:devastation",
+    "name": "Devastation",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 48006
+  },
+  {
+    "id": "lineage_gem:dominus-grasp",
+    "name": "Dominus' Grasp",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:echoing-cry",
+    "name": "Echoing Cry",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:efficient-loading",
+    "name": "Efficient Loading",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 53683
+  },
+  {
+    "id": "support_gem:elemental-armament-ii",
+    "name": "Elemental Armament II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:elemental-focus",
+    "name": "Elemental Focus",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:elemental-penetration",
+    "name": "Elemental Penetration",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:emergency-reload",
+    "name": "Emergency Reload",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:escalation",
+    "name": "Escalation",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 9187
+  },
+  {
+    "id": "skill_gem:eternal-rage",
+    "name": "Eternal Rage",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:explosive-shot",
+    "name": "Explosive Shot",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:fire-mastery",
+    "name": "Fire Mastery",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:forces-of-nature",
+    "name": "Forces of Nature",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 3985
+  },
+  {
+    "id": "support_gem:fork",
+    "name": "Fork",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "base:fortified-hammer",
+    "name": "Fortified Hammer",
+    "name_zh": null,
+    "kind": "base",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:fortifying-cry",
+    "name": "Fortifying Cry",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:fragmentation-rounds",
+    "name": "Fragmentation Rounds",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:full-salvo",
+    "name": "Full Salvo",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 33887
+  },
+  {
+    "id": "skill_gem:galvanic-rounds",
+    "name": "Galvanic Rounds",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "base:gemini-crossbow",
+    "name": "Gemini Crossbow",
+    "name_zh": null,
+    "kind": "base",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:herald-of-ash",
+    "name": "Herald of Ash",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:herald-of-thunder",
+    "name": "Herald of Thunder",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:imploding-impacts",
+    "name": "Imploding Impacts",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 36659
+  },
+  {
+    "id": "skill_gem:infernal-cry",
+    "name": "Infernal Cry",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:innervate",
+    "name": "Innervate",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "lineage_gem:kaom-s-madness",
+    "name": "Kaom's Madness",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:leap-slam",
+    "name": "Leap Slam",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:living-lightning-ii",
+    "name": "Living Lightning II",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:lockdown",
+    "name": "Lockdown",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 31745
+  },
+  {
+    "id": "skill_gem:oil-grenade",
+    "name": "Oil Grenade",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "unique:painter-s-servant",
+    "name": "Painter's Servant",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:permafrost-bolts",
+    "name": "Permafrost Bolts",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:polish-that-gear",
+    "name": "Polish That Gear",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 44371
+  },
+  {
+    "id": "notable:polished-iron",
+    "name": "Polished Iron",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 27950
+  },
+  {
+    "id": "skill_gem:projected-mirage",
+    "name": "Projected Mirage",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "support_gem:rapid-clip",
+    "name": "Rapid Clip",
+    "name_zh": null,
+    "kind": "support_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:relentless",
+    "name": "Relentless",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 7721
+  },
+  {
+    "id": "notable:remorseless",
+    "name": "Remorseless",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 44605
+  },
+  {
+    "id": "notable:reusable-ammunition",
+    "name": "Reusable Ammunition",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 7062
+  },
+  {
+    "id": "notable:reverberating-impact",
+    "name": "Reverberating Impact",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 59767
+  },
+  {
+    "id": "notable:ricochet",
+    "name": "Ricochet",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 41210
+  },
+  {
+    "id": "notable:right-where-we-want-them",
+    "name": "Right Where We Want Them",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 54838
+  },
+  {
+    "id": "lineage_gem:rigwald-s-ferocity",
+    "name": "Rigwald's Ferocity",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:roaring-cries",
+    "name": "Roaring Cries",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 28613
+  },
+  {
+    "id": "skill_gem:rolling-slam",
+    "name": "Rolling Slam",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:run-and-gun",
+    "name": "Run and Gun",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 53566
+  },
+  {
+    "id": "skill_gem:scavenged-plating",
+    "name": "Scavenged Plating",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:shield-charge",
+    "name": "Shield Charge",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:shield-wall",
+    "name": "Shield Wall",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:shockburst-shards",
+    "name": "Shockburst Shards",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:shockwave-totem",
+    "name": "Shockwave Totem",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:stormblast-bolts",
+    "name": "Stormblast Bolts",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:sturdy-metal",
+    "name": "Sturdy Metal",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 32416
+  },
+  {
+    "id": "skill_gem:sunder",
+    "name": "Sunder",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:supporting-fire",
+    "name": "Supporting Fire",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:suppressing-fire",
+    "name": "Suppressing Fire",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 44746
+  },
+  {
+    "id": "ascendancy:tactician",
+    "name": "Tactician",
+    "name_zh": null,
+    "kind": "ascendancy",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "base:tawhoan-tower-shield",
+    "name": "Tawhoan Tower Shield",
+    "name_zh": null,
+    "kind": "base",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:the-molten-one-s-gift",
+    "name": "The Molten One's Gift",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 28542
+  },
+  {
+    "id": "unique:thrillsteel",
+    "name": "Thrillsteel",
+    "name_zh": null,
+    "kind": "unique",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "skill_gem:trinity",
+    "name": "Trinity",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "base:twin-crossbow",
+    "name": "Twin Crossbow",
+    "name_zh": null,
+    "kind": "base",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "lineage_gem:uhtred-s-omen",
+    "name": "Uhtred's Omen",
+    "name_zh": null,
+    "kind": "lineage_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:unleash-hell",
+    "name": "Unleash Hell!",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 1988
+  },
+  {
+    "id": "skill_gem:war-banner",
+    "name": "War Banner",
+    "name_zh": null,
+    "kind": "skill_gem",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "ascendancy:warbringer",
+    "name": "Warbringer",
+    "name_zh": null,
+    "kind": "ascendancy",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": null
+  },
+  {
+    "id": "notable:warcaller-s-bellow",
+    "name": "Warcaller's Bellow",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": null,
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 47097
   }
 ]
