@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "slug": "shield-wall-warbringer",
+  "title": "Shield Wall Warbringer",
+  "class": "Warrior",
+  "ascendancy": "[[Warbringer]]",
+  "league": "Conquerors of Wraeclast",
+  "patch": "1.0.0",
+  "verified_date": "2026-12-30",
+  "price_snapshot_date": "2026-12-30",
+  "evidence": {
+    "grade": "inferred",
+    "links": [
+      "https://arpgdb.com/path-of-exile-2/guides/shield-wall-warbringer-build/",
+      "https://www.therealsmaw.com/gameguides/poe2/classes/meta-league-starter-builds/",
+      "https://raiddex.com/en/path-of-exile-2/builds/shield-wall-warbringer?variant=3"
+    ],
+    "note": "Maxroll carn 版 1.0 更新（2026-12-13，經 arpgdb 整理）＋1.0.1 gem 核對；無 PoB audit 數字，pinnacle 未實測"
+  },
+  "decision": {
+    "scores": {
+      "value": 5,
+      "survival": 5,
+      "feel": 3,
+      "growth": 3
+    },
+    "weights": {
+      "value": 25,
+      "survival": 30,
+      "feel": 30,
+      "growth": 15
+    },
+    "summary": [
+      "無必備 unique，稀有裝即可開局，盾 Armour 決定輸出",
+      "[[Shield Wall]] 裂縫＋戰吼引爆；[[notable:Anvil's Weight]] 全傷害破甲",
+      "極坦：Armour＋Guard＋戰吼回復；武器傷害不影響主技能",
+      "後期單體成長較慢，pinnacle 需換串（見 bossing variant）"
+    ],
+    "rejected": [
+      {
+        "name": "Shield Wall Titan（後期轉）",
+        "reason": "預算中階、屬後期轉職，非平價開局首選"
+      },
+      {
+        "name": "Boneshatter Warbringer",
+        "reason": "清圖／Boss 技能組不同，非裂縫引爆玩法"
+      },
+      {
+        "name": "[[Constricting Command]] 版",
+        "reason": "終局選配、價格高；先 [[Thrillsteel]] 或稀有頭"
+      }
+    ]
+  },
+  "links": {
+    "guide": "https://arpgdb.com/path-of-exile-2/guides/shield-wall-warbringer-build/",
+    "pob": null,
+    "poe_ninja_url": null,
+    "source_file": null,
+    "source_format": null
+  },
+  "audit": {
+    "config": [
+      "來源標示 1.0／Conquerors of Wraeclast，gem 以 1.0.1 核對",
+      "無 PoB audit；數字為來源定性評述",
+      "全抗目標 75"
+    ],
+    "dps": {
+      "value": null,
+      "source": null,
+      "date": null
+    },
+    "ehp": {
+      "value": null,
+      "source": null,
+      "date": null
+    },
+    "max_hit": {
+      "phys": null,
+      "elemental": null,
+      "chaos": null
+    },
+    "life": null,
+    "es": null,
+    "res": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": null
+    },
+    "bottlenecks": [
+      "22 級前動畫慢",
+      "後期單體成長較慢",
+      "[[Shield Wall]]／[[Infernal Cry]] 耗魔高"
+    ],
+    "unverified": [
+      "DPS／EHP／max hit／Life",
+      "pinnacle boss 實測擊殺",
+      "Spirit 總量與各技能 Spirit 成本",
+      "完整天賦過路節點（僅標核心 Notable／昇華節點）",
+      "裝備價格",
+      "Trade2 stat_id 未驗證，僅文字條件",
+      "entity poe2db_slug 未驗證"
+    ]
+  },
+  "defense_floor": {
+    "res_min": 75,
+    "chaos_min": null,
+    "life_min": null
+  },
+  "buttons": {
+    "mapping": 3,
+    "boss": 5
+  },
+  "skills": [
+    {
+      "id": "mid-skill-shield-wall",
+      "gem": "[[Shield Wall]]",
+      "role": "主輸出：裂縫，靠其他技能引爆",
+      "supports": [
+        {
+          "gem": "[[Ahn's Citadel]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Kaom's Madness]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Magnified Area II]]",
+          "priority": 3,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-fortifying-cry",
+      "gem": "[[Fortifying Cry]]",
+      "role": "引爆＋Guard＋回復（武器組 2）",
+      "supports": [
+        {
+          "gem": "[[Heavy Swing]]",
+          "priority": 1,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-infernal-cry",
+      "gem": "[[Infernal Cry]]",
+      "role": "引爆＋empower＋Rage（武器組 2）",
+      "supports": [
+        {
+          "gem": "[[Echoing Cry]]",
+          "priority": 1,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-sunder",
+      "gem": "[[Sunder]]",
+      "role": "全破甲後增傷＋引爆",
+      "supports": [
+        {
+          "gem": "[[Rigwald's Ferocity]]",
+          "priority": 1,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-war-banner",
+      "gem": "[[War Banner]]",
+      "role": "Boss 單體增傷（Glory 滿放）",
+      "supports": [
+        {
+          "gem": "[[Daresso's Passion]]",
+          "priority": 1,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-herald-of-ash",
+      "gem": "[[Herald of Ash]]",
+      "role": "清圖輔助（常駐）",
+      "supports": [],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-scavenged-plating",
+      "gem": "[[Scavenged Plating]]",
+      "role": "防禦（常駐）",
+      "supports": [],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-leap-slam",
+      "gem": "[[Leap Slam]]",
+      "role": "位移＋引爆",
+      "supports": [],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-shield-charge",
+      "gem": "[[Shield Charge]]",
+      "role": "位移＋引爆",
+      "supports": [],
+      "spirit": null
+    }
+  ],
+  "gear": [
+    {
+      "id": "budget-gear-shield",
+      "slot": "offhand",
+      "stage": "budget",
+      "item": "稀有塔盾",
+      "mods": [
+        "Armour 越高越好（輸出核心）",
+        "Life／抗性次之"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "tower shield 最高 Armour"
+    },
+    {
+      "id": "budget-gear-body",
+      "slot": "body_armour",
+      "stage": "budget",
+      "item": "稀有 Armour 胸甲",
+      "mods": [
+        "高 Life＋Armour",
+        "元素抗補滿 75"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Armour body Life / 元素抗"
+    },
+    {
+      "id": "budget-gear-weapon",
+      "slot": "weapon",
+      "stage": "budget",
+      "item": "稀有單手錘",
+      "mods": [
+        "武器傷害不重要",
+        "+Melee／Attack skill levels 優先"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "mace +melee levels"
+    },
+    {
+      "id": "mid-gear-helmet",
+      "slot": "helmet",
+      "stage": "mid",
+      "item": "[[Thrillsteel]]",
+      "mods": [
+        "選配 unique，非必備"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Thrillsteel"
+    },
+    {
+      "id": "mid-gear-gloves",
+      "slot": "gloves",
+      "stage": "mid",
+      "item": "稀有手套",
+      "mods": [
+        "Attack Speed",
+        "Mana leech（戒指亦可）",
+        "Life／抗性"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "attack speed / mana leech / Life"
+    },
+    {
+      "id": "mid-gear-jewellery",
+      "slot": "ring",
+      "stage": "mid",
+      "item": "稀有戒指／項鍊",
+      "mods": [
+        "Life／全抗",
+        "desecrated Skill Speed"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Life / 全抗 / skill speed"
+    },
+    {
+      "id": "endgame-gear-shield",
+      "slot": "offhand",
+      "stage": "endgame",
+      "item": "稀有 [[Tawhoan Tower Shield]]",
+      "mods": [
+        "最高 Armour",
+        "Armour also applies to Elemental Damage"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Tawhoan Tower Shield 高 Armour + armour to elemental"
+    },
+    {
+      "id": "endgame-gear-weapon",
+      "slot": "weapon",
+      "stage": "endgame",
+      "item": "稀有 [[Fortified Hammer]]",
+      "mods": [
+        "+Melee／Attack skill levels",
+        "Empowered Attacks damage"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Fortified Hammer +melee levels"
+    },
+    {
+      "id": "endgame-gear-body",
+      "slot": "body_armour",
+      "stage": "endgame",
+      "item": "稀有 Armour 胸甲",
+      "mods": [
+        "高 Life＋Armour",
+        "Armour also applies to Elemental Damage"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "高 Armour/Life + armour to elemental"
+    }
+  ],
+  "tree": {
+    "ascendancy_order": [
+      "[[notable:Warcaller's Bellow]]",
+      "[[notable:Anvil's Weight]]",
+      "[[notable:Imploding Impacts]]"
+    ],
+    "anoint": null,
+    "keystones": [],
+    "pob_tree_url": null,
+    "tree_image": null,
+    "nodes": [
+      5710,
+      6514,
+      7721,
+      9187,
+      17029,
+      27950,
+      28542,
+      28613,
+      32416,
+      36659,
+      47097,
+      48006,
+      58704,
+      59767
+    ]
+  },
+  "leveling": [
+    {
+      "id": "budget-level-1-21",
+      "range": "1-21",
+      "note": "[[Rolling Slam]]＋[[Boneshatter]] 清圖；存金幣等 22 級換盾"
+    },
+    {
+      "id": "budget-level-22",
+      "range": "22",
+      "note": "賭高 Armour 盾，換 [[Shield Wall]]；[[Shockwave Totem]] 先引爆"
+    },
+    {
+      "id": "mid-level-campaign",
+      "range": "23-65",
+      "note": "有 [[Fortifying Cry]] 後昇華改 [[notable:Warcaller's Bellow]]；戰吼放武器組 2"
+    },
+    {
+      "id": "endgame-level-maps",
+      "range": "66+",
+      "note": "補 [[notable:Anvil's Weight]]→[[notable:Imploding Impacts]]；全抗 75 後推高階圖"
+    }
+  ],
+  "playstyle": {
+    "rotation": [
+      "清圖：[[Shield Wall]] → 戰吼／位移引爆，邊走邊炸",
+      "Boss：預放裂縫 → [[Infernal Cry]] → [[Shield Wall]]／[[Fortifying Cry]] 交替",
+      "全破甲後 [[Sunder]]；Glory 滿放 [[War Banner]]"
+    ],
+    "avoid_mods": [
+      "來源未列禁打詞綴",
+      "全抗未滿 75 勿打高階圖"
+    ],
+    "pitfalls": [
+      "輸出看盾 Armour，唔好花錢買高傷武器",
+      "攻擊技能武器組 1、戰吼武器組 2，設定錯會失效",
+      "耗魔高：戒指／手套 mana leech，位移技能唔好升太高級",
+      "單體不足換 bossing variant 串法"
+    ]
+  },
+  "source_audit": {
+    "adopted": [
+      {
+        "creator": "carn（Maxroll Shield Wall Warbringer，經 arpgdb 整理）",
+        "why": "1.0 更新、無必備 unique、notable 順序完整"
+      },
+      {
+        "creator": "Smaw 1.0 meta 整理",
+        "why": "交叉核對：very low budget、技能與昇華 1.0 強化"
+      },
+      {
+        "creator": "RaidDex（Chrix）",
+        "why": "交叉核對 block 版與無 unique 定位；昇華取捨不同未採用"
+      }
+    ],
+    "rejected": [
+      {
+        "creator": "Shield Wall Titan 後期版",
+        "why": "中階預算、後期轉職，非開局"
+      },
+      {
+        "creator": "[[Constricting Command]] 終局版",
+        "why": "價格高，僅終局選配"
+      }
+    ]
+  },
+  "checklist": [
+    {
+      "id": "budget-check-shield",
+      "label": "高 Armour 塔盾（22 級賭盾）",
+      "stage": "budget"
+    },
+    {
+      "id": "budget-check-res",
+      "label": "元素抗 75×3",
+      "stage": "budget"
+    },
+    {
+      "id": "mid-check-bellow",
+      "label": "[[notable:Warcaller's Bellow]]（戰吼無冷卻）",
+      "stage": "mid"
+    },
+    {
+      "id": "mid-check-thrillsteel",
+      "label": "[[Thrillsteel]]（選配）",
+      "stage": "mid"
+    },
+    {
+      "id": "mid-check-notables",
+      "label": "核心 Notable：[[notable:Brutal]]／[[notable:Sturdy Metal]]／[[notable:Relentless]]／[[notable:Reverberating Impact]]／[[notable:Escalation]]／[[notable:Roaring Cries]]／[[notable:Devastation]]／[[notable:Cacophony]]／[[notable:Blade Catcher]]／[[notable:Polished Iron]]／[[notable:The Molten One's Gift]]",
+      "stage": "mid"
+    },
+    {
+      "id": "endgame-check-imploding",
+      "label": "[[notable:Imploding Impacts]]（負甲）",
+      "stage": "endgame"
+    },
+    {
+      "id": "endgame-check-armour-ele",
+      "label": "Armour also applies to Elemental Damage 疊滿",
+      "stage": "endgame"
+    }
+  ],
+  "variants": {
+    "mapping": {
+      "buttons": {
+        "mapping": 3
+      },
+      "skills": [
+        {
+          "id": "mid-skill-war-banner",
+          "_remove": true
+        },
+        {
+          "id": "mid-skill-sunder",
+          "_remove": true
+        }
+      ]
+    },
+    "bossing": {
+      "buttons": {
+        "boss": 5
+      },
+      "skills": [
+        {
+          "id": "mid-skill-shield-wall",
+          "gem": "[[Shield Wall]]",
+          "role": "主輸出：Pinnacle 換串（集中單體）",
+          "supports": [
+            {
+              "gem": "[[Concentrated Area]]",
+              "priority": 1,
+              "alt": null
+            },
+            {
+              "gem": "[[Close Combat II]]",
+              "priority": 2,
+              "alt": null
+            },
+            {
+              "gem": "[[Magnified Area II]]",
+              "priority": 3,
+              "alt": null
+            }
+          ],
+          "spirit": null
+        }
+      ]
+    }
+  },
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "note": "初版策展：Shield Wall Warbringer，核心節點 ID 對 data/tree.json 核對"
+    }
+  ]
+}

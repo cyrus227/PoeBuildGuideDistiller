@@ -1,0 +1,663 @@
+{
+  "schema_version": 1,
+  "slug": "galvanic-rounds-tactician",
+  "title": "Galvanic Rounds Tactician",
+  "class": "Mercenary",
+  "ascendancy": "[[Tactician]]",
+  "league": "Conquerors of Wraeclast",
+  "patch": "1.0.0",
+  "verified_date": "2026-12-30",
+  "price_snapshot_date": "2026-12-30",
+  "evidence": {
+    "grade": "inferred",
+    "links": [
+      "https://ninthskygames.com/en/poe2/guides/galvanic-rounds-tactician",
+      "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-crossbow-merc-is-nuts",
+      "https://www.poe2fix.com/2026/12/poe-2-galvanic-rounds-tactician-endgame.html"
+    ],
+    "note": "P4wnyhof 實玩 Lv1-90（1.0.0c Hotfix 5／1.0.1 耗魔修正）；T15 boss 實玩，pinnacle 未實測；無 PoB audit 數字"
+  },
+  "decision": {
+    "scores": {
+      "value": 5,
+      "survival": 2,
+      "feel": 4,
+      "growth": 4
+    },
+    "weights": {
+      "value": 25,
+      "survival": 30,
+      "feel": 30,
+      "growth": 15
+    },
+    "summary": [
+      "全套來源稱 10 Divine 內，5 Divine 可打 T15（作者估價）",
+      "清圖 2 鍵：[[Galvanic Rounds]] 連鎖閃電＋[[Supporting Fire]]",
+      "Boss：[[Oil Grenade]]→疊 30 [[Stormblast Bolts]]→翻滾引爆；Pin 令 Boss 停手",
+      "脆：EHP 低，Life 先過 2200；唔啱 HC 首選"
+    ],
+    "rejected": [
+      {
+        "name": "Galvanic Rounds Witchhunter",
+        "reason": "凍結串用到 Act 4-5 才轉，Spirit 成本高"
+      },
+      {
+        "name": "Glacial Lance Tactician",
+        "reason": "近戰矛＋武器組切換，非遠程弩玩法"
+      },
+      {
+        "name": "開局即買 [[Against the Darkness]]",
+        "reason": "約 4 Divine（12-25 來源價），佔預算大半；先用普通 Emerald"
+      }
+    ]
+  },
+  "links": {
+    "guide": "https://ninthskygames.com/en/poe2/guides/galvanic-rounds-tactician",
+    "pob": null,
+    "poe_ninja_url": null,
+    "source_file": null,
+    "source_format": null
+  },
+  "audit": {
+    "config": [
+      "來源標示 1.0／Conquerors of Wraeclast，1.0.1 耗魔約 -62%",
+      "Lv90 全套 <10 Divine、約 200K DPS 為作者宣稱，未 audit",
+      "終局 EHP 約 7300 為來源估計"
+    ],
+    "dps": {
+      "value": null,
+      "source": null,
+      "date": null
+    },
+    "ehp": {
+      "value": null,
+      "source": null,
+      "date": null
+    },
+    "max_hit": {
+      "phys": null,
+      "elemental": null,
+      "chaos": null
+    },
+    "life": null,
+    "es": null,
+    "res": {
+      "fire": 75,
+      "cold": 75,
+      "lightning": 75,
+      "chaos": null
+    },
+    "bottlenecks": [
+      "EHP 低、脆",
+      "[[Trinity]] 需三元素平衡",
+      "9 個技能格全滿",
+      "Boss 連招多步驟"
+    ],
+    "unverified": [
+      "DPS／EHP／max hit（作者宣稱未 audit）",
+      "pinnacle boss 實測擊殺",
+      "Spirit 各技能成本（總量來源約 160-225）",
+      "完整天賦過路節點（僅標核心 Notable／昇華節點）",
+      "裝備現價（僅來源日期估價）",
+      "Trade2 stat_id 未驗證，僅文字條件",
+      "entity poe2db_slug 未驗證"
+    ]
+  },
+  "defense_floor": {
+    "res_min": 75,
+    "chaos_min": null,
+    "life_min": 2200
+  },
+  "buttons": {
+    "mapping": 2,
+    "boss": 5
+  },
+  "skills": [
+    {
+      "id": "mid-skill-galvanic-rounds",
+      "gem": "[[Galvanic Rounds]]",
+      "role": "主清圖：連鎖閃電＋Shock",
+      "supports": [
+        {
+          "gem": "[[Elemental Armament II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Rapid Clip]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Fork]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Elemental Penetration]]",
+          "priority": 4,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-stormblast-bolts",
+      "gem": "[[Stormblast Bolts]]",
+      "role": "Boss 爆發：疊至 30 支",
+      "supports": [
+        {
+          "gem": "[[Elemental Armament II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Rapid Attacks II]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Concentrated Area]]",
+          "priority": 3,
+          "alt": null
+        },
+        {
+          "gem": "[[Deliberation]]",
+          "priority": 4,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-projected-mirage",
+      "gem": "[[Projected Mirage]]",
+      "role": "翻滾召幻影引爆弩箭",
+      "supports": [
+        {
+          "gem": "[[Explosive Shot]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Prolonged Duration II]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Magnified Area II]]",
+          "priority": 3,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-oil-grenade",
+      "gem": "[[Oil Grenade]]",
+      "role": "Boss：減速＋元素抗 Exposure",
+      "supports": [],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-supporting-fire",
+      "gem": "[[Supporting Fire]]",
+      "role": "標記箭雨＋Pin（昇華）",
+      "supports": [
+        {
+          "gem": "[[Brutality II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Bidding I]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Concentrated Area]]",
+          "priority": 3,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-herald-of-thunder",
+      "gem": "[[Herald of Thunder]]",
+      "role": "清圖輔助（常駐）",
+      "supports": [
+        {
+          "gem": "[[Living Lightning II]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Elemental Focus]]",
+          "priority": 2,
+          "alt": null
+        },
+        {
+          "gem": "[[Magnified Area II]]",
+          "priority": 3,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-trinity",
+      "gem": "[[Trinity]]",
+      "role": "三元素增傷（常駐）",
+      "supports": [
+        {
+          "gem": "[[Fire Mastery]]",
+          "priority": 1,
+          "alt": null
+        },
+        {
+          "gem": "[[Uhtred's Omen]]",
+          "priority": 2,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-eternal-rage",
+      "gem": "[[Eternal Rage]]",
+      "role": "Rage 常駐增傷",
+      "supports": [],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-emergency-reload",
+      "gem": "[[Emergency Reload]]",
+      "role": "Boss 爆發前強化彈匣",
+      "supports": [],
+      "spirit": null
+    },
+    {
+      "id": "mid-skill-wind-dancer",
+      "gem": "[[Wind Dancer]]",
+      "role": "閃避（常駐）",
+      "supports": [
+        {
+          "gem": "[[Maim]]",
+          "priority": 1,
+          "alt": null
+        }
+      ],
+      "spirit": null
+    }
+  ],
+  "gear": [
+    {
+      "id": "budget-gear-crossbow",
+      "slot": "weapon",
+      "stage": "budget",
+      "item": "稀有弩（Act 4 自製）",
+      "mods": [
+        "Magic 弩高火／冰傷（≤2 Exalted）＋Greater Essence of Electricity 加電傷",
+        "約 300-400 DPS（來源實作）"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "magic crossbow 高元素傷 / 電傷 essence"
+    },
+    {
+      "id": "budget-gear-gloves",
+      "slot": "gloves",
+      "stage": "budget",
+      "item": "[[Painter's Servant]]",
+      "mods": [
+        "三元素 % 接近、Lightning 最低（如 10/9/10）",
+        "來源價 1-3 Chaos（12-25）"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Painter's Servant lightning 最低 roll"
+    },
+    {
+      "id": "budget-gear-body",
+      "slot": "body_armour",
+      "stage": "budget",
+      "item": "稀有 Armour/Evasion 胸甲",
+      "mods": [
+        "+45-50 Spirit",
+        "Life／抗性"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "spirit 45+ / Life / 抗性"
+    },
+    {
+      "id": "mid-gear-crossbow",
+      "slot": "weapon",
+      "stage": "mid",
+      "item": "稀有 [[Twin Crossbow]]",
+      "mods": [
+        "多元素傷＋攻速",
+        "+Projectile skill levels"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "twin crossbow 元素傷 +projectile levels"
+    },
+    {
+      "id": "mid-gear-amulet",
+      "slot": "amulet",
+      "stage": "mid",
+      "item": "稀有項鍊",
+      "mods": [
+        "+2 Projectile skill levels（+3 貴）",
+        "Life／Spirit"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "+2 projectile levels / Life / Spirit"
+    },
+    {
+      "id": "mid-gear-rings",
+      "slot": "ring",
+      "stage": "mid",
+      "item": "稀有戒指 ×2",
+      "mods": [
+        "Elemental damage with Attacks",
+        "Life／補抗"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "elemental attack damage / Life / 抗性"
+    },
+    {
+      "id": "endgame-gear-crossbow",
+      "slot": "weapon",
+      "stage": "endgame",
+      "item": "稀有 [[Gemini Crossbow]]",
+      "mods": [
+        "三元素傷＋攻速",
+        "+Projectile skill levels"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "gemini crossbow 三元素 +projectile levels"
+    },
+    {
+      "id": "endgame-gear-jewel",
+      "slot": "jewel",
+      "stage": "endgame",
+      "item": "[[Against the Darkness]]（最後先買）",
+      "mods": [
+        "來源價約 4 Divine（12-25）",
+        "未買先用普通 Emerald"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "Against the Darkness"
+    },
+    {
+      "id": "endgame-gear-body",
+      "slot": "body_armour",
+      "stage": "endgame",
+      "item": "稀有 Armour/Evasion 胸甲",
+      "mods": [
+        "Spirit 盡量高",
+        "Life／全抗含 Chaos"
+      ],
+      "price": {
+        "value": null,
+        "currency": "divine",
+        "date": null
+      },
+      "trade_query": null,
+      "trade_url": null,
+      "trade_filters": "高 Spirit / Life / 全抗"
+    }
+  ],
+  "tree": {
+    "ascendancy_order": [
+      "[[notable:Unleash Hell!]]",
+      "[[notable:A Solid Plan]]",
+      "[[notable:Suppressing Fire]]",
+      "[[notable:Right Where We Want Them]]"
+    ],
+    "anoint": null,
+    "keystones": [],
+    "pob_tree_url": null,
+    "tree_image": null,
+    "nodes": [
+      1988,
+      3985,
+      7062,
+      15044,
+      31745,
+      33887,
+      38895,
+      41210,
+      44605,
+      44746,
+      53566,
+      53683,
+      54838
+    ]
+  },
+  "leveling": [
+    {
+      "id": "budget-level-act1",
+      "range": "1-15",
+      "note": "[[Permafrost Bolts]] 凍結→[[Fragmentation Rounds]] 破冰；14 級 [[Galvanic Rounds]] 清圖"
+    },
+    {
+      "id": "budget-level-act2-3",
+      "range": "16-40",
+      "note": "昇華 [[notable:Unleash Hell!]]→[[notable:A Solid Plan]]；[[Oil Grenade]] 換走 Frost Bomb"
+    },
+    {
+      "id": "mid-level-act4-6",
+      "range": "41-65",
+      "note": "41 級 [[Stormblast Bolts]] 完成 Boss 連招；Act 5 [[Painter's Servant]]＋[[Trinity]]"
+    },
+    {
+      "id": "endgame-level-maps",
+      "range": "66+",
+      "note": "補 Pin 兩點 [[notable:Suppressing Fire]]＋[[notable:Right Where We Want Them]]；Life 過 2200 先推 T15"
+    }
+  ],
+  "playstyle": {
+    "rotation": [
+      "清圖：按住 [[Galvanic Rounds]] 邊走邊射，怪群放 [[Supporting Fire]]",
+      "Boss：[[Oil Grenade]] → [[Emergency Reload]] → 疊 [[Stormblast Bolts]] → 翻滾一次引爆",
+      "精英未死：Shock 後近身 [[Shockburst Shards]]（bossing variant）"
+    ],
+    "avoid_mods": [
+      "來源未列禁打詞綴",
+      "Life 未過 2200／全抗未滿勿打高階圖"
+    ],
+    "pitfalls": [
+      "[[Painter's Servant]] Lightning 必須最低，否則 [[Trinity]] 唔平衡",
+      "所有彈藥技能放同一武器組，背景裝填先有效",
+      "[[Projected Mirage]] 要翻滾先出，唔翻滾唔引爆",
+      "脆：常死改 [[notable:Polish That Gear]] 換走 [[notable:Unleash Hell!]] 攞 Deflection"
+    ]
+  },
+  "source_audit": {
+    "adopted": [
+      {
+        "creator": "P4wnyhof（Mobalytics／影片，經 9SKY 整理）",
+        "why": "Lv1-90 實玩、T15 boss、全套 <10 Divine"
+      },
+      {
+        "creator": "9SKY 整理頁",
+        "why": "逐 Act 技能／裝備／天賦與驗證範圍標示清楚"
+      },
+      {
+        "creator": "poe2fix 終局整理",
+        "why": "交叉核對 Lv90 配置與 Pin 機制"
+      }
+    ],
+    "rejected": [
+      {
+        "creator": "Galvanic Rounds Witchhunter",
+        "why": "凍結串用到 Act 4-5，Spirit 貴"
+      },
+      {
+        "creator": "Oil Grenade Gemling",
+        "why": "FPS 跌、抗性薄（同價位比較）"
+      }
+    ]
+  },
+  "checklist": [
+    {
+      "id": "budget-check-crossbow",
+      "label": "Act 4 自製弩約 400 DPS",
+      "stage": "budget"
+    },
+    {
+      "id": "budget-check-painters",
+      "label": "[[Painter's Servant]] Lightning 最低 roll",
+      "stage": "budget"
+    },
+    {
+      "id": "mid-check-spirit",
+      "label": "胸甲 +45-50 Spirit，[[Trinity]]＋[[Eternal Rage]] 同開",
+      "stage": "mid"
+    },
+    {
+      "id": "mid-check-life",
+      "label": "Life >2200、全抗 75",
+      "stage": "mid"
+    },
+    {
+      "id": "mid-check-notables",
+      "label": "核心 Notable：[[notable:Remorseless]]／[[notable:Ricochet]]／[[notable:Crystal Elixir]]／[[notable:Forces of Nature]]／[[notable:Reusable Ammunition]]／[[notable:Full Salvo]]／[[notable:Efficient Loading]]／[[notable:Run and Gun]]／[[notable:Lockdown]]",
+      "stage": "mid"
+    },
+    {
+      "id": "endgame-check-pin",
+      "label": "Pin 兩點齊：[[notable:Suppressing Fire]]＋[[notable:Right Where We Want Them]]",
+      "stage": "endgame"
+    },
+    {
+      "id": "endgame-check-darkness",
+      "label": "[[Against the Darkness]]（最後先買）",
+      "stage": "endgame"
+    }
+  ],
+  "variants": {
+    "mapping": {
+      "buttons": {
+        "mapping": 2
+      },
+      "skills": [
+        {
+          "id": "mid-skill-emergency-reload",
+          "_remove": true
+        },
+        {
+          "id": "mid-skill-oil-grenade",
+          "_remove": true
+        }
+      ]
+    },
+    "bossing": {
+      "buttons": {
+        "boss": 5
+      },
+      "skills": [
+        {
+          "id": "endgame-skill-shockburst-shards",
+          "gem": "[[Shockburst Shards]]",
+          "role": "精英／Boss 補刀：Shock 後近身脈衝",
+          "supports": [
+            {
+              "gem": "[[Elemental Armament II]]",
+              "priority": 1,
+              "alt": null
+            },
+            {
+              "gem": "[[Rapid Attacks II]]",
+              "priority": 2,
+              "alt": null
+            }
+          ],
+          "spirit": null
+        },
+        {
+          "id": "mid-skill-galvanic-rounds",
+          "gem": "[[Galvanic Rounds]]",
+          "role": "Boss 上 Shock（換走 Fork）",
+          "supports": [
+            {
+              "gem": "[[Elemental Armament II]]",
+              "priority": 1,
+              "alt": "[[Dominus' Grasp]]"
+            },
+            {
+              "gem": "[[Rapid Clip]]",
+              "priority": 2,
+              "alt": null
+            },
+            {
+              "gem": "[[Elemental Penetration]]",
+              "priority": 3,
+              "alt": null
+            },
+            {
+              "gem": "[[Innervate]]",
+              "priority": 4,
+              "alt": null
+            }
+          ],
+          "spirit": null
+        }
+      ]
+    }
+  },
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "note": "初版策展：Galvanic Rounds Tactician，核心節點 ID 對 data/tree.json 核對"
+    }
+  ]
+}
