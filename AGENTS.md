@@ -24,6 +24,7 @@
   - `variants` merge by stable `id`: same `id` replaces, new `id` appends, `{ "id": "...", "_remove": true }` removes.
 - **Clean-Room & ToS**: Never scrape `poe.ninja` builds/profiles API (economy API only with descriptive User-Agent). Keep MIT notices for any upstream PoB2 tree data.
 - **Security**: Never export `pairing_token` in progress JSON export/import.
+- **Build Curation**: Follow `docs/BUILD_CURATION_CHECKLIST.md` for standalone build PRs and Verifier AI fact-checking.
 <!-- AGENT:ANTIGRAVITY:END -->
 
 <!-- AGENT:MUSE:START -->
