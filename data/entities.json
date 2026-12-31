@@ -17,7 +17,19 @@
     "poe2db_slug": "Tame_Beast",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Companion",
+        "Minion",
+        "Spirit"
+      ],
+      "summary": "馴服稀有野獸作為永久夥伴，繼承其詞綴與靈氣。",
+      "stats": [
+        "保留 Spirit 召喚已捕獲的野獸夥伴",
+        "可繼承野獸本體光環與攻擊詞綴"
+      ]
+    }
   },
   {
     "id": "skill_gem:wolf-pack",
@@ -27,7 +39,19 @@
     "poe2db_slug": "Wolf_Pack",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Minion",
+        "Companion",
+        "Spirit"
+      ],
+      "summary": "召喚狼群夥伴協同近戰攻擊與分擔仇恨。",
+      "stats": [
+        "保留 Spirit 召喚多名狼群夥伴",
+        "吃 Minion 與 Companion 傷害加成"
+      ]
+    }
   },
   {
     "id": "skill_gem:wild-protector",
@@ -37,7 +61,19 @@
     "poe2db_slug": "Wild_Protector",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Minion",
+        "Companion",
+        "Buff"
+      ],
+      "summary": "召喚自然守護靈協助前排承傷與提供防禦支援。",
+      "stats": [
+        "召喚物前排牽制與近戰輸出",
+        "吃 Minion 生命與防禦詞綴"
+      ]
+    }
   },
   {
     "id": "skill_gem:pain-offering",
@@ -47,17 +83,41 @@
     "poe2db_slug": "Pain_Offering",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Spell",
+        "Minion",
+        "Duration"
+      ],
+      "summary": "獻祭召喚物插下骨刺圖騰，大幅強化周圍召喚物攻擊與傷害。",
+      "stats": [
+        "需要可獻祭的召喚物或屍體",
+        "範圍內召喚物獲得額外傷害與攻速"
+      ]
+    }
   },
   {
     "id": "skill_gem:snipers-mark",
     "name": "Sniper's Mark",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Snipers_Mark",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Mark",
+        "Spell",
+        "Critical"
+      ],
+      "summary": "標記單體目標，使其更容易遭受暴擊並放大暴擊傷害。",
+      "stats": [
+        "對標記目標提高暴擊率與暴擊加成",
+        "暴擊命中時可觸發印記效果"
+      ]
+    }
   },
   {
     "id": "skill_gem:despair",
@@ -67,7 +127,20 @@
     "poe2db_slug": "Despair",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Curse",
+        "Chaos",
+        "AoE",
+        "Duration"
+      ],
+      "summary": "詛咒範圍內敵人，降低其混沌抗性。",
+      "stats": [
+        "降低受詛咒敵人的 Chaos Resistance",
+        "Boss 戰與混沌／凋零流派核心增傷"
+      ]
+    }
   },
   {
     "id": "skill_gem:intimidate",
@@ -77,7 +150,18 @@
     "poe2db_slug": "Intimidate",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Debuff",
+        "Attack"
+      ],
+      "summary": "威嚇目標，使其承受更多攻擊傷害。",
+      "stats": [
+        "對敵人施加 Intimidate 狀態",
+        "提高目標承受的攻擊傷害"
+      ]
+    }
   },
   {
     "id": "skill_gem:wind-dancer",
@@ -87,7 +171,19 @@
     "poe2db_slug": "Wind_Dancer",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Evasion"
+      ],
+      "summary": "常駐閃避光環，隨時間疊層提高閃避並在受擊時反擊擊退。",
+      "stats": [
+        "保留 Spirit，未受近戰命中時疊加閃避率",
+        "受擊時消耗層數造成範圍反擊"
+      ]
+    }
   },
   {
     "id": "skill_gem:skeletal-cleric",
@@ -97,347 +193,749 @@
     "poe2db_slug": "Skeletal_Cleric",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Minion",
+        "Spirit",
+        "Spell"
+      ],
+      "summary": "召喚骷髏牧師，自動治療並復活其他骷髏召喚物。",
+      "stats": [
+        "保留 Spirit，持續為友方召喚物回復生命",
+        "可復活陣亡的骷髏單位"
+      ]
+    }
   },
   {
     "id": "skill_gem:twister",
     "name": "Twister",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Twister",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Projectile",
+        "AoE"
+      ],
+      "summary": "釋放高速旋轉的龍捲風投射物，穿透並反覆命中路徑敵人。",
+      "stats": [
+        "可吸收旋風區域的元素地面效果",
+        "適合高速清圖與多段命中"
+      ]
+    }
   },
   {
     "id": "skill_gem:whirling-slash",
     "name": "Whirling Slash",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Whirling_Slash",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Melee",
+        "Movement",
+        "AoE"
+      ],
+      "summary": "向前突進斬擊並製造旋風領域，為後續技能鋪場。",
+      "stats": [
+        "位移兼清怪，產生旋風範圍",
+        "可與 Twister 連動強化投射物"
+      ]
+    }
   },
   {
     "id": "skill_gem:barrage",
     "name": "Barrage",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Barrage",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Buff",
+        "Projectile"
+      ],
+      "summary": "強化下一次弓／投射物攻擊，使其連續重複發射多次。",
+      "stats": [
+        "準備技能，消耗冷卻強化下次投射物攻擊",
+        "爆發打王或疊層常用"
+      ]
+    }
   },
   {
     "id": "skill_gem:primal-bounty",
     "name": "Primal Bounty",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Primal_Bounty",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Utility"
+      ],
+      "summary": "自然系常駐增益技能，提供資源回復與作戰加成。",
+      "stats": [
+        "保留 Spirit 啟動常駐自然效果",
+        "搭配野獸／元素流派使用"
+      ]
+    }
   },
   {
     "id": "support_gem:feeding-frenzy-ii",
     "name": "Feeding Frenzy II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Feeding_Frenzy_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion"
+      ],
+      "summary": "讓被輔助召喚物更具侵略性，提高傷害與攻速但承受略多傷害。",
+      "stats": [
+        "召喚物獲得更多傷害與攻擊／施法速度",
+        "主力輸出召喚物核心輔助"
+      ]
+    }
   },
   {
     "id": "support_gem:hulking-minions",
     "name": "Hulking Minions",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Hulking_Minions",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion"
+      ],
+      "summary": "放大召喚物體型、生命與物理傷害。",
+      "stats": [
+        "提高被輔助召喚物最大生命與體型",
+        "增加召喚物攻擊傷害"
+      ]
+    }
   },
   {
     "id": "support_gem:supercritical",
     "name": "Supercritical",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Supercritical",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Critical"
+      ],
+      "summary": "大幅提高暴擊傷害加成，但略微降低基礎暴擊率。",
+      "stats": [
+        "顯著增加 Critical Damage Bonus",
+        "適合高暴率或必暴流派"
+      ]
+    }
   },
   {
     "id": "support_gem:rage-iii",
     "name": "Rage III",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Rage_III",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Attack",
+        "Rage"
+      ],
+      "summary": "近戰／攻擊命中時穩定獲得 Rage 層數。",
+      "stats": [
+        "命中敵人時生成 Rage",
+        "無需裝備即可維持狂怒增傷"
+      ]
+    }
   },
   {
     "id": "support_gem:rapid-attacks-ii",
     "name": "Rapid Attacks II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Rapid_Attacks_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Attack",
+        "Speed"
+      ],
+      "summary": "顯著提高被輔助攻擊技能的攻擊速度。",
+      "stats": [
+        "提供高額 More Attack Speed",
+        "大幅改善攻擊手感與每秒段數"
+      ]
+    }
   },
   {
     "id": "support_gem:heavy-swing",
     "name": "Heavy Swing",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Heavy_Swing",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Melee",
+        "Physical"
+      ],
+      "summary": "以略降攻速換取高額近戰物理傷害。",
+      "stats": [
+        "提供 More Melee Physical Damage",
+        "微幅降低攻擊速度"
+      ]
+    }
   },
   {
     "id": "support_gem:heft",
     "name": "Heft",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Heft",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Physical"
+      ],
+      "summary": "提高被輔助技能的最大物理傷害上限。",
+      "stats": [
+        "放大物理傷害區間上限（Maximum Physical Damage）",
+        "搭配高基底物理武器或盾牌效益佳"
+      ]
+    }
   },
   {
     "id": "support_gem:loyalty",
     "name": "Loyalty",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Loyalty",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Companion",
+        "Defence"
+      ],
+      "summary": "將玩家承受的部分命中傷害轉嫁給夥伴吸收。",
+      "stats": [
+        "部分來自擊中的傷害由 Companion 分擔",
+        "夥伴流派關鍵減傷輔助"
+      ]
+    }
   },
   {
     "id": "support_gem:withering-touch",
     "name": "Withering Touch",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Withering_Touch",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Chaos"
+      ],
+      "summary": "使被輔助技能附加額外混沌傷害，並於命中時疊加 Withered。",
+      "stats": [
+        "命中施加 Withered 提高目標承受混沌傷害",
+        "混沌／召喚混傷核心 debuff 輔助"
+      ]
+    }
   },
   {
     "id": "support_gem:chaos-attunement",
     "name": "Chaos Attunement",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Chaos_Attunement",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Chaos"
+      ],
+      "summary": "賦予被輔助技能額外混沌傷害，並強化混沌輸出。",
+      "stats": [
+        "獲得額外 Chaos Damage",
+        "適合純混沌或凋零體系"
+      ]
+    }
   },
   {
     "id": "support_gem:corrosion",
     "name": "Corrosion",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Corrosion",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Poison",
+        "Armour"
+      ],
+      "summary": "使技能造成的中毒同時破壞敵人護甲。",
+      "stats": [
+        "施加 Poison 時同步累積 Armour Break",
+        "物理／中毒流派破甲工具"
+      ]
+    }
   },
   {
     "id": "support_gem:meat-shield-ii",
     "name": "Meat Shield II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Meat_Shield_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion",
+        "Defence"
+      ],
+      "summary": "強化召喚物坦度與防禦行為，使其優先保護玩家。",
+      "stats": [
+        "提高召喚物生命與減傷",
+        "適合功能型或前排輔助召喚物"
+      ]
+    }
   },
   {
     "id": "support_gem:danse-macabre",
     "name": "Danse Macabre",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Danse_Macabre",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Offering",
+        "Minion"
+      ],
+      "summary": "強化獻祭技能效果與增益強度。",
+      "stats": [
+        "放大 Offering 提供的傷害與BUFF幅度",
+        "Pain Offering 常用增幅輔助"
+      ]
+    }
   },
   {
     "id": "support_gem:prolonged-duration-ii",
     "name": "Prolonged Duration II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Prolonged_Duration_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Duration"
+      ],
+      "summary": "顯著延長被輔助技能、光環或異常狀態的持續時間。",
+      "stats": [
+        "提供 More Skill Effect Duration",
+        "減少補 BUFF／詛咒／獻祭頻率"
+      ]
+    }
   },
   {
     "id": "support_gem:magnified-area-ii",
     "name": "Magnified Area II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Magnified_Area_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "AoE"
+      ],
+      "summary": "大幅擴大被輔助技能的效果範圍。",
+      "stats": [
+        "提供 More Area of Effect",
+        "清圖與覆蓋率核心輔助"
+      ]
+    }
   },
   {
     "id": "support_gem:cooldown-recovery-ii",
     "name": "Cooldown Recovery II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Cooldown_Recovery_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Cooldown"
+      ],
+      "summary": "縮短被輔助技能的冷卻恢復時間。",
+      "stats": [
+        "提高 Cooldown Recovery Rate",
+        "讓戰吼、重裝或爆發技能更頻繁施放"
+      ]
+    }
   },
   {
     "id": "support_gem:charged-mark",
     "name": "Charged Mark",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Charged_Mark",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Mark"
+      ],
+      "summary": "強化印記技能並於觸發時賦予額外充能效果。",
+      "stats": [
+        "輔助 Mark 技能提供額外增益或能量回復",
+        "搭配 Sniper's Mark 使用"
+      ]
+    }
   },
   {
     "id": "support_gem:mark-for-death-ii",
     "name": "Mark for Death II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Mark_for_Death_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Mark"
+      ],
+      "summary": "強化印記對單體目標的易傷與終結效益。",
+      "stats": [
+        "放大 Mark 目標的易傷或減益效果",
+        "針對精英／Boss 單體強化"
+      ]
+    }
   },
   {
     "id": "support_gem:eternal-mark",
     "name": "Eternal Mark",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Eternal_Mark",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Mark",
+        "Duration"
+      ],
+      "summary": "延長或自動維持印記存在，降低手動補標頻率。",
+      "stats": [
+        "大幅提升 Mark 持續性",
+        "改善打王操作流暢度"
+      ]
+    }
   },
   {
     "id": "support_gem:heightened-curse",
     "name": "Heightened Curse",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Heightened_Curse",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Curse"
+      ],
+      "summary": "提高被輔助詛咒的效果強度，但略增魔耗。",
+      "stats": [
+        "提供 Increased Curse Effect",
+        "直接放大降抗幅度"
+      ]
+    }
   },
   {
     "id": "support_gem:hex-bloom",
     "name": "Hex Bloom",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Hex_Bloom",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Curse",
+        "AoE"
+      ],
+      "summary": "受詛咒敵人死亡時，將詛咒擴散至周圍其他敵人。",
+      "stats": [
+        "擊殺時自動傳染詛咒",
+        "大幅減少清圖補詛咒次數"
+      ]
+    }
   },
   {
     "id": "support_gem:chaos-mastery",
     "name": "Chaos Mastery",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Chaos_Mastery",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Chaos"
+      ],
+      "summary": "直接提升被輔助混沌技能的寶石等級。",
+      "stats": [
+        "+1 Level to Supported Chaos Skill Gems",
+        "對吃等級的詛咒與法術效益極高"
+      ]
+    }
   },
   {
     "id": "support_gem:efficiency-ii",
     "name": "Efficiency II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Efficiency_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Utility"
+      ],
+      "summary": "降低被輔助技能的魔力或其他資源消耗。",
+      "stats": [
+        "減少技能消耗（Reduced Cost）",
+        "緩解高頻施放或高魔耗壓力"
+      ]
+    }
   },
   {
     "id": "support_gem:maim",
     "name": "Maim",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Maim",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Physical",
+        "Attack"
+      ],
+      "summary": "命中時有機率殘廢敵人，降低其移速並增加承受物理傷害。",
+      "stats": [
+        "施加 Maim 減速並放大物理易傷",
+        "物理攻擊與召喚物常用輔助"
+      ]
+    }
   },
   {
     "id": "support_gem:blinding-potency",
     "name": "Blinding Potency",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Blinding_Potency",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Blind"
+      ],
+      "summary": "賦予或強化致盲效果，降低敵人命中率與閃避。",
+      "stats": [
+        "命中機率施加 Blind",
+        "低成本提升閃避流派生存"
+      ]
+    }
   },
   {
     "id": "support_gem:knockback",
     "name": "Knockback",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Knockback",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Utility"
+      ],
+      "summary": "使被輔助技能命中時將敵人擊退。",
+      "stats": [
+        "命中附加 Knockback",
+        "搭配 Wind Dancer 等反擊技能拉開距離"
+      ]
+    }
   },
   {
     "id": "support_gem:last-gasp",
     "name": "Last Gasp",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Last_Gasp",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion"
+      ],
+      "summary": "召喚物受到致命傷害時短暫免疫死亡並繼續作戰數秒。",
+      "stats": [
+        "延後召喚物死亡時間",
+        "確保高壓 Boss 戰召喚物不斷檔"
+      ]
+    }
   },
   {
     "id": "support_gem:elemental-army",
     "name": "Elemental Army",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Elemental_Army",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion",
+        "Elemental"
+      ],
+      "summary": "大幅提高召喚物的元素抗性與元素生存力。",
+      "stats": [
+        "增加召喚物全元素抗性上限與抗性",
+        "保護輔助型召喚物不暴斃"
+      ]
+    }
   },
   {
     "id": "support_gem:minion-mastery",
     "name": "Minion Mastery",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Minion_Mastery",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion"
+      ],
+      "summary": "直接提升被輔助召喚物技能的寶石等級。",
+      "stats": [
+        "+1 Level to Supported Minion Skill Gems",
+        "全面提升召喚物生命與基礎傷害"
+      ]
+    }
   },
   {
     "id": "lineage_gem:romiras-requital",
     "name": "Romira's Requital",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Romiras_Requital",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Charge"
+      ],
+      "summary": "傳承輔助寶石，改變充能球獲取與消耗機制。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "點擊 poe2db 查閱當季完整詞綴"
+      ]
+    }
   },
   {
     "id": "unique:trenchtimbre",
@@ -447,47 +945,107 @@
     "poe2db_slug": "Trenchtimbre",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "One Hand Mace",
+        "Minion"
+      ],
+      "summary": "召喚物等級＋攻速傳奇單手錘，開荒至中後期召喚神武。",
+      "stats": [
+        "提供 +Minion Skill Levels",
+        "大幅提高召喚物攻擊速度，預算首選"
+      ]
+    }
   },
   {
     "id": "unique:chainsting",
     "name": "Chainsting",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Chainsting",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Belt",
+        "Minion"
+      ],
+      "summary": "提供投射物連鎖或召喚／狩獵協同加成的傳奇腰帶。",
+      "stats": [
+        "強化清圖覆蓋與夥伴體系表現",
+        "價格親民的過渡／中期傳奇"
+      ]
+    }
   },
   {
     "id": "unique:goldrim",
     "name": "Goldrim",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Goldrim",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Helmet",
+        "Resistance"
+      ],
+      "summary": "經典開荒傳奇頭盔，提供大量全元素抗性。",
+      "stats": [
+        "高額 All Elemental Resistances",
+        "劇情 1-60 級無腦補抗首選"
+      ]
+    }
   },
   {
     "id": "unique:wake-of-destruction",
     "name": "Wake of Destruction",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Wake_of_Destruction",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Boots",
+        "Lightning"
+      ],
+      "summary": "行進留下感電地面並附加閃電傷害的傳奇鞋。",
+      "stats": [
+        "移動時製造 Shocked Ground",
+        "附加閃電傷害，助力感電與清圖"
+      ]
+    }
   },
   {
     "id": "unique:riptide",
     "name": "Riptide",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Riptide",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Weapon",
+        "Cold"
+      ],
+      "summary": "冰冷／投射物連動傳奇武器，適合開荒與中期過渡。",
+      "stats": [
+        "強化冰冷或旋風投射物輸出",
+        "點擊 poe2db 查閱當季完整詞綴"
+      ]
+    }
   },
   {
     "id": "base:shrine-sceptre",
@@ -684,20 +1242,44 @@
     "name": "Against the Darkness",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Against_the_Darkness",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Time-Lost Diamond",
+        "Jewel"
+      ],
+      "summary": "終局核心傳奇珠寶，使半徑內所有天賦大點附加額外強力詞綴。",
+      "stats": [
+        "為範圍內 Notable 附加額外屬性／傷害／精魂等詞綴",
+        "高價終局畢業裝，建議最後購入"
+      ]
+    }
   },
   {
     "id": "lineage_gem:ahn-s-citadel",
     "name": "Ahn's Citadel",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Ahns_Citadel",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Shield",
+        "Defence"
+      ],
+      "summary": "安氏傳承輔助寶石，強化盾牌／陣地防禦與反擊輸出。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "常搭配 Shield Wall 體系使用"
+      ]
+    }
   },
   {
     "id": "notable:anvil-s-weight",
@@ -714,10 +1296,22 @@
     "name": "Bidding I",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Bidding_I",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Minion",
+        "Command"
+      ],
+      "summary": "強化指揮型召喚物技能的爆發傷害。",
+      "stats": [
+        "提高 Command 技能傷害",
+        "適合 Supporting Fire 等指揮技"
+      ]
+    }
   },
   {
     "id": "notable:blade-catcher",
@@ -734,10 +1328,23 @@
     "name": "Boneshatter",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Boneshatter",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Melee",
+        "Strike",
+        "AoE"
+      ],
+      "summary": "對處於 Heavy Stun 準備狀態的敵人打出重擊，引爆強力物理衝擊波。",
+      "stats": [
+        "命中可暈眩敵人時觸發大範圍物理爆炸",
+        "近戰開荒與清圖核心終結技"
+      ]
+    }
   },
   {
     "id": "notable:brutal",
@@ -754,10 +1361,21 @@
     "name": "Brutality II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Brutality_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Physical"
+      ],
+      "summary": "大幅提高物理傷害，但使技能無法造成元素或混沌傷害。",
+      "stats": [
+        "提供高額 More Physical Damage",
+        "純物理猛擊與盾牆核心增傷"
+      ]
+    }
   },
   {
     "id": "notable:cacophony",
@@ -774,30 +1392,65 @@
     "name": "Close Combat II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Close_Combat_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Melee",
+        "Attack"
+      ],
+      "summary": "敵人越靠近玩家，被輔助攻擊造成的傷害越高。",
+      "stats": [
+        "近距離提供高額 More Attack Damage",
+        "近戰與貼身盾牆輸出必選"
+      ]
+    }
   },
   {
     "id": "support_gem:concentrated-area",
     "name": "Concentrated Area",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Concentrated_Area",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "AoE"
+      ],
+      "summary": "縮小技能範圍以換取高額範圍傷害增幅。",
+      "stats": [
+        "提供高額 More Area Damage",
+        "降低 Area of Effect，打王爆發常用"
+      ]
+    }
   },
   {
     "id": "unique:constricting-command",
     "name": "Constricting Command",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Constricting_Command",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Helmet",
+        "Surrounded"
+      ],
+      "summary": "傳奇頭盔，降低觸發「被包圍（Surrounded）」所需的敵人數量門檻。",
+      "stats": [
+        "大幅放寬 Surrounded 判定條件（甚至單體 Boss 也可觸發）",
+        "解鎖天賦與裝備的包圍增傷／防禦詞綴"
+      ]
+    }
   },
   {
     "id": "notable:crystal-elixir",
@@ -814,20 +1467,43 @@
     "name": "Daresso's Passion",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Daressos_Passion",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Attack"
+      ],
+      "summary": "達瑞索傳承輔助寶石，強化攻擊節奏與連擊爆發。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "終局攻擊技能進階增傷選項"
+      ]
+    }
   },
   {
     "id": "support_gem:deliberation",
     "name": "Deliberation",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Deliberation",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Attack",
+        "Spell"
+      ],
+      "summary": "放慢施放／攻擊速度換取穩定更多傷害。",
+      "stats": [
+        "提供 More Damage，略微降低速度",
+        "適合單下重擊或引爆型技能"
+      ]
+    }
   },
   {
     "id": "notable:devastation",
@@ -844,20 +1520,42 @@
     "name": "Dominus' Grasp",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Dominus_Grasp",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Lightning"
+      ],
+      "summary": "神主傳承輔助寶石，強化雷電打擊與處決效益。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "閃電十字弩終局替換輔助之一"
+      ]
+    }
   },
   {
     "id": "support_gem:echoing-cry",
     "name": "Echoing Cry",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Echoing_Cry",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Warcry"
+      ],
+      "summary": "強化戰吼技能，增加賦能次數或重複觸發戰吼效果。",
+      "stats": [
+        "提升 Warcry 賦能覆蓋率",
+        "戰吼猛擊流派核心輔助"
+      ]
+    }
   },
   {
     "id": "notable:efficient-loading",
@@ -874,40 +1572,86 @@
     "name": "Elemental Armament II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Elemental_Armament_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Attack",
+        "Elemental"
+      ],
+      "summary": "大幅提升武器攻擊造成的元素傷害。",
+      "stats": [
+        "提供高額 More Elemental Damage with Attacks",
+        "元素弩／弓主力通用增傷"
+      ]
+    }
   },
   {
     "id": "support_gem:elemental-focus",
     "name": "Elemental Focus",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Elemental_Focus",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Elemental"
+      ],
+      "summary": "提供高額元素傷害，但使該技能無法施加元素異常狀態。",
+      "stats": [
+        "提供 More Elemental Damage",
+        "無法造成 Ignite / Freeze / Shock（需靠其他技能上狀態）"
+      ]
+    }
   },
   {
     "id": "support_gem:elemental-penetration",
     "name": "Elemental Penetration",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Elemental_Penetration",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Elemental"
+      ],
+      "summary": "使被輔助技能的擊中穿透目標部分元素抗性。",
+      "stats": [
+        "穿透敵人 Fire / Cold / Lightning Resistance",
+        "高抗性 Boss 戰穩定增傷"
+      ]
+    }
   },
   {
     "id": "skill_gem:emergency-reload",
     "name": "Emergency Reload",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Emergency_Reload",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Crossbow",
+        "Buff",
+        "Cooldown"
+      ],
+      "summary": "立即重裝十字弩彈匣，並強化該彈匣內所有彈藥傷害。",
+      "stats": [
+        "瞬間補滿目前弩箭彈藥",
+        "強化裝填後整個彈匣的攻擊傷害"
+      ]
+    }
   },
   {
     "id": "notable:escalation",
@@ -924,30 +1668,66 @@
     "name": "Eternal Rage",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Eternal_Rage",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Rage"
+      ],
+      "summary": "常駐狂怒光環，自動生成並維持 Rage 層數不衰退。",
+      "stats": [
+        "保留 Spirit，持續回復 Rage",
+        "穩定維持近戰／攻擊增傷"
+      ]
+    }
   },
   {
     "id": "skill_gem:explosive-shot",
     "name": "Explosive Shot",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Explosive_Shot",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Fire",
+        "AoE"
+      ],
+      "summary": "射出火焰爆裂弩箭，命中時爆炸並可引爆場上榴彈與結晶。",
+      "stats": [
+        "將物理傷害轉為火焰範圍爆炸",
+        "可立即觸發未引爆的 Grenade 或冰晶"
+      ]
+    }
   },
   {
     "id": "support_gem:fire-mastery",
     "name": "Fire Mastery",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Fire_Mastery",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Fire"
+      ],
+      "summary": "直接提升被輔助火焰技能的寶石等級。",
+      "stats": [
+        "+1 Level to Supported Fire Skill Gems",
+        "適合火焰戰吼與爆裂射擊"
+      ]
+    }
   },
   {
     "id": "notable:forces-of-nature",
@@ -964,10 +1744,21 @@
     "name": "Fork",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Fork",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Projectile"
+      ],
+      "summary": "投射物命中後分裂為兩發繼續飛行，大幅擴大清圖覆蓋。",
+      "stats": [
+        "Projectiles Fork on Hit",
+        "清圖極強，單體打王通常換下"
+      ]
+    }
   },
   {
     "id": "base:fortified-hammer",
@@ -984,20 +1775,45 @@
     "name": "Fortifying Cry",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Fortifying_Cry",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Warcry",
+        "AoE",
+        "Shield"
+      ],
+      "summary": "發出戰吼獲得護盾／防禦強化，並賦能後續盾牌或猛擊攻擊。",
+      "stats": [
+        "戰吼賦能下次攻擊並提供防禦屏障",
+        "可引爆或強化盾牌相關技能"
+      ]
+    }
   },
   {
     "id": "skill_gem:fragmentation-rounds",
     "name": "Fragmentation Rounds",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Fragmentation_Rounds",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Projectile",
+        "Physical"
+      ],
+      "summary": "射出散射破片弩箭，命中冰凍目標時觸發額外粉碎爆炸。",
+      "stats": [
+        "近距離散射多發破片",
+        "對 Frozen 敵人造成高額碎冰範圍傷害"
+      ]
+    }
   },
   {
     "id": "notable:full-salvo",
@@ -1014,10 +1830,23 @@
     "name": "Galvanic Rounds",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Galvanic_Rounds",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Lightning",
+        "Projectile"
+      ],
+      "summary": "射出感電散射弩箭，命中時釋放連鎖閃電清場。",
+      "stats": [
+        "物理轉閃電，命中發出多目標連鎖電弧",
+        "十字弩主力清圖彈藥"
+      ]
+    }
   },
   {
     "id": "base:gemini-crossbow",
@@ -1034,20 +1863,46 @@
     "name": "Herald of Ash",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Herald_of_Ash",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Fire",
+        "AoE"
+      ],
+      "summary": "常駐灰燼之捷，擊殺敵人時將溢出傷害引爆並點燃周圍敵人。",
+      "stats": [
+        "保留 Spirit，擊殺時依過量傷害造成範圍燃燒",
+        "大幅提升物理／火焰流派清圖效率"
+      ]
+    }
   },
   {
     "id": "skill_gem:herald-of-thunder",
     "name": "Herald of Thunder",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Herald_of_Thunder",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Lightning",
+        "AoE"
+      ],
+      "summary": "常駐閃電之捷，擊殺感電敵人後自動召喚落雷轟擊附近目標。",
+      "stats": [
+        "保留 Spirit，擊殺 Shocked 敵人觸發自動落雷",
+        "強化閃電系清圖連貫性"
+      ]
+    }
   },
   {
     "id": "notable:imploding-impacts",
@@ -1064,50 +1919,110 @@
     "name": "Infernal Cry",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Infernal_Cry",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Warcry",
+        "Fire",
+        "AoE"
+      ],
+      "summary": "戰吼嘲諷並賦能下次近戰攻擊，附加額外火焰傷害與擊殺爆炸。",
+      "stats": [
+        "賦能後續猛擊附帶額外火焰傷害",
+        "周圍敵人越多增傷幅度越高"
+      ]
+    }
   },
   {
     "id": "support_gem:innervate",
     "name": "Innervate",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Innervate",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Lightning"
+      ],
+      "summary": "擊殺感電敵人時獲得 Innervation 增益，附加大量額外閃電傷害。",
+      "stats": [
+        "擊殺 Shocked 目標觸發持續閃電附加傷害",
+        "閃電清圖滾雪球核心輔助"
+      ]
+    }
   },
   {
     "id": "lineage_gem:kaom-s-madness",
     "name": "Kaom's Madness",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Kaoms_Madness",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Slam",
+        "Fire"
+      ],
+      "summary": "岡姆傳承輔助寶石，以代價換取極端猛擊／近戰爆發。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "適合高血量戰士終局強化"
+      ]
+    }
   },
   {
     "id": "skill_gem:leap-slam",
     "name": "Leap Slam",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Leap_Slam",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "Movement"
+      ],
+      "summary": "躍起砸向目標位置，兼顧越障位移與高暈眩累積。",
+      "stats": [
+        "可跨越地形障礙並造成範圍物理傷害",
+        "附帶高 Stun Buildup，適合起手"
+      ]
+    }
   },
   {
     "id": "support_gem:living-lightning-ii",
     "name": "Living Lightning II",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Living_Lightning_II",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Lightning",
+        "Minion"
+      ],
+      "summary": "閃電擊中或感電時生成活體閃電單位追擊敵人。",
+      "stats": [
+        "觸發額外閃電自動追蹤目標",
+        "補足散怪收尾與感電覆蓋"
+      ]
+    }
   },
   {
     "id": "notable:lockdown",
@@ -1124,30 +2039,68 @@
     "name": "Oil Grenade",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Oil_Grenade",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Grenade",
+        "Fire"
+      ],
+      "summary": "投擲油彈製造緩速油面，對敵人施加火焰曝曬（Fire Exposure）。",
+      "stats": [
+        "留下油面降低敵人移速並降低火焰抗性",
+        "可被火焰技能點燃形成燃燒地面"
+      ]
+    }
   },
   {
     "id": "unique:painter-s-servant",
     "name": "Painter's Servant",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Painters_Servant",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Gloves",
+        "Elemental"
+      ],
+      "summary": "將元素傷害均勻轉換為火／冰／雷三元素的傳奇手套。",
+      "stats": [
+        "平均轉換元素傷害以穩定維持 Trinity 三色共振",
+        "注意 Lightning 轉換數值 roll 避免失衡"
+      ]
+    }
   },
   {
     "id": "skill_gem:permafrost-bolts",
     "name": "Permafrost Bolts",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Permafrost_Bolts",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Cold",
+        "Projectile"
+      ],
+      "summary": "射出寒冰散射弩箭，快速累積冰凍值控場。",
+      "stats": [
+        "物理轉冰冷並大幅加速 Freeze Buildup",
+        "常搭配 Fragmentation Rounds 打碎冰連招"
+      ]
+    }
   },
   {
     "id": "notable:polish-that-gear",
@@ -1174,20 +2127,44 @@
     "name": "Projected Mirage",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Projected_Mirage",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Crossbow"
+      ],
+      "summary": "翻滾閃避時留下幻象協助攻擊或觸發弩箭連招。",
+      "stats": [
+        "需透過翻滾（Dodge Roll）觸發幻象",
+        "可引爆場上 Stormblast Bolts 等地雷彈"
+      ]
+    }
   },
   {
     "id": "support_gem:rapid-clip",
     "name": "Rapid Clip",
     "name_zh": null,
     "kind": "support_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Rapid_Clip",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Support",
+        "Crossbow",
+        "Speed"
+      ],
+      "summary": "加快十字弩裝填速度並優化彈藥連發節奏。",
+      "stats": [
+        "提高 Crossbow Reload Speed",
+        "減少換彈空窗、提升持續 DPS"
+      ]
+    }
   },
   {
     "id": "notable:relentless",
@@ -1254,10 +2231,22 @@
     "name": "Rigwald's Ferocity",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Rigwalds_Ferocity",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Attack",
+        "Speed"
+      ],
+      "summary": "瑞佛傳承輔助寶石，強化狂野攻速與撕裂爆發。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "高頻攻擊／野獸體系終局輔助"
+      ]
+    }
   },
   {
     "id": "notable:roaring-cries",
@@ -1274,10 +2263,22 @@
     "name": "Rolling Slam",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Rolling_Slam",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam"
+      ],
+      "summary": "向前翻滾並連續砸出兩段重擊，第二段具更高傷害與暈眩。",
+      "stats": [
+        "兩段式位移猛擊，前段破衡後段爆發",
+        "戰士開荒過渡主力技能之一"
+      ]
+    }
   },
   {
     "id": "notable:run-and-gun",
@@ -1294,60 +2295,136 @@
     "name": "Scavenged Plating",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Scavenged_Plating",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Armour"
+      ],
+      "summary": "常駐護甲技能，破甲敵人時疊加額外護甲值與反傷。",
+      "stats": [
+        "保留 Spirit，觸發 Armour Break 時獲得疊層",
+        "顯著提高護甲減傷上限"
+      ]
+    }
   },
   {
     "id": "skill_gem:shield-charge",
     "name": "Shield Charge",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Shield_Charge",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Melee",
+        "Shield",
+        "Movement"
+      ],
+      "summary": "舉盾高速衝鋒撞擊路徑敵人，衝鋒期間維持格擋。",
+      "stats": [
+        "傷害隨盾牌護甲值成長",
+        "位移同時保有格擋防禦"
+      ]
+    }
   },
   {
     "id": "skill_gem:shield-wall",
     "name": "Shield Wall",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Shield_Wall",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Shield",
+        "AoE"
+      ],
+      "summary": "猛擊地面築起可被擊碎爆炸的盾牆，兼具阻擋與高範圍爆發。",
+      "stats": [
+        "盾牆受戰吼或猛擊引爆造成巨量物理範圍傷害",
+        "傷害高度吃盾牌基礎護甲"
+      ]
+    }
   },
   {
     "id": "skill_gem:shockburst-shards",
     "name": "Shockburst Shards",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Shockburst_Shards",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Lightning",
+        "Projectile"
+      ],
+      "summary": "高速連發電能弩箭，命中感電目標時觸發額外脈衝爆炸。",
+      "stats": [
+        "對 Shocked 敵人產生高頻範圍電脈衝",
+        "十字弩單體打王主力輸出"
+      ]
+    }
   },
   {
     "id": "skill_gem:shockwave-totem",
     "name": "Shockwave Totem",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Shockwave_Totem",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Totem",
+        "Melee",
+        "Slam",
+        "AoE"
+      ],
+      "summary": "插下圖騰持續釋放震波猛擊，自動攻擊並引爆裂地效果。",
+      "stats": [
+        "圖騰獨立輸出，不佔人物攻擊空檔",
+        "可觸發 Jagged Ground 等地面連動"
+      ]
+    }
   },
   {
     "id": "skill_gem:stormblast-bolts",
     "name": "Stormblast Bolts",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Stormblast_Bolts",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Crossbow",
+        "Lightning",
+        "AoE"
+      ],
+      "summary": "射出埋入地面的蓄電弩箭，被引爆時產生連鎖閃電爆炸。",
+      "stats": [
+        "可在 Boss 腳下預先疊放多發彈藥",
+        "配合翻滾／引爆技一次傾瀉爆發傷害"
+      ]
+    }
   },
   {
     "id": "notable:sturdy-metal",
@@ -1364,20 +2441,45 @@
     "name": "Sunder",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Sunder",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Melee",
+        "Slam",
+        "AoE"
+      ],
+      "summary": "重劈地面送出直線裂地衝擊波，對破甲目標必出暴擊。",
+      "stats": [
+        "遠距直線物理猛擊，命中產生次級震波",
+        "消耗 Fully Broken Armour 觸發高額暴擊"
+      ]
+    }
   },
   {
     "id": "skill_gem:supporting-fire",
     "name": "Supporting Fire",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Supporting_Fire",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Attack",
+        "Ascendancy",
+        "AoE"
+      ],
+      "summary": "戰術家昇華專屬支援火力，召喚箭雨轟炸指定區域。",
+      "stats": [
+        "吃召喚物／指揮系與範圍加成",
+        "不中斷走位的輔助清圖與壓制技能"
+      ]
+    }
   },
   {
     "id": "notable:suppressing-fire",
@@ -1424,20 +2526,44 @@
     "name": "Thrillsteel",
     "name_zh": null,
     "kind": "unique",
-    "poe2db_slug": null,
+    "poe2db_slug": "Thrillsteel",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Unique",
+        "Helmet",
+        "Onslaught"
+      ],
+      "summary": "常駐猛攻（Onslaught）的開荒神頭，大幅提升跑速與攻速。",
+      "stats": [
+        "永久獲得 Onslaught（+20% 攻速／施法／跑速）",
+        "前期跑圖與手感質變傳奇"
+      ]
+    }
   },
   {
     "id": "skill_gem:trinity",
     "name": "Trinity",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Trinity",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Persistent",
+        "Spirit",
+        "Elemental"
+      ],
+      "summary": "常駐元素共振光環，平衡輸出多種元素時獲得大量更多元素傷害。",
+      "stats": [
+        "保留 Spirit，依最高元素傷害累積對應共振",
+        "三元素共振均衡時提供高額 More Elemental Damage"
+      ]
+    }
   },
   {
     "id": "base:twin-crossbow",
@@ -1454,10 +2580,21 @@
     "name": "Uhtred's Omen",
     "name_zh": null,
     "kind": "lineage_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "Uhtreds_Omen",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Lineage Support",
+        "Warcry"
+      ],
+      "summary": "烏特雷德傳承輔助寶石，強化戰吼與怒火連動。",
+      "stats": [
+        "PoE2 1.0 Lineage Support 稀有輔助",
+        "戰吼猛擊終局進階選項"
+      ]
+    }
   },
   {
     "id": "notable:unleash-hell",
@@ -1474,10 +2611,22 @@
     "name": "War Banner",
     "name_zh": null,
     "kind": "skill_gem",
-    "poe2db_slug": null,
+    "poe2db_slug": "War_Banner",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": null,
+    "detail": {
+      "tags": [
+        "Banner",
+        "AoE",
+        "Buff"
+      ],
+      "summary": "戰鬥累積榮耀後插下戰旗，大幅強化範圍內攻擊與物理傷害。",
+      "stats": [
+        "消耗 Valour 放置光環區域",
+        "Boss 爆發期常駐增傷手段"
+      ]
+    }
   },
   {
     "id": "ascendancy:warbringer",

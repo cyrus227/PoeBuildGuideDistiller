@@ -3,8 +3,8 @@
 // only — never innerHTML — and hrefs are set only after isSafeHttpUrl.
 import {
   mergeVariant, indexEntities, parseEntityTokens, formatMetric,
-  resolveGearPrice, evaluateDefenseGaps, computeBuildFreshness,
-  searchBuildsAndEntities,
+  computeWeightedScore, resolveGearPrice, evaluateDefenseGaps,
+  computeBuildFreshness, searchBuildsAndEntities,
 } from "./lib/build-model.js";
 import { resolveGearTrade } from "./lib/trade.js";
 import {
@@ -100,6 +100,107 @@ function safeLink(href, text, className) {
   return node;
 }
 
+const ENTITY_KIND_LABELS = {
+  skill_gem: "技能寶石",
+  support_gem: "輔助寶石",
+  lineage_gem: "傳承輔助",
+  unique: "傳奇裝備",
+  base: "基底裝備",
+  rune: "符文",
+  soul_core: "魂核",
+  keystone: "關鍵天賦",
+  notable: "核心大點",
+  ascendancy: "昇華",
+  anoint: "塗油",
+};
+
+const HOVER_DETAIL_KINDS = new Set(["skill_gem", "support_gem", "lineage_gem", "unique"]);
+
+let entityTooltipEl = null;
+
+function ensureEntityTooltip() {
+  if (typeof document === "undefined") return null;
+  if (entityTooltipEl != null && document.body.contains(entityTooltipEl)) {
+    return entityTooltipEl;
+  }
+  entityTooltipEl = el("div", "entity-tooltip");
+  entityTooltipEl.hidden = true;
+  entityTooltipEl.setAttribute("role", "tooltip");
+  document.body.append(entityTooltipEl);
+  return entityTooltipEl;
+}
+
+function positionEntityTooltip(tip, clientX, clientY) {
+  const pad = 12;
+  const maxLeft = Math.max(pad, window.innerWidth - tip.offsetWidth - pad);
+  const maxTop = Math.max(pad, window.innerHeight - tip.offsetHeight - pad);
+  const left = Math.min(Math.max(clientX + 14, pad), maxLeft);
+  const top = clientY + 18 + tip.offsetHeight > window.innerHeight - pad
+    ? Math.max(pad, clientY - tip.offsetHeight - 12)
+    : Math.min(Math.max(clientY + 14, pad), maxTop);
+  tip.style.left = `${left}px`;
+  tip.style.top = `${top}px`;
+}
+
+function showEntityTooltip(entity, poe2dbUrl, anchorOrEvent) {
+  const tip = ensureEntityTooltip();
+  if (tip == null || entity == null) return;
+  tip.replaceChildren();
+  const header = el("div", "entity-tooltip-head");
+  header.append(el("span",
+    entity.kind?.endsWith("_gem") ? "entity-tooltip-name is-gem" : "entity-tooltip-name",
+    entity.name ?? "?"));
+  if (typeof entity.name_zh === "string" && entity.name_zh !== "") {
+    header.append(el("span", "zh-sub", entity.name_zh));
+  }
+  header.append(el("span", "badge", ENTITY_KIND_LABELS[entity.kind] ?? entity.kind ?? "?"));
+  tip.append(header);
+
+  const detail = entity.detail;
+  if (Array.isArray(detail?.tags) && detail.tags.length > 0) {
+    const tagRow = el("div", "entity-tooltip-tags");
+    for (const tag of detail.tags) tagRow.append(el("span", "badge", tag));
+    tip.append(tagRow);
+  }
+  if (typeof detail?.summary === "string" && detail.summary !== "") {
+    tip.append(el("div", "entity-tooltip-summary", detail.summary));
+  }
+  if (Array.isArray(detail?.stats) && detail.stats.length > 0) {
+    const list = el("ul", "plain entity-tooltip-stats");
+    for (const stat of detail.stats) list.append(el("li", null, stat));
+    tip.append(list);
+  }
+  if (poe2dbUrl != null && isSafeHttpUrl(poe2dbUrl)) {
+    tip.append(el("div", "entity-tooltip-hint dim", "點擊前往 poe2db ↗"));
+  }
+  tip.hidden = false;
+  if (anchorOrEvent != null && typeof anchorOrEvent.clientX === "number") {
+    positionEntityTooltip(tip, anchorOrEvent.clientX, anchorOrEvent.clientY);
+  } else if (anchorOrEvent instanceof HTMLElement) {
+    const rect = anchorOrEvent.getBoundingClientRect();
+    positionEntityTooltip(tip, rect.left, rect.bottom);
+  }
+}
+
+function hideEntityTooltip() {
+  if (entityTooltipEl != null) entityTooltipEl.hidden = true;
+}
+
+function attachEntityHover(node, entity, poe2dbUrl) {
+  if (entity == null) return;
+  if (entity.detail == null && !HOVER_DETAIL_KINDS.has(entity.kind)) return;
+  node.classList.add("entity-hoverable");
+  node.addEventListener("pointerenter", (event) => showEntityTooltip(entity, poe2dbUrl, event));
+  node.addEventListener("pointermove", (event) => {
+    if (entityTooltipEl != null && !entityTooltipEl.hidden) {
+      positionEntityTooltip(entityTooltipEl, event.clientX, event.clientY);
+    }
+  });
+  node.addEventListener("pointerleave", hideEntityTooltip);
+  node.addEventListener("focus", () => showEntityTooltip(entity, poe2dbUrl, node));
+  node.addEventListener("blur", hideEntityTooltip);
+}
+
 function renderRichText(text, entityIndex) {
   const span = el("span");
   for (const segment of parseEntityTokens(typeof text === "string" ? text : "", entityIndex)) {
@@ -113,6 +214,7 @@ function renderRichText(text, entityIndex) {
     const node = segment.poe2dbUrl != null && isSafeHttpUrl(segment.poe2dbUrl)
       ? safeLink(segment.poe2dbUrl, label, isGem ? "entity entity-gem" : "entity")
       : el("span", isGem ? "entity entity-gem" : "entity", label);
+    attachEntityHover(node, entity, segment.poe2dbUrl);
     span.append(node);
     if (typeof entity?.name_zh === "string" && entity.name_zh !== "") {
       span.append(el("span", "zh-sub", entity.name_zh));
@@ -228,8 +330,16 @@ function isTypingTarget(target) {
 
 const SCORE_LABELS = [["value", "性價"], ["survival", "生存"], ["feel", "手感"], ["growth", "成長"]];
 
-function scoreRow(scores) {
+function scoreRow(scores, weights) {
   const row = el("div", "scores");
+  const summary = computeWeightedScore(scores, weights);
+  if (summary.average != null) {
+    const avg = el("span", "score");
+    avg.append(el("span", "score-label", "綜合"));
+    const suffix = summary.known < summary.total ? ` (${summary.known}/${summary.total})` : "";
+    avg.append(el("span", "num badge badge-gold", `${summary.average}${suffix}`));
+    row.append(avg);
+  }
   for (const [key, label] of SCORE_LABELS) {
     const item = el("span", "score");
     item.append(el("span", "score-label", label));
@@ -254,9 +364,11 @@ function entityResultRow(entity, buildsIndex) {
   const name = el("span");
   const poe2dbUrl = typeof entity.poe2db_slug === "string" && entity.poe2db_slug !== ""
     ? `https://poe2db.tw/us/${entity.poe2db_slug}` : null;
-  name.append(poe2dbUrl != null && isSafeHttpUrl(poe2dbUrl)
-    ? safeLink(poe2dbUrl, entity.name ?? "?", "entity")
-    : el("span", "entity", entity.name ?? "?"));
+  const linkNode = poe2dbUrl != null && isSafeHttpUrl(poe2dbUrl)
+    ? safeLink(poe2dbUrl, entity.name ?? "?", entity.kind?.endsWith("_gem") ? "entity entity-gem" : "entity")
+    : el("span", entity.kind?.endsWith("_gem") ? "entity entity-gem" : "entity", entity.name ?? "?");
+  attachEntityHover(linkNode, entity, poe2dbUrl);
+  name.append(linkNode);
   if (typeof entity.name_zh === "string" && entity.name_zh !== "") {
     name.append(el("span", "zh-sub", entity.name_zh));
   }
@@ -300,6 +412,9 @@ async function initCatalog() {
       metaLine.append(el("span", "badge", `${entry?.league ?? "?"} · ${entry?.patch ?? "?"}`));
       if (entry?.evidence_grade) {
         metaLine.append(el("span", "badge badge-gold", entry.evidence_grade));
+      }
+      if (entry?.unresolved_contradictions > 0) {
+        metaLine.append(el("span", "badge badge-warn", `! 矛盾 ${entry.unresolved_contradictions}`));
       }
       metaLine.append(...freshnessBadges(entry, data.meta));
       card.append(metaLine, scoreRow(entry?.scores));
@@ -662,7 +777,10 @@ function renderTree(build, state) {
     const mountPoint = el("div");
     treePanel.append(mountPoint);
     treeCanvasHandle = mountTreeCanvas(mountPoint, {
-      treeData: state.treeData, buildNodes, userNodes,
+      treeData: state.treeData,
+      buildNodes,
+      userNodes,
+      progression: Array.isArray(tree.progression) ? tree.progression : null,
     });
   } else {
     treePanel.append(el("div", "muted", "尚未載入天賦樹座標檔 data/tree.json；可透過 scripts/build_tree_json.py 匯入 MIT PoB2 樹資料。"));
@@ -697,15 +815,50 @@ function renderTree(build, state) {
   );
 }
 
+const CONFIDENCE_LABELS = { high: "高", medium: "中", low: "低" };
+const EVIDENCE_TYPE_LABELS = {
+  creator_claim: "作者宣稱",
+  site_inference: "本站推論",
+  pob_audit: "PoB 審計",
+  played: "實機遊玩",
+};
+const CHANGELOG_TYPE_LABELS = {
+  patch: "版本",
+  planner: "配置",
+  price: "價格",
+  rating: "評分",
+  source: "來源",
+};
+const RATING_EFFECT_LABELS = { kept: "評分不變", changed: "評分異動", unknown: "影響未知" };
+
 function renderAudit(build, state) {
   const pane = document.getElementById("pane-audit");
   const decision = build.decision ?? {};
-  const scoreRows = SCORE_LABELS.map(([key, label]) => [
-    label,
-    el("span", "num", formatMetric(decision.scores?.[key] ?? null)),
-    el("span", "num", formatMetric(decision.weights?.[key] ?? null)),
-  ]);
-  const decisionPanel = tablePanel("決策評分", ["面向", "分數", "權重"], scoreRows);
+  const hasConfidence = decision.confidence != null && typeof decision.confidence === "object";
+  const scoreHeaders = hasConfidence ? ["面向", "分數", "權重", "信心"] : ["面向", "分數", "權重"];
+  const scoreRows = SCORE_LABELS.map(([key, label]) => {
+    const row = [
+      label,
+      el("span", "num", formatMetric(decision.scores?.[key] ?? null)),
+      el("span", "num", formatMetric(decision.weights?.[key] ?? null)),
+    ];
+    if (hasConfidence) {
+      const conf = decision.confidence?.[key];
+      const badgeClass = conf === "high" ? "badge badge-ok"
+        : conf === "medium" ? "badge badge-gold"
+        : conf === "low" ? "badge badge-warn" : "badge";
+      row.push(el("span", badgeClass, CONFIDENCE_LABELS[conf] ?? "?"));
+    }
+    return row;
+  });
+  const decisionPanel = tablePanel("決策評分", scoreHeaders, scoreRows);
+  const weighted = computeWeightedScore(decision.scores, decision.weights);
+  if (weighted.average != null) {
+    const avgNote = weighted.known < weighted.total
+      ? `加權平均：${weighted.average}（依 ${weighted.known}/${weighted.total} 個已知維度計算，未知維度不計分）`
+      : `加權平均：${weighted.average}`;
+    decisionPanel.append(el("div", "muted num", avgNote));
+  }
   for (const line of decision.summary ?? []) {
     const row = el("div");
     row.append(renderRichText(line, state.entityIndex));
@@ -723,15 +876,42 @@ function renderAudit(build, state) {
   evidencePanel.append(el("h2", null, "證據與來源檔"));
   const evidenceLine = el("div");
   evidenceLine.append(el("span", "badge badge-gold", build.evidence?.grade ?? "?"));
+  if (build.verified_date) {
+    evidenceLine.append(document.createTextNode(" "));
+    evidenceLine.append(el("span", "badge", `查核 ${build.verified_date} · ${build.patch ?? "?"}`));
+  }
   if (build.evidence?.note) {
     evidenceLine.append(document.createTextNode(" "));
     evidenceLine.append(renderRichText(build.evidence.note, state.entityIndex));
   }
   evidencePanel.append(evidenceLine);
-  for (const link of build.evidence?.links ?? []) {
-    const row = el("div");
-    row.append(isSafeHttpUrl(link) ? safeLink(link, link) : el("span", null, link));
-    evidencePanel.append(row);
+  const verifiedAgainst = Array.isArray(build.evidence?.verified_against)
+    ? build.evidence.verified_against : [];
+  if (verifiedAgainst.length > 0) {
+    const vaRows = verifiedAgainst.map((item) => {
+      const typeCell = el("span");
+      typeCell.append(el("span",
+        item.type === "played" || item.type === "pob_audit" ? "badge badge-ok" : "badge",
+        EVIDENCE_TYPE_LABELS[item.type] ?? item.type ?? "?"));
+      if (item.derivative === true) {
+        typeCell.append(document.createTextNode(" "));
+        typeCell.append(el("span", "badge badge-warn", "轉載"));
+      }
+      const scopeCell = el("div");
+      scopeCell.append(renderRichText(item.scope ?? "?", state.entityIndex));
+      if (isSafeHttpUrl(item.url)) {
+        scopeCell.append(document.createTextNode(" "));
+        scopeCell.append(safeLink(item.url, "來源 ↗"));
+      }
+      return [typeCell, el("span", "num", item.date ?? "?"), scopeCell];
+    });
+    evidencePanel.append(tablePanel("逐項查核紀錄", ["類型", "日期", "範圍與連結"], vaRows));
+  } else {
+    for (const link of build.evidence?.links ?? []) {
+      const row = el("div");
+      row.append(isSafeHttpUrl(link) ? safeLink(link, link) : el("span", null, link));
+      evidencePanel.append(row);
+    }
   }
   const sourceFile = build.links?.source_file;
   if (typeof sourceFile === "string" && /^sources\/[A-Za-z0-9._/-]+$/.test(sourceFile)
@@ -748,18 +928,67 @@ function renderAudit(build, state) {
     evidencePanel.append(row);
   }
 
-  pane.replaceChildren(
-    decisionPanel,
+  const panels = [decisionPanel];
+  const contradictions = Array.isArray(build.contradictions) ? build.contradictions : [];
+  if (contradictions.length > 0) {
+    const cRows = contradictions.map((item) => {
+      const statusBadge = item.status === "resolved"
+        ? el("span", "badge badge-ok", "已解決")
+        : el("span", "badge badge-warn", "未解決");
+      return [
+        statusBadge,
+        renderRichText(item.claim_a ?? "?", state.entityIndex),
+        renderRichText(item.claim_b ?? "?", state.entityIndex),
+        item.resolution ? renderRichText(item.resolution, state.entityIndex) : el("span", "flag-unknown", "?"),
+      ];
+    });
+    panels.push(tablePanel("矛盾與爭議紀錄", ["狀態", "說法 A", "說法 B", "結論"], cRows));
+  }
+
+  const changelog = Array.isArray(build.changelog) ? [...build.changelog].reverse() : [];
+  const changelogPanel = el("div", "panel");
+  changelogPanel.append(el("h2", null, "更新紀錄"));
+  const renderLogItem = (entry) => {
+    const row = el("div", "changelog-item");
+    row.append(el("span", "num muted", entry.date ?? "?"));
+    if (entry.type) {
+      row.append(document.createTextNode(" "));
+      row.append(el("span", "badge", CHANGELOG_TYPE_LABELS[entry.type] ?? entry.type));
+    }
+    if (entry.rating_effect) {
+      row.append(document.createTextNode(" "));
+      row.append(el("span", entry.rating_effect === "changed" ? "badge badge-warn" : "badge",
+        RATING_EFFECT_LABELS[entry.rating_effect] ?? entry.rating_effect));
+    }
+    row.append(document.createTextNode(" "));
+    row.append(renderRichText(entry.note ?? "?", state.entityIndex));
+    return row;
+  };
+  if (changelog.length === 0) {
+    changelogPanel.append(el("div", "state", "無更新紀錄 ?"));
+  } else {
+    changelogPanel.append(renderLogItem(changelog[0]));
+    if (changelog.length > 1) {
+      const details = el("details", "changelog-details");
+      details.append(el("summary", "muted", `展開更早紀錄（${changelog.length - 1} 筆）`));
+      for (const older of changelog.slice(1)) details.append(renderLogItem(older));
+      changelogPanel.append(details);
+    }
+  }
+
+  panels.push(
     tablePanel("否決候選", ["候選", "原因"], rejectedRows),
     tablePanel("採用來源", ["作者", "理由"], adoptedRows),
     tablePanel("否決來源", ["作者", "理由"], sourceRejectedRows),
     evidencePanel,
+    changelogPanel,
     listPanel("未驗證", build.audit?.unverified, (item) => {
       const row = el("span");
       row.append(el("span", "flag-unknown", "? "), renderRichText(item, state.entityIndex));
       return row;
     }),
   );
+  pane.replaceChildren(...panels);
 }
 
 async function initDetail() {
@@ -779,7 +1008,8 @@ async function initDetail() {
     document.title = `${build.title ?? slug} — PoE 2 流派攻略`;
     document.getElementById("rail-title").textContent = build.title ?? "?";
     document.getElementById("rail-meta").textContent =
-      [build.class, build.ascendancy, build.league, build.patch]
+      [build.class, build.ascendancy, build.league, build.patch,
+        build.verified_date ? `查核 ${build.verified_date}` : null]
         .filter(Boolean).join(" · ");
     const links = document.getElementById("rail-links");
     links.replaceChildren();
@@ -817,6 +1047,12 @@ async function initDetail() {
     } else if (freshness.isPatchStale) {
       banners.append(el("div", "banner banner-stale",
         `! 版本未重驗：此流派為 ${build.patch ?? "?"}，現行版本為 ${meta.current_patch ?? "?"}。`));
+    }
+    const unresolvedCount = (build.contradictions ?? [])
+      .filter((item) => item?.status === "unresolved").length;
+    if (unresolvedCount > 0) {
+      banners.append(el("div", "banner banner-stale",
+        `! 存在未解決矛盾（${unresolvedCount} 項）— 請查看「審計」分頁。`));
     }
     renderOverview(build, state);
     renderGear(build, state);

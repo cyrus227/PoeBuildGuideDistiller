@@ -14,15 +14,17 @@ Workflow: **Muse curates PR (`data/builds/*`, `data/entities.json`) -> CI runs `
 ### 2. Evidence & Zero Fabrication
 - `evidence.grade` MUST be `"proven"` or `"inferred"` — NEVER `"paper"`.
 - Every URL in `evidence.links` must be a real, current-patch public guide / video / PoB source (no `poe.ninja` builds/profiles scraping).
-- Missing or unverified numbers (`audit.dps.value`, `audit.ehp.value`, `audit.max_hit.*`, `gear[].price.value`, `skills[].spirit`) MUST be `null`, never `0` or guessed.
-- Record author-claimed numbers (e.g. "~200K DPS", "<10 Divine") only as notes in `audit.config` / `decision.summary`, and list every unverified gap explicitly in `audit.unverified`.
-- Leave unverified `trade_query`, `poe2db_slug`, and `icon` as `null`; put plain-text search criteria in `gear[].trade_filters`.
+- Populate `evidence.verified_against[]` with typed sources (`creator_claim`, `site_inference`, `pob_audit`, `played`), date, scope, and `derivative: true` for reposts/aggregators. `proven` requires at least one non-derivative `played` or `pob_audit` source.
+- Missing or unverified numbers (`audit.dps.value`, `audit.ehp.value`, `audit.max_hit.*`, `gear[].price.value`, `skills[].spirit`, and unknown `decision.scores.*`) MUST be `null`, never `0` or guessed.
+- Record author-claimed numbers (e.g. "~200K DPS", "<10 Divine") only as notes in `audit.config` / `decision.summary`, list unverified gaps in `audit.unverified`, and log unresolved source/mechanic conflicts in `contradictions[]`.
+- Populate `poe2db_slug` and `detail` (`tags`, `summary`, `stats`) on every `skill_gem`, `support_gem`, `lineage_gem`, and `unique` in `data/entities.json`. Leave unverified `trade_query` and `icon` as `null`; put plain-text search criteria in `gear[].trade_filters`.
 
 ### 3. Entities & Passive Tree (`data/tree.json`)
 - Register every `[[Entity]]` token in `data/entities.json` with accurate `kind` (`skill_gem` vs `support_gem` vs `lineage_gem`, etc.). Use `[[kind:Name]]` whenever two entities share a name.
 - Look up every notable / keystone / ascendancy / anoint node ID directly in `data/tree.json`.
   - Populate `pob_node_id` (integer) on matching `data/entities.json` entries.
-  - Populate `tree.nodes` with verified integer node IDs (if only core notables/ascendancies are listed rather than full pathing, note it in `audit.unverified`).
+  - Populate `tree.nodes` with connected allocated node IDs and `tree.progression` with 15-level milestones (`Lv 15`, `30`, `45`, `60`, `75`, `90`); if travel nodes are shortest-path inferred rather than PoB-exported, note it in `audit.unverified`.
+- Tag `changelog[]` entries with `type` (`patch|planner|price|rating|source`) and `rating_effect` (`kept|changed|unknown`).
 
 ### 4. Language & Structure
 - User-facing text MUST be concise **Taiwan Traditional Chinese (`zh-TW`)** — avoid Cantonese/HK phrasing (`唔`, `攞`, `先買`) and Simplified Chinese. Keep English game entity names primary via `[[Entity]]`.

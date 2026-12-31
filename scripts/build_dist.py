@@ -32,6 +32,11 @@ def build_index(build_files):
             raise ValueError(f"{build_file.name}: build JSON is not an object")
         evidence = build.get("evidence") or {}
         decision = build.get("decision") or {}
+        contradictions = build.get("contradictions") or []
+        unresolved = sum(
+            1 for item in contradictions
+            if isinstance(item, dict) and item.get("status") == "unresolved"
+        )
         index.append({
             "slug": build.get("slug"),
             "title": build.get("title"),
@@ -42,6 +47,7 @@ def build_index(build_files):
             "verified_date": build.get("verified_date"),
             "evidence_grade": evidence.get("grade"),
             "scores": decision.get("scores"),
+            "unresolved_contradictions": unresolved,
             "file": build_file.name,
         })
     return index

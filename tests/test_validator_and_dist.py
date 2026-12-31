@@ -323,5 +323,69 @@ class BuildDistTest(FixtureCase):
         self.assertTrue((self.out / "data" / "builds" / "index.json").is_file())
 
 
+class P0SchemaAndValidatorTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="poebgd-p0-"))
+        self.data = self.tmp / "data"
+        (self.data / "builds").mkdir(parents=True)
+        (self.data / "meta.json").write_text(
+            json.dumps({"current_league": "Fate of the Vaal", "current_patch": "0.4.0"}),
+            encoding="utf-8",
+        )
+        (self.data / "entities.json").write_text(
+            json.dumps(valid_entities()), encoding="utf-8"
+        )
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def _run(self, build):
+        (self.data / "builds" / "fate-of-the-vaal-test-build.json").write_text(
+            json.dumps(build), encoding="utf-8"
+        )
+        return subprocess.run(
+            [sys.executable, str(REPO_ROOT / "scripts" / "validate_builds.py"),
+             "--data-dir", str(self.data), "--schema-dir", str(REPO_ROOT / "schema")],
+            capture_output=True, text=True, check=False,
+        )
+
+    def test_proven_requires_non_derivative_played_or_pob_audit(self):
+        build = valid_build()
+        build["evidence"]["grade"] = "proven"
+        build["evidence"]["verified_against"] = [
+            {"type": "creator_claim", "url": "https://example.com/a",
+             "date": TODAY, "scope": "guide", "derivative": False},
+            {"type": "played", "url": "https://example.com/b",
+             "date": TODAY, "scope": "repost", "derivative": True},
+        ]
+        res = self._run(build)
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("non-derivative", res.stdout)
+
+    def test_resolved_contradiction_requires_resolution_and_nullable_scores_pass(self):
+        build = valid_build()
+        build["decision"]["scores"]["growth"] = None
+        build["contradictions"] = [
+            {"claim_a": "A", "claim_b": "B", "status": "resolved", "resolution": None}
+        ]
+        res = self._run(build)
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("resolved contradiction", res.stdout)
+
+        build["contradictions"][0]["resolution"] = "Confirmed by patch notes"
+        res2 = self._run(build)
+        self.assertEqual(res2.returncode, 0, res2.stdout + res2.stderr)
+
+    def test_tree_progression_levels_must_increase(self):
+        build = valid_build()
+        build["tree"]["progression"] = [
+            {"level": 30, "nodes": [1], "note": "a"},
+            {"level": 15, "nodes": [1, 2], "note": "b"},
+        ]
+        res = self._run(build)
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("must be greater than previous", res.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -11,6 +11,7 @@ import {
   resolveGearPrice,
   isDateStale,
   formatMetric,
+  computeWeightedScore,
   evaluateDefenseGaps,
   computeBuildFreshness,
   searchBuildsAndEntities,
@@ -227,6 +228,22 @@ test("formatMetric and isDateStale boundaries", () => {
   assert.equal(isDateStale("2026-12-14", "2026-12-29"), true);
   assert.equal(isDateStale(null, "2026-12-29"), false);
   assert.equal(isDateStale("2026-12-29", new Date("2026-12-29T12:00:00Z")), false);
+});
+
+test("computeWeightedScore: excludes null unknown dimensions instead of treating as 0", () => {
+  const weights = { value: 25, survival: 30, feel: 30, growth: 15 };
+  assert.deepEqual(
+    computeWeightedScore({ value: 5, survival: 2, feel: 4, growth: 4 }, weights),
+    { average: 3.7, known: 4, total: 4 },
+  );
+  assert.deepEqual(
+    computeWeightedScore({ value: 4, survival: null, feel: 4, growth: null }, weights),
+    { average: 4, known: 2, total: 4 },
+  );
+  assert.deepEqual(
+    computeWeightedScore({ value: null, survival: null, feel: null, growth: null }, weights),
+    { average: null, known: 0, total: 4 },
+  );
 });
 
 test("evaluateDefenseGaps: ok, fail, unknown", () => {

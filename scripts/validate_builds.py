@@ -220,6 +220,45 @@ def check_build(build, label, filename, data_dir, entities, build_schema, errors
         errors.append(f"{label}: evidence.grade 'paper' is not allowed in Stage 2 builds")
     if not evidence.get("links"):
         errors.append(f"{label}: evidence.links must not be empty")
+    verified_against = evidence.get("verified_against")
+    if isinstance(verified_against, list) and evidence.get("grade") == "proven":
+        has_primary_proof = any(
+            isinstance(entry, dict)
+            and entry.get("derivative") is not True
+            and entry.get("type") in ("played", "pob_audit")
+            for entry in verified_against
+        )
+        if not has_primary_proof:
+            errors.append(
+                f"{label}: evidence.grade 'proven' requires at least one non-derivative "
+                "'played' or 'pob_audit' entry in evidence.verified_against"
+            )
+
+    contradictions = build.get("contradictions")
+    if isinstance(contradictions, list):
+        for index, item in enumerate(contradictions):
+            if not isinstance(item, dict):
+                continue
+            if item.get("status") == "resolved":
+                res = item.get("resolution")
+                if not isinstance(res, str) or not res.strip():
+                    errors.append(
+                        f"{label}.contradictions[{index}]: resolved contradiction must have non-empty resolution"
+                    )
+
+    tree_prog = (build.get("tree") or {}).get("progression")
+    if isinstance(tree_prog, list):
+        prev_level = 0
+        for index, stage in enumerate(tree_prog):
+            if not isinstance(stage, dict):
+                continue
+            lvl = stage.get("level")
+            if isinstance(lvl, int) and not isinstance(lvl, bool):
+                if lvl <= prev_level:
+                    errors.append(
+                        f"{label}.tree.progression[{index}]: level {lvl} must be greater than previous ({prev_level})"
+                    )
+                prev_level = lvl
 
     links = build.get("links") or {}
     if links.get("poe_ninja_url") is None:

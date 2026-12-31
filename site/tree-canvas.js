@@ -208,6 +208,20 @@ const STATE_COLORS = {
   extra: COLORS.extra,
 };
 
+const ASCENDANCY_BRIDGE_DIST = 4000;
+
+// True for edges that jump between the main passive tree and an ascendancy
+// sub-tree (start-to-start class anchors or >4000 world-unit bridge links).
+export function isAscendancyBridgeEdge(nodeA, nodeB) {
+  if (nodeA == null || nodeB == null) return false;
+  if (nodeA.kind === "start" && nodeB.kind === "start") return true;
+  if (Number.isFinite(nodeA.x) && Number.isFinite(nodeA.y)
+      && Number.isFinite(nodeB.x) && Number.isFinite(nodeB.y)) {
+    return Math.hypot(nodeA.x - nodeB.x, nodeA.y - nodeB.y) > ASCENDANCY_BRIDGE_DIST;
+  }
+  return false;
+}
+
 // Draw edges then nodes. Allocated/matched edges are highlighted; missing
 // path edges show red, extra-only edges amber, the rest muted. Off-screen
 // geometry is culled. Uses only basic 2D context calls.
@@ -224,7 +238,7 @@ export function drawTree(ctx, treeData, diff, camera, viewport, hoveredId) {
 
   ctx.clearRect(0, 0, viewport.width, viewport.height);
 
-  // Edges: each undirected link drawn once.
+  // Edges: each undirected link drawn once (excluding ascendancy bridges).
   const drawnEdges = new Set();
   for (const [id, node] of entries) {
     if (!Array.isArray(node.out)) continue;
@@ -233,6 +247,7 @@ export function drawTree(ctx, treeData, diff, camera, viewport, hoveredId) {
       if (!Number.isInteger(targetId) || targetId === id) continue;
       const target = byId.get(targetId);
       if (target == null) continue;
+      if (isAscendancyBridgeEdge(node, target)) continue;
       const key = id < targetId ? `${id}:${targetId}` : `${targetId}:${id}`;
       if (drawnEdges.has(key)) continue;
       drawnEdges.add(key);
@@ -351,8 +366,14 @@ export function mountTreeCanvas(container, options) {
   }
   const treeData = options?.treeData ?? null;
   const nodesMap = treeData?.nodes ?? {};
-  const buildNodes = normalizeNodeIds(options?.buildNodes);
-  const diff = computeTreeDiff(buildNodes, options?.userNodes ?? null);
+  const fullBuildNodes = normalizeNodeIds(options?.buildNodes);
+  const userNodes = options?.userNodes ?? null;
+  const progression = Array.isArray(options?.progression)
+    ? options.progression.filter((stage) => stage != null
+        && Number.isInteger(stage.level) && Array.isArray(stage.nodes))
+    : [];
+  let activeBuildNodes = fullBuildNodes;
+  let diff = computeTreeDiff(activeBuildNodes, userNodes);
 
   const wrap = makeElement("div", "tree-canvas-wrap");
   const toolbar = makeElement("div", "tree-toolbar");
@@ -365,20 +386,24 @@ export function mountTreeCanvas(container, options) {
   tooltip.hidden = true;
   tooltip.setAttribute("role", "tooltip");
 
-  if (diff.hasUser) {
-    LEGEND_ITEMS.forEach(([key, label, dotClass], index) => {
-      if (index > 0) legend.append(document.createTextNode(" · "));
+  const renderLegend = () => {
+    legend.replaceChildren();
+    if (diff.hasUser) {
+      LEGEND_ITEMS.forEach(([key, label, dotClass], index) => {
+        if (index > 0) legend.append(document.createTextNode(" · "));
+        const item = makeElement("span", "tree-legend-item");
+        item.append(makeElement("span", `tree-legend-dot ${dotClass}`));
+        item.append(document.createTextNode(`${label} ${diff.counts[key]}`));
+        legend.append(item);
+      });
+    } else {
       const item = makeElement("span", "tree-legend-item");
-      item.append(makeElement("span", `tree-legend-dot ${dotClass}`));
-      item.append(document.createTextNode(`${label} ${diff.counts[key]}`));
+      item.append(makeElement("span", "tree-legend-dot is-build"));
+      item.append(document.createTextNode(`流派節點 ${diff.counts.build}`));
       legend.append(item);
-    });
-  } else {
-    const item = makeElement("span", "tree-legend-item");
-    item.append(makeElement("span", "tree-legend-dot is-build"));
-    item.append(document.createTextNode(`流派節點 ${diff.counts.build}`));
-    legend.append(item);
-  }
+    }
+  };
+  renderLegend();
 
   const buttons = {};
   for (const [key, label] of [["zoomIn", "+ 放大"], ["zoomOut", "- 縮小"],
@@ -388,11 +413,54 @@ export function mountTreeCanvas(container, options) {
     buttons[key] = button;
     toolbar.append(button);
   }
-  wrap.append(toolbar, legend, canvas, tooltip);
+  wrap.append(toolbar);
+
+  let progNote = null;
+  if (progression.length > 0) {
+    const progWrap = makeElement("div", "tree-progression");
+    const progLabel = makeElement("span", "dim", "進度：");
+    progWrap.append(progLabel);
+    const progButtons = [];
+    const setStage = (stageIndex) => {
+      progButtons.forEach((btn, idx) => {
+        const active = idx === stageIndex;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+      if (stageIndex === progression.length) {
+        activeBuildNodes = fullBuildNodes;
+        progNote.textContent = `完整配置 · 共 ${fullBuildNodes.size} 個已配點節點`;
+      } else {
+        const stage = progression[stageIndex];
+        activeBuildNodes = normalizeNodeIds(stage.nodes);
+        progNote.textContent = `Lv ${stage.level}（${activeBuildNodes.size} 點）— ${stage.note ?? ""}`;
+      }
+      diff = computeTreeDiff(activeBuildNodes, userNodes);
+      renderLegend();
+      draw();
+    };
+    progression.forEach((stage, idx) => {
+      const btn = makeElement("button", null, `Lv ${stage.level}`);
+      btn.type = "button";
+      btn.addEventListener("click", () => setStage(idx));
+      progButtons.push(btn);
+      progWrap.append(btn);
+    });
+    const fullBtn = makeElement("button", "active", "完整");
+    fullBtn.type = "button";
+    fullBtn.setAttribute("aria-pressed", "true");
+    fullBtn.addEventListener("click", () => setStage(progression.length));
+    progButtons.push(fullBtn);
+    progWrap.append(fullBtn);
+    progNote = makeElement("div", "tree-prog-note muted",
+      `完整配置 · 共 ${fullBuildNodes.size} 個已配點節點`);
+    wrap.append(progWrap, progNote);
+  }
+  wrap.append(legend, canvas, tooltip);
   container.append(wrap);
 
   let viewport = { width: 800, height: 480 };
-  let camera = fitCamera(nodesMap, buildNodes, viewport);
+  let camera = fitCamera(nodesMap, activeBuildNodes, viewport);
   let hoveredId = null;
   let userMoved = false;
   let destroyed = false;
@@ -417,7 +485,7 @@ export function mountTreeCanvas(container, options) {
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     if (firstRealSize && !userMoved) {
-      camera = fitCamera(nodesMap, buildNodes, viewport);
+      camera = fitCamera(nodesMap, activeBuildNodes, viewport);
     }
     draw();
   };
@@ -441,7 +509,7 @@ export function mountTreeCanvas(container, options) {
     draw();
   });
   buttons.focus.addEventListener("click", () => {
-    camera = fitCamera(nodesMap, buildNodes, viewport);
+    camera = fitCamera(nodesMap, activeBuildNodes, viewport);
     userMoved = true;
     draw();
   });

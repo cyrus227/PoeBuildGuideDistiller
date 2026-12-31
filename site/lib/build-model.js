@@ -115,6 +115,28 @@ export function formatMetric(val, suffix = "") {
   return `${val}${suffix}`;
 }
 
+export function computeWeightedScore(scores, weights) {
+  const keys = ["value", "survival", "feel", "growth"];
+  const defaultWeights = { value: 25, survival: 30, feel: 30, growth: 15 };
+  let weightedSum = 0;
+  let weightTotal = 0;
+  let known = 0;
+  for (const key of keys) {
+    const val = scores?.[key];
+    const w = weights?.[key] ?? defaultWeights[key];
+    if (typeof val === "number" && Number.isFinite(val) && typeof w === "number" && w > 0) {
+      weightedSum += val * w;
+      weightTotal += w;
+      known += 1;
+    }
+  }
+  return {
+    average: weightTotal > 0 ? Math.round((weightedSum / weightTotal) * 10) / 10 : null,
+    known,
+    total: keys.length,
+  };
+}
+
 function toUtcDay(value) {
   if (value == null) return null;
   if (value instanceof Date) {

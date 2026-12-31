@@ -9,7 +9,7 @@ import { spawnSync } from "node:child_process";
 
 import {
   computeTreeDiff, computeBounds, worldToScreen, screenToWorld,
-  hitTestNode, drawTree,
+  hitTestNode, drawTree, isAscendancyBridgeEdge,
 } from "../site/tree-canvas.js";
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -163,6 +163,29 @@ test("drawTree: mock context, no-user and diff modes, no throw", () => {
   drawTree(mockContext(), null, null, camera, viewport, null);
   drawTree(mockContext(), { nodes: {} }, null, camera, viewport, null);
   drawTree(null, FIXTURE, null, camera, viewport, null);
+});
+
+test("isAscendancyBridgeEdge: skips start-to-start and long bridge links", () => {
+  const classStart = { kind: "start", x: 0, y: 0 };
+  const ascStart = { kind: "start", x: 0, y: 15500 };
+  const nearAsc = { kind: "ascendancy", x: 0, y: 15700 };
+  const mainNode = { kind: "normal", x: 100, y: 100 };
+  assert.equal(isAscendancyBridgeEdge(classStart, ascStart), true);
+  assert.equal(isAscendancyBridgeEdge(nearAsc, mainNode), true);
+  assert.equal(isAscendancyBridgeEdge(ascStart, nearAsc), false);
+  assert.equal(isAscendancyBridgeEdge(classStart, mainNode), false);
+
+  const bridgeFixture = {
+    nodes: {
+      1: { name: "DUELIST", kind: "start", x: 0, y: 0, out: [2, 3] },
+      2: { name: "Tactician", kind: "start", x: 0, y: 15500, out: [1] },
+      3: { name: "Near", kind: "normal", x: 100, y: 0, out: [1] },
+    },
+  };
+  const ctx = mockContext();
+  drawTree(ctx, bridgeFixture, computeTreeDiff([1, 2, 3], null),
+    { cx: 50, cy: 0, zoom: 1 }, { width: 800, height: 600 }, null);
+  assert.equal(ctx.calls.lineTo, 1, "only the non-bridge edge is drawn");
 });
 
 test("static checks: zero deps, no innerHTML use, placeholder removed", () => {

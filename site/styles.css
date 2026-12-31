@@ -306,3 +306,39 @@ ul.plain li:last-child { border-bottom: none; }
   .tree-canvas { height: 360px; }
 }
 .panel > .tree-legend { margin: 8px 0 0; }
+.tree-progression {
+  display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
+  margin-bottom: 6px;
+}
+.tree-prog-note { font-size: 0.92em; margin-bottom: 6px; }
+
+/* Entity hover detail tooltip */
+.entity-hoverable {
+  text-decoration: underline dotted var(--border-hi);
+  text-underline-offset: 2px;
+}
+.entity-tooltip {
+  position: fixed; z-index: 30; max-width: min(320px, 90vw);
+  background: var(--surface-2); border: 1px solid var(--border-hi);
+  border-radius: 8px; padding: 10px 12px; pointer-events: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  overflow-wrap: anywhere;
+}
+.entity-tooltip-head {
+  display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+  margin-bottom: 6px;
+}
+.entity-tooltip-name { color: var(--gold); font-weight: 600; }
+.entity-tooltip-name.is-gem { color: var(--cyan); }
+.entity-tooltip-tags {
+  display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px;
+}
+.entity-tooltip-summary { color: var(--text); margin-bottom: 4px; }
+.entity-tooltip-stats { margin-bottom: 4px; font-size: 0.92em; }
+.entity-tooltip-stats li { color: var(--text-muted); padding: 2px 0; }
+.entity-tooltip-hint { font-size: 0.85em; margin-top: 4px; }
+
+/* Changelog collapsible */
+.changelog-item { padding: 4px 0; }
+.changelog-details { margin-top: 6px; }
+.changelog-details summary { cursor: pointer; padding: 4px 0; }
