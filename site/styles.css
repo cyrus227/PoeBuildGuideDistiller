@@ -318,9 +318,11 @@ ul.plain li:last-child { border-bottom: none; }
   text-underline-offset: 2px;
 }
 .entity-tooltip {
-  position: fixed; z-index: 30; max-width: min(320px, 90vw);
+  position: fixed; z-index: 30;
+  width: min(380px, calc(100vw - 24px));
+  max-height: min(85vh, 720px); overflow-y: auto; overscroll-behavior: contain;
   background: var(--surface-2); border: 1px solid var(--border-hi);
-  border-radius: 8px; padding: 10px 12px; pointer-events: none;
+  border-radius: 8px; padding: 10px 12px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
   overflow-wrap: anywhere;
 }
@@ -333,9 +335,10 @@ ul.plain li:last-child { border-bottom: none; }
 .entity-tooltip-tags {
   display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 6px;
 }
-.entity-tooltip-summary { color: var(--text); margin-bottom: 4px; }
-.entity-tooltip-stats { margin-bottom: 4px; font-size: 0.92em; }
-.entity-tooltip-stats li { color: var(--text-muted); padding: 2px 0; }
+.entity-tooltip-summary { color: var(--text); margin-bottom: 8px; line-height: 1.45; }
+.entity-tooltip-stats { margin-bottom: 4px; font-size: 0.92em; line-height: 1.4; }
+.entity-tooltip-stats li { color: var(--text-muted); padding: 2px 0; border-bottom: 1px solid var(--border); }
+.entity-tooltip-stats li:last-child { border-bottom: none; }
 .entity-tooltip-hint { font-size: 0.85em; margin-top: 4px; }
 
 /* Changelog collapsible */
