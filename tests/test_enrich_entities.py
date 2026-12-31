@@ -81,8 +81,8 @@ skills["SnipersMarkPlayer"] = {
 \t\t\t\t"base_deal_no_damage",
 \t\t\t},
 \t\t\tlevels = {
-\t\t\t\t[1] = { 4000, actorLevel = 1, },
-\t\t\t\t[20] = { 6000, actorLevel = 90, },
+\t\t\t\t[1] = { 4000, baseMultiplier = 0.75, statInterpolation = { 1, }, actorLevel = 1, },
+\t\t\t\t[20] = { 6000, baseMultiplier = 2.72, statInterpolation = { 1, }, actorLevel = 90, },
 \t\t\t},
 \t\t},
 \t}
@@ -200,6 +200,11 @@ class GemTests(unittest.TestCase):
         self.assertIn("mark_duration_ms = 4000 (level 1) – 6000 (level 20)",
                       detail["stats"])
         self.assertIn("base_deal_no_damage", detail["stats"])
+        # Named level fields must not leak onto boolean flag stats.
+        self.assertFalse(any("base_deal_no_damage =" in line
+                             for line in detail["stats"]))
+        self.assertFalse(any("0.75" in line or "2.72" in line
+                             for line in detail["stats"]))
 
         support = enrich_mod.gem_detail(gems["Feeding Frenzy II"], skills)
         self.assertIn("Requires Skill Types: CreatesMinion", support["stats"])

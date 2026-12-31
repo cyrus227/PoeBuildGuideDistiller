@@ -319,7 +319,7 @@ ul.plain li:last-child { border-bottom: none; }
 }
 .entity-tooltip {
   position: fixed; z-index: 30;
-  width: min(380px, calc(100vw - 24px));
+  max-width: min(380px, calc(100vw - 24px));
   max-height: min(85vh, 720px); overflow-y: auto; overscroll-behavior: contain;
   background: var(--surface-2); border: 1px solid var(--border-hi);
   border-radius: 8px; padding: 10px 12px;

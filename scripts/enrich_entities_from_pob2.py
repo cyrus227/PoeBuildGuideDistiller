@@ -365,6 +365,46 @@ def _level_lines(fields, natural_max_level):
     return lines
 
 
+def _positional_numbers(body):
+    """Top-level unnamed numeric items of a Lua table body, in order.
+
+    Named fields (baseMultiplier = 0.75, actorLevel = 1, ...) and nested
+    tables (statInterpolation = { 1, }) are not positional stat values and
+    must not shift onto the stat id list.
+    """
+    values = []
+    depth = 0
+    item_start = 0
+    i = 0
+    items = []
+    while i < len(body):
+        ch = body[i]
+        if body.startswith("--", i):
+            end = body.find("\n", i)
+            i = len(body) if end < 0 else end
+            continue
+        if ch in "\"'":
+            i += 1
+            while i < len(body) and body[i] != ch:
+                i += 2 if body[i] == "\\" else 1
+            i += 1
+            continue
+        if ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+        elif ch == "," and depth == 0:
+            items.append(body[item_start:i])
+            item_start = i + 1
+        i += 1
+    items.append(body[item_start:])
+    for item in items:
+        item = item.strip()
+        if re.fullmatch(r"-?\d+(?:\.\d+)?", item):
+            values.append(_lua_number(item))
+    return values
+
+
 def _stat_set_lines(fields, natural_max_level, prefix):
     lines = []
     for _, body in sorted(_indexed_entries(fields.get("statSets")).items()):
@@ -379,10 +419,7 @@ def _stat_set_lines(fields, natural_max_level, prefix):
         stat_ids = _string_list(entry.get("stats"))
         level_values = {}
         for level, level_body in _indexed_entries(entry.get("levels")).items():
-            values = re.findall(r"(?<![\w.])-?\d+(?:\.\d+)?",
-                                level_body.split("statInterpolation")[0]
-                                .split("actorLevel")[0])
-            level_values[level] = [_lua_number(v) for v in values]
+            level_values[level] = _positional_numbers(level_body)
         if stat_ids and level_values:
             top = (natural_max_level if natural_max_level in level_values
                    else max(level_values))

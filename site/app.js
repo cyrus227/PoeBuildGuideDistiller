@@ -785,9 +785,9 @@ function renderTree(build, state) {
     facts.append(li);
   };
   fact("Keystones", (tree.keystones ?? []).length > 0
-    ? tree.keystones.join(" · ") : "?");
+    ? renderRichText(tree.keystones.join(" · "), state.entityIndex) : "?");
   fact("昇華順序", (tree.ascendancy_order ?? []).length > 0
-    ? tree.ascendancy_order.join(" → ") : "?");
+    ? renderRichText(tree.ascendancy_order.join(" → "), state.entityIndex) : "?");
   fact("Anoint", tree.anoint ? renderRichText(tree.anoint, state.entityIndex) : "?");
   treePanel.append(facts);
   const buildNodes = (Array.isArray(tree.nodes) ? tree.nodes : [])
