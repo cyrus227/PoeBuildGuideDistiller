@@ -4,10 +4,17 @@
     "name": "Spirit Walker",
     "name_zh": null,
     "kind": "ascendancy",
-    "poe2db_slug": null,
+    "poe2db_slug": "Spirit_Walker",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 63493,
+    "detail": {
+      "tags": [
+        "Ascendancy"
+      ],
+      "summary": "",
+      "stats": []
+    }
   },
   {
     "id": "skill_gem:tame-beast",
@@ -21,13 +28,30 @@
     "detail": {
       "tags": [
         "Companion",
-        "Minion",
-        "Spirit"
+        "Persistent",
+        "Duration"
       ],
-      "summary": "馴服稀有野獸作為永久夥伴，繼承其詞綴與靈氣。",
+      "summary": "Conjure Azmeri wisps to engulf a Rare Beast for a duration, Hindering them. If you defeat the Beast while it is engulfed in wisps, it will be captured by this gem, transforming the gem to instead allow you to summon the Beast as a Reviving Companion.",
       "stats": [
-        "保留 Spirit 召喚已捕獲的野獸夥伴",
-        "可繼承野獸本體光環與攻擊詞綴"
+        "Tier: 7",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 22 (level 1) – 99 (level 20)",
+        "Quality: base_skill_effect_duration = 80",
+        "Alt Quality: base_mana_cost_-% = 2.5",
+        "Effectiveness: 0.055",
+        "spell_maximum_action_distance_+% = -82",
+        "movement_speed_+%_final_while_performing_action = -70",
+        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "movement_speed_while_performing_action_locked_duration_% = 50",
+        "tame_beast_hinder_% = 30",
+        "base_skill_effect_duration = 8000 (level 1) – 11800 (level 20)",
+        "base_deal_no_damage",
+        "skill_can_see_monster_categories",
+        "can_perform_skill_while_moving",
+        "quality_display_base_skill_effect_duration_is_gem",
+        "display_tame_beast_mod_limit",
+        "usable_with_talisman"
       ]
     }
   },
@@ -42,14 +66,23 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Minion",
         "Companion",
-        "Spirit"
+        "Persistent",
+        "Physical",
+        "Pack"
       ],
-      "summary": "召喚狼群夥伴協同近戰攻擊與分擔仇恨。",
+      "summary": "Activate to summon a Pack of Wolf Companions.",
       "stats": [
-        "保留 Spirit 召喚多名狼群夥伴",
-        "吃 Minion 與 Companion 傷害加成"
+        "Tier: 8",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: skill_wolf_pack_size = 0.05",
+        "Alt Quality: active_skill_minion_attack_speed_+%_final = 1",
+        "Effectiveness: 0.09272",
+        "skill_minion_summon_delay_interval_ms = 100",
+        "skill_wolf_pack_size = 3 (level 1) – 6 (level 20)",
+        "is_resummoning_minion",
+        "display_statset_no_hit_damage"
       ]
     }
   },
@@ -64,14 +97,19 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Minion",
         "Companion",
-        "Buff"
+        "Persistent",
+        "Physical"
       ],
-      "summary": "召喚自然守護靈協助前排承傷與提供防禦支援。",
+      "summary": "Call upon a Bear Spirit Companion to maul your foes. The Bear Spirit leaps at enemies to Maim them, Leeches Life with its slam, and periodically roars to Intimidate enemies. The Bear Spirit does not count toward your Companion limit.",
       "stats": [
-        "召喚物前排牽制與近戰輸出",
-        "吃 Minion 生命與防禦詞綴"
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: active_skill_minion_damage_+%_final = 1",
+        "Quality: active_skill_minion_life_+%_final = 1",
+        "Effectiveness: 0.055",
+        "skill_desired_amount_override = 1",
+        "is_resummoning_minion"
       ]
     }
   },
@@ -86,14 +124,31 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Spell",
-        "Minion",
+        "Buff",
+        "AoE",
         "Duration"
       ],
-      "summary": "獻祭召喚物插下骨刺圖騰，大幅強化周圍召喚物攻擊與傷害。",
+      "summary": "Skewer a Skeleton on a bone spike to send nearby Minions into a frenzy as long as the spike remains, making their skills faster and harder hitting. \nThe bone spike is itself a Minion. If it dies, the effect ends immediately.",
       "stats": [
-        "需要可獻祭的召喚物或屍體",
-        "範圍內召喚物獲得額外傷害與攻速"
+        "Tier: 5",
+        "Cast Time: 0.6",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 25 (level 1) – 110 (level 20)",
+        "Quality: active_skill_base_area_of_effect_radius = 1.2",
+        "Alt Quality: pain_offering_attack_and_cast_speed_+% = 1",
+        "Effectiveness: 0.055",
+        "base_skill_effect_duration = 6000",
+        "base_secondary_skill_effect_duration = 6000",
+        "active_skill_base_area_of_effect_radius = 60",
+        "movement_speed_+%_final_while_performing_action = -70",
+        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "movement_speed_while_performing_action_locked_duration_% = 50",
+        "base_number_of_pain_offerings_allowed = 1",
+        "pain_offering_attack_and_cast_speed_+% = 20 (level 1) – 29 (level 20)",
+        "pain_offering_damage_+% = 20 (level 1) – 58 (level 20)",
+        "can_perform_skill_while_moving",
+        "display_statset_no_hit_damage",
+        "quality_display_active_skill_base_area_of_effect_radius_is_gem"
       ]
     }
   },
@@ -108,14 +163,26 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Mark",
-        "Spell",
-        "Critical"
+        "Duration"
       ],
-      "summary": "標記單體目標，使其更容易遭受暴擊並放大暴擊傷害。",
+      "summary": "Mark a target. The next Critical Hit the target receives Activates the Mark, Consuming it to deal extra damage and grant you a Frenzy Charge, with higher Rarity monsters granting additional Charges.",
       "stats": [
-        "對標記目標提高暴擊率與暴擊加成",
-        "暴擊命中時可觸發印記效果"
+        "Tier: 7",
+        "Cast Time: 0.5",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 18 (level 1) – 79 (level 20)",
+        "Quality: enemy_additional_critical_strike_multiplier_against_self = 0.75",
+        "Alt Quality: gem_quality_marked_enemy_damage_dealt_+%_final = -0.5",
+        "Effectiveness: 0.09272",
+        "base_skill_effect_duration = 8000",
+        "movement_speed_+%_final_while_performing_action = -70",
+        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "movement_speed_while_performing_action_locked_duration_% = 50",
+        "number_of_marks_allowed_per_type = 1",
+        "skill_specific_stat_description_mode = 1",
+        "enemy_additional_critical_strike_multiplier_against_self = 20 (level 1) – 77 (level 20)",
+        "base_deal_no_damage",
+        "can_perform_skill_while_moving"
       ]
     }
   },
@@ -130,15 +197,31 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Curse",
-        "Chaos",
         "AoE",
-        "Duration"
+        "Chaos",
+        "Duration",
+        "Curse",
+        "Repeatable"
       ],
-      "summary": "詛咒範圍內敵人，降低其混沌抗性。",
+      "summary": "Curse all targets in an area after a short delay, lowering their Chaos Resistance.",
       "stats": [
-        "降低受詛咒敵人的 Chaos Resistance",
-        "Boss 戰與混沌／凋零流派核心增傷"
+        "Tier: 9",
+        "Cast Time: 0.7",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 41 (level 1) – 178 (level 20)",
+        "Quality: curse_effect_+% = 0.5",
+        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
+        "Effectiveness: 0.09272",
+        "curse_delay_duration_ms = 1500",
+        "movement_speed_+%_final_while_performing_action = -70",
+        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "movement_speed_while_performing_action_locked_duration_% = 50",
+        "base_skill_effect_duration = 8000 (level 1) – 9000 (level 20)",
+        "active_skill_base_area_of_effect_radius = 15 (level 1) – 31 (level 20)",
+        "base_skill_buff_chaos_damage_resistance_%_to_apply = -35 (level 1) – -49 (level 20)",
+        "skill_curses_cannot_apply_to_targets_above_level = 20 (level 1) – 0 (level 20)",
+        "base_deal_no_damage",
+        "can_perform_skill_while_moving"
       ]
     }
   },
@@ -153,13 +236,40 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Debuff",
-        "Attack"
+        "Attack",
+        "Trigger",
+        "Melee",
+        "AoE",
+        "Nova"
       ],
-      "summary": "威嚇目標，使其承受更多攻擊傷害。",
+      "summary": "Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
       "stats": [
-        "對敵人施加 Intimidate 狀態",
-        "提高目標承受的攻擊傷害"
+        "Tier: 3",
+        "Cast Time: 0.8",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 19 (level 1) – 85 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0",
+        "Alt Quality: warcry_speed_+% = 2",
+        "Intimidate: Effectiveness: 0.055",
+        "Intimidate: warcry_empowers_per_X_monster_power = 10",
+        "Intimidate: warcry_empowers_per_X_monster_power_mp_cap = 50",
+        "Intimidate: active_skill_base_area_of_effect_radius = 40",
+        "Intimidate: movement_speed_+%_final_while_performing_action = -70",
+        "Intimidate: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Intimidate: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Intimidate: warcry_intimidate_for_ms = 8000",
+        "Intimidate: skill_specific_stat_description_mode = 1",
+        "Intimidate: insulting_cry_max_triggered_shockwaves_per_action = 5 (level 1) – 7 (level 20)",
+        "Intimidate: cannot_cancel_skill_before_contact_point",
+        "Intimidate: can_perform_skill_while_moving",
+        "Intimidate: warcry_minimum_benefit_if_monster_power_present",
+        "Intimidate: base_skill_show_average_damage_instead_of_dps",
+        "Shockwave: Effectiveness: 0.055",
+        "Shockwave: active_skill_base_area_of_effect_radius = 14",
+        "Shockwave: active_skill_hit_damage_stun_multiplier_+%_final = 100",
+        "Shockwave: is_area_damage",
+        "Shockwave: secondary_skill_triggered_by_primary_skill_of_gem",
+        "Shockwave: attack_is_melee_override"
       ]
     }
   },
@@ -174,14 +284,35 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Persistent",
-        "Spirit",
-        "Evasion"
+        "Trigger",
+        "AoE",
+        "Staged"
       ],
-      "summary": "常駐閃避光環，隨時間疊層提高閃避並在受擊時反擊擊退。",
+      "summary": "While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to Trigger Gale Force, damaging and Knocking Back enemies around you.",
       "stats": [
-        "保留 Spirit，未受近戰命中時疊加閃避率",
-        "受擊時消耗層數造成範圍反擊"
+        "Tier: 4",
+        "Weapon: Any Martial Weapon",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Buff: Effectiveness: 0.055",
+        "Buff: wind_dancer_maximum_number_of_stages = 3",
+        "Buff: wind_dancer_evasion_rating_+%_final_per_stage = 10",
+        "Buff: wind_dancer_stages_gained_every_x_ms = 1500 (level 1) – 1120 (level 20)",
+        "Buff: base_deal_no_damage",
+        "Gale Force: Effectiveness: 0.055",
+        "Gale Force: chance_to_trigger_wind_dancer_on_taken_hit_% = 100",
+        "Gale Force: active_skill_base_area_of_effect_radius = 16",
+        "Gale Force: wind_dancer_damage_+%_final_per_stage = 50",
+        "Gale Force: wind_dancer_area_of_effect_+%_final_per_stage = 100",
+        "Gale Force: wind_dancer_knockback_+%_final_per_stage = 25",
+        "Gale Force: global_knockback",
+        "Gale Force: triggerable_in_any_set",
+        "Gale Force: quality_display_active_skill_base_area_of_effect_radius_is_gem",
+        "Gale Force: visual_hit_effect_physical_is_wind",
+        "Gale Force: is_area_damage",
+        "Gale Force: attack_is_not_melee_override"
       ]
     }
   },
@@ -196,14 +327,21 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Minion",
-        "Spirit",
-        "Spell"
+        "Persistent",
+        "Undead"
       ],
-      "summary": "召喚骷髏牧師，自動治療並復活其他骷髏召喚物。",
+      "summary": "Activate to summon Reviving Skeletal Clerics that heal other minions and revive fallen Skeletons.",
       "stats": [
-        "保留 Spirit，持續為友方召喚物回復生命",
-        "可復活陣亡的骷髏單位"
+        "Tier: 13",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: skeletal_cleric_revived_skeletons_immune_for_X_ms = 150",
+        "Alt Quality: minion_damage_taken_+% = -1",
+        "Effectiveness: 0.055",
+        "display_minion_monster_type = 2",
+        "skeletal_graft_buff_effect_magnitude = 15",
+        "is_resummoning_minion",
+        "display_statset_no_hit_damage"
       ]
     }
   },
@@ -218,14 +356,43 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
         "Projectile",
-        "AoE"
+        "AoE",
+        "Duration",
+        "Repeatable",
+        "Wind"
       ],
-      "summary": "釋放高速旋轉的龍捲風投射物，穿透並反覆命中路徑敵人。",
+      "summary": "Whip up a twister with a flick of your Spear. The twister moves forward erratically, Blinding and repeatedly Hitting enemies within. If a twister touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional twisters that deal more damage. Passing over Elemental Ground Surfaces or Consuming an elemental Whirlwind will grant twisters extra damage of that element.",
       "stats": [
-        "可吸收旋風區域的元素地面效果",
-        "適合高速清圖與多段命中"
+        "Tier: 1",
+        "Weapon: Spear",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 4 (level 1) – 32 (level 20)",
+        "Quality: twister_%_chance_for_additional_twister = 1",
+        "Alt Quality: active_skill_quality_duration_+%_final = 1",
+        "Effectiveness: 0.055",
+        "base_skill_effect_duration = 3000",
+        "movement_speed_+%_final_while_performing_action = -70",
+        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "movement_speed_while_performing_action_locked_duration_% = 50",
+        "twister_base_movement_speed = 30",
+        "twister_damage_+%_final_per_whirling_slash_stage = 80",
+        "active_skill_base_area_of_effect_radius = 5",
+        "twister_hit_interval_ms = 1000",
+        "attacks_chance_to_blind_on_hit_% = 100",
+        "twister_gain_%_elemental_damage_of_corresponding_type = 50",
+        "minimum_per_projectile_spread_angle_degrees = 15",
+        "twister_bounce_check_angle = 360",
+        "main_hand_weapon_range_+ = 65",
+        "can_perform_skill_while_moving",
+        "is_area_damage",
+        "skill_can_add_multiple_charges_per_action",
+        "twister_consumes_wind_storm",
+        "visual_hit_effect_physical_is_wind",
+        "base_is_projectile",
+        "always_pierce",
+        "active_skill_ignore_setting_aim_stance"
       ]
     }
   },
@@ -240,15 +407,49 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
         "Melee",
-        "Movement",
-        "AoE"
+        "Strike",
+        "AoE",
+        "Staged",
+        "Wind"
       ],
-      "summary": "向前突進斬擊並製造旋風領域，為後續技能鋪場。",
+      "summary": "Perform a circular slash that kicks up a Whirlwind around you, Slowing enemies and Blinding them in its area of effect. Leaving the area collapses the storm, dealing damage and causing Knockback.",
       "stats": [
-        "位移兼清怪，產生旋風範圍",
-        "可與 Twister 連動強化投射物"
+        "Tier: 1",
+        "Weapon: Spear",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 5 (level 1) – 39 (level 20)",
+        "Quality: sandstorm_swipe_storm_damage_+%_final_per_stage = 2",
+        "Alt Quality: windstorm_gain_all_damage_%_as_corresponding_element_if_empowered = 0.75",
+        "Melee: Effectiveness: 0.055",
+        "Melee: generic_knockback_+%_final_at_min_distance = 50",
+        "Melee: generic_knockback_+%_final_at_max_distance = -90",
+        "Melee: generic_knockback_distance_limit = 15",
+        "Melee: melee_conditional_step_distance = 26",
+        "Melee: visual_hit_effect_physical_is_wind",
+        "Melee: is_area_damage",
+        "Melee: sandstorm_swipe_display",
+        "Melee: global_knockback",
+        "Melee: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Whirlwind: Effectiveness: 0.055",
+        "Whirlwind: melee_conditional_step_distance = 26",
+        "Whirlwind: active_skill_base_area_of_effect_radius = 18",
+        "Whirlwind: sandstorm_swipe_storm_radius_+_per_stage = 3",
+        "Whirlwind: base_knockback_distance = 250",
+        "Whirlwind: whirling_slash_knockback_distance_+%_final_per_stage = 10",
+        "Whirlwind: active_skill_base_slow_debuff_movement_speed_+%_final = -30",
+        "Whirlwind: sandstorm_swipe_storm_damage_+%_final_per_stage = 150",
+        "Whirlwind: sandstorm_swipe_max_stages = 3",
+        "Whirlwind: windstorm_base_maximum_number_of_storms = 1",
+        "Whirlwind: windstorm_gain_all_damage_%_as_corresponding_element_if_empowered = 50",
+        "Whirlwind: sandstorm_swipe_nova_radius_+_per_stage = 3",
+        "Whirlwind: visual_hit_effect_physical_is_wind",
+        "Whirlwind: is_area_damage",
+        "Whirlwind: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Whirlwind: display_statset_hide_usage_stats",
+        "Whirlwind: quality_display_sandstorm_swipe_is_gem",
+        "Whirlwind: base_skill_show_average_damage_instead_of_dps"
       ]
     }
   },
@@ -263,14 +464,30 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Buff",
-        "Projectile"
+        "Buff"
       ],
-      "summary": "強化下一次弓／投射物攻擊，使其連續重複發射多次。",
+      "summary": "Ready a volley of arrows or spears, Empowering your next Repeatable Bow or Projectile Spear Attack to Repeat multiple times. Consumes your Frenzy Charges on use to add additional repeats.",
       "stats": [
-        "準備技能，消耗冷卻強化下次投射物攻擊",
-        "爆發打王或疊層常用"
+        "Tier: 5",
+        "Weapon: Spear, Bow",
+        "Cast Time: 0.7",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 11 (level 1) – 51 (level 20)",
+        "Quality: empower_barrage_damage_-%_final_with_repeated_projectiles = -0.25",
+        "Alt Quality: charge_skip_consume_chance_% = 0.5",
+        "Effectiveness: 0.09272",
+        "base_osm_duration = 5000",
+        "empowered_barrage_maximum_cooldown_ms = 30000",
+        "empower_barrage_base_number_of_barrage_repeats = 2",
+        "empower_barrage_number_of_barrage_repeats_per_frenzy_charge = 1",
+        "movement_speed_+%_final_while_performing_action = -70",
+        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "movement_speed_while_performing_action_locked_duration_% = 50",
+        "empower_barrage_damage_-%_final_with_repeated_projectiles = 50",
+        "empower_barrage_cooldown_%_of_attack_time = 600 (level 1) – 410 (level 20)",
+        "can_perform_skill_while_moving",
+        "base_deal_no_damage",
+        "active_skill_ignore_setting_aim_stance"
       ]
     }
   },
@@ -285,14 +502,21 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Persistent",
-        "Spirit",
-        "Utility"
+        "Trigger"
       ],
-      "summary": "自然系常駐增益技能，提供資源回復與作戰加成。",
+      "summary": "Empowers the next Projectile Skill you use, causing it to create additional Projectiles and fly faster.",
       "stats": [
-        "保留 Spirit 啟動常駐自然效果",
-        "搭配野獸／元素流派使用"
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: multishot_empowered_projectile_speed_+% = 1",
+        "Effectiveness: 0.055",
+        "feathered_ground_evasion_rating_+% = 30",
+        "feathered_ground_damage_on_full_life_+% = 40",
+        "owl_feather_buff_timer_ms = 8000",
+        "multishot_empowered_projectile_speed_+% = 20 (level 1) – 25 (level 20)",
+        "multishot_empowered_damage_%_to_gain_as_cold = 5 (level 1) – 8 (level 20)",
+        "base_deal_no_damage",
+        "skill_triggered_by_owl_feathers"
       ]
     }
   },
@@ -307,13 +531,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Minion"
       ],
-      "summary": "讓被輔助召喚物更具侵略性，提高傷害與攻速但承受略多傷害。",
+      "summary": "Supports Skills which create damageable Minions, making those Minions both deal and take more damage.",
       "stats": [
-        "召喚物獲得更多傷害與攻擊／施法速度",
-        "主力輸出召喚物核心輔助"
+        "Tier: 4",
+        "Requires Skill Types: CreatesMinion",
+        "Excludes Skill Types: MinionsAreUndamagable",
+        "Effectiveness: 0.09272",
+        "feeding_frenzy_minion_damage_taken_+%_final = 30",
+        "feeding_frenzy_minion_damage_+%_final = 35"
       ]
     }
   },
@@ -328,13 +555,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Minion"
+        "Minion",
+        "Persistent"
       ],
-      "summary": "放大召喚物體型、生命與物理傷害。",
+      "summary": "Supports Skills which summon Reviving Minions. Supported Minions are larger, have more Life, and deal more damage, but cost significantly more Spirit.",
       "stats": [
-        "提高被輔助召喚物最大生命與體型",
-        "增加召喚物攻擊傷害"
+        "Tier: 4",
+        "Requires Skill Types: Minion, Persistent, AND",
+        "Effectiveness: 0.055",
+        "minions_are_gigantic"
       ]
     }
   },
@@ -349,13 +578,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Critical"
+        "Support"
       ],
-      "summary": "大幅提高暴擊傷害加成，但略微降低基礎暴擊率。",
+      "summary": "Supports any Skill that Hits, causing it to deal more damage with Critical Hits but have less Critical Hit chance.",
       "stats": [
-        "顯著增加 Critical Damage Bonus",
-        "適合高暴率或必暴流派"
+        "Tier: 3",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.09272",
+        "base_critical_strike_multiplier_+ = 75",
+        "support_critical_damage_critical_strike_chance_+%_final = -20"
       ]
     }
   },
@@ -370,14 +601,17 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Attack",
-        "Rage"
+        "Melee"
       ],
-      "summary": "近戰／攻擊命中時穩定獲得 Rage 層數。",
+      "summary": "Supports Melee Attacks, causing them to grant Rage on Hit. Supported Skills have signficantly higher Attack speed while the user is not at maximum Rage.",
       "stats": [
-        "命中敵人時生成 Rage",
-        "無需裝備即可維持狂怒增傷"
+        "Tier: 5",
+        "Requires Skill Types: Melee",
+        "Effectiveness: 0.09272",
+        "gain_x_rage_on_melee_hit = 5",
+        "support_rage_attack_damage_+%_final = 0",
+        "support_rage_attack_speed_+%_while_not_at_maximum_rage = 10"
       ]
     }
   },
@@ -392,14 +626,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Attack",
-        "Speed"
+        "Attack"
       ],
-      "summary": "顯著提高被輔助攻擊技能的攻擊速度。",
+      "summary": "Supports Attacks, causing them to Attack faster.",
       "stats": [
-        "提供高額 More Attack Speed",
-        "大幅改善攻擊手感與每秒段數"
+        "Tier: 4",
+        "Requires Skill Types: Attack",
+        "Excludes Skill Types: Herald, NoAttackOrCastTime",
+        "Effectiveness: 0.09272",
+        "attack_speed_+% = 20"
       ]
     }
   },
@@ -414,14 +649,17 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
+        "Attack",
         "Melee",
         "Physical"
       ],
-      "summary": "以略降攻速換取高額近戰物理傷害。",
+      "summary": "Supports Melee Attacks, boosting their Physical damage at the cost of Attack Speed.",
       "stats": [
-        "提供 More Melee Physical Damage",
-        "微幅降低攻擊速度"
+        "Tier: 4",
+        "Requires Skill Types: Melee",
+        "Effectiveness: 0.09272",
+        "support_melee_physical_damage_+%_final = 35",
+        "support_melee_physical_damage_attack_speed_+%_final = -10"
       ]
     }
   },
@@ -436,13 +674,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Physical"
       ],
-      "summary": "提高被輔助技能的最大物理傷害上限。",
+      "summary": "Supports Skills which deal damage, increasing the maximum Physical damage of their Hits.",
       "stats": [
-        "放大物理傷害區間上限（Maximum Physical Damage）",
-        "搭配高基底物理武器或盾牌效益佳"
+        "Tier: 5",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.055",
+        "support_heft_maximum_physical_damage_+%_final = 30"
       ]
     }
   },
@@ -457,14 +696,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Companion",
-        "Defence"
+        "Minion"
       ],
-      "summary": "將玩家承受的部分命中傷害轉嫁給夥伴吸收。",
+      "summary": "Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage you would otherwise have taken, but have lowered maximum Life.",
       "stats": [
-        "部分來自擊中的傷害由 Companion 分擔",
-        "夥伴流派關鍵減傷輔助"
+        "Tier: 2",
+        "Requires Skill Types: Companion",
+        "Excludes Skill Types: MinionsAreUndamagable",
+        "Effectiveness: 0.055",
+        "support_trusty_companion_minion_life_+%_final = -30",
+        "support_loyalty_parent_damage_takes_%_from_companion_life = 10"
       ]
     }
   },
@@ -479,13 +720,18 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Chaos"
+        "Chaos",
+        "Duration"
       ],
-      "summary": "使被輔助技能附加額外混沌傷害，並於命中時疊加 Withered。",
+      "summary": "Supports any Skill that Hits, giving it a chance to Wither targets on Hit.",
       "stats": [
-        "命中施加 Withered 提高目標承受混沌傷害",
-        "混沌／召喚混傷核心 debuff 輔助"
+        "Tier: 1",
+        "Requires Skill Types: Hit",
+        "Adds Skill Types: Duration",
+        "Effectiveness: 0.09272",
+        "support_withered_base_duration_ms = 4000",
+        "withered_on_hit_chance_%_for_every_100%_target_ailment_threshold_dealt_as_chaos_damage = 175",
+        "wither_on_hit_chance_rollovercapped"
       ]
     }
   },
@@ -500,13 +746,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Chaos"
       ],
-      "summary": "賦予被輔助技能額外混沌傷害，並強化混沌輸出。",
+      "summary": "Supports any Skill that Hits, causing it to Gain Chaos damage but cost more Mana.",
       "stats": [
-        "獲得額外 Chaos Damage",
-        "適合純混沌或凋零體系"
+        "Tier: 3",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.09272",
+        "non_skill_base_all_damage_%_to_gain_as_chaos = 20"
       ]
     }
   },
@@ -521,14 +768,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Poison",
-        "Armour"
+        "Physical",
+        "Chaos"
       ],
-      "summary": "使技能造成的中毒同時破壞敵人護甲。",
+      "summary": "Supports any Skill that Hits, causing Poison it applies to also Break target Armour. Cannot Support Skills that Consume Fully Broken Armour.",
       "stats": [
-        "施加 Poison 時同步累積 Armour Break",
-        "物理／中毒流派破甲工具"
+        "Tier: 1",
+        "Requires Skill Types: Hit",
+        "Excludes Skill Types: ConsumesFullyBrokenArmour",
+        "Effectiveness: 0.055",
+        "armour_break_for_%_of_poison_damage_over_poison_duration = 30"
       ]
     }
   },
@@ -543,14 +792,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Minion",
-        "Defence"
+        "Minion"
       ],
-      "summary": "強化召喚物坦度與防禦行為，使其優先保護玩家。",
+      "summary": "Supports Skills which create damageable Minions, making those Minions both take and deal less damage.",
       "stats": [
-        "提高召喚物生命與減傷",
-        "適合功能型或前排輔助召喚物"
+        "Tier: 3",
+        "Requires Skill Types: CreatesMinion",
+        "Excludes Skill Types: MinionsAreUndamagable",
+        "Effectiveness: 0.09272",
+        "support_minion_defensive_stance_minion_damage_taken_+%_final = -40",
+        "support_meat_shield_minion_damage_+%_final = -40"
       ]
     }
   },
@@ -565,14 +816,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Offering",
-        "Minion"
+        "Support"
       ],
-      "summary": "強化獻祭技能效果與增益強度。",
+      "summary": "Supports Offering Skills. Supported Skills have increased Buff effect and deal more damage, but will target an additional skeletal Minion when cast. If there is not an additional skeletal Minion to target, no damage or Buff effect will be granted.",
       "stats": [
-        "放大 Offering 提供的傷害與BUFF幅度",
-        "Pain Offering 常用增幅輔助"
+        "Tier: 2",
+        "Requires Skill Types: Offering",
+        "Effectiveness: 0.055",
+        "support_danse_macabre_offering_skill_damage_+%_final_if_consumed_additional_skeleton = 30",
+        "offering_spells_effect_+%_if_consumed_additional_skeleton = 30",
+        "skill_offering_targets_an_additional_skeleton"
       ]
     }
   },
@@ -587,13 +840,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Duration"
       ],
-      "summary": "顯著延長被輔助技能、光環或異常狀態的持續時間。",
+      "summary": "Supports any Skill with a duration, making that duration longer.",
       "stats": [
-        "提供 More Skill Effect Duration",
-        "減少補 BUFF／詛咒／獻祭頻率"
+        "Tier: 3",
+        "Requires Skill Types: Duration",
+        "Effectiveness: 0.09272",
+        "support_more_duration_skill_effect_duration_+%_final = 35"
       ]
     }
   },
@@ -608,13 +862,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "AoE"
       ],
-      "summary": "大幅擴大被輔助技能的效果範圍。",
+      "summary": "Supports any Skill with an area of effect, making it larger.",
       "stats": [
-        "提供 More Area of Effect",
-        "清圖與覆蓋率核心輔助"
+        "Tier: 3",
+        "Requires Skill Types: Area, MinionsCanExplode",
+        "Effectiveness: 0.09272",
+        "base_skill_area_of_effect_+% = 45"
       ]
     }
   },
@@ -629,13 +884,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Cooldown"
+        "Support"
       ],
-      "summary": "縮短被輔助技能的冷卻恢復時間。",
+      "summary": "Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover. Cannot Support the Skills of Minions.",
       "stats": [
-        "提高 Cooldown Recovery Rate",
-        "讓戰吼、重裝或爆發技能更頻繁施放"
+        "Tier: 4",
+        "Requires Skill Types: Cooldown, AffectedByCooldownRate",
+        "Effectiveness: 0.055",
+        "support_cooldown_reduction_cooldown_recovery_+% = 40"
       ]
     }
   },
@@ -650,13 +906,23 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Mark"
+        "Spell",
+        "Trigger",
+        "AoE",
+        "Mark",
+        "Duration"
       ],
-      "summary": "強化印記技能並於觸發時賦予額外充能效果。",
+      "summary": "Supports Mark Skills, causing them to Trigger Charged Mark when they are Activated. Charged Mark creates Shocked Ground at the target's location.",
       "stats": [
-        "輔助 Mark 技能提供額外增益或能量回復",
-        "搭配 Sniper's Mark 使用"
+        "Tier: 5",
+        "Requires Skill Types: Mark",
+        "Charged Mark: Effectiveness: 0.055",
+        "Charged Mark: support_trigger_shocked_ground_on_mark_activate",
+        "Charged Mark: Effectiveness: 0.055",
+        "Charged Mark: chance_to_trigger_shocked_ground_on_mark_activated_% = 100",
+        "Charged Mark: base_skill_effect_duration = 6000",
+        "Charged Mark: active_skill_base_area_of_effect_radius = 14",
+        "Charged Mark: triggerable_in_any_set"
       ]
     }
   },
@@ -671,13 +937,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Mark"
+        "Mark",
+        "Physical"
       ],
-      "summary": "強化印記對單體目標的易傷與終結效益。",
+      "summary": "Supports Mark Skills. Armour Break applied to targets affected by Supported Marks is more effective.",
       "stats": [
-        "放大 Mark 目標的易傷或減益效果",
-        "針對精英／Boss 單體強化"
+        "Tier: 4",
+        "Requires Skill Types: Mark",
+        "Effectiveness: 0.055",
+        "marked_enemy_armour_break_taken_+% = 40"
       ]
     }
   },
@@ -692,14 +960,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Mark",
-        "Duration"
+        "Mark"
       ],
-      "summary": "延長或自動維持印記存在，降低手動補標頻率。",
+      "summary": "Supports Mark Skills, causing them to not be Consumed the first time they are Activated.",
       "stats": [
-        "大幅提升 Mark 持續性",
-        "改善打王操作流暢度"
+        "Tier: 3",
+        "Requires Skill Types: Mark",
+        "Effectiveness: 0.055",
+        "marks_avoid_consumption_when_first_activated"
       ]
     }
   },
@@ -714,13 +982,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Curse"
       ],
-      "summary": "提高被輔助詛咒的效果強度，但略增魔耗。",
+      "summary": "Supports Curse Skills, magnifying their power.",
       "stats": [
-        "提供 Increased Curse Effect",
-        "直接放大降抗幅度"
+        "Tier: 5",
+        "Requires Skill Types: AppliesCurse, IsBlasphemy",
+        "Effectiveness: 0.055",
+        "curse_effect_+% = 25"
       ]
     }
   },
@@ -735,14 +1004,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Curse",
-        "AoE"
+        "AoE",
+        "Curse"
       ],
-      "summary": "受詛咒敵人死亡時，將詛咒擴散至周圍其他敵人。",
+      "summary": "Supports Curses, spreading their effects when a Cursed target dies.",
       "stats": [
-        "擊殺時自動傳染詛咒",
-        "大幅減少清圖補詛咒次數"
+        "Tier: 2",
+        "Requires Skill Types: AppliesCurse",
+        "Adds Skill Types: Area",
+        "Effectiveness: 0.09272",
+        "transfer_hexes_to_X_nearby_enemies_on_kill = 1"
       ]
     }
   },
@@ -757,13 +1028,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Chaos"
       ],
-      "summary": "直接提升被輔助混沌技能的寶石等級。",
+      "summary": "Supports Chaos Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
       "stats": [
-        "+1 Level to Supported Chaos Skill Gems",
-        "對吃等級的詛咒與法術效益極高"
+        "Tier: 5",
+        "Requires Skill Types: Chaos",
+        "Excludes Skill Types: SingleLevelSkill",
+        "Effectiveness: 0.055",
+        "supported_chaos_skill_gem_level_+ = 1"
       ]
     }
   },
@@ -778,13 +1051,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Utility"
+        "Support"
       ],
-      "summary": "降低被輔助技能的魔力或其他資源消耗。",
+      "summary": "Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit.",
       "stats": [
-        "減少技能消耗（Reduced Cost）",
-        "緩解高頻施放或高魔耗壓力"
+        "Tier: 4",
+        "Excludes Skill Types: Persistent",
+        "Effectiveness: 0.09272",
+        "support_inspiration_cost_+%_final = -40"
       ]
     }
   },
@@ -799,14 +1073,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Physical",
         "Attack"
       ],
-      "summary": "命中時有機率殘廢敵人，降低其移速並增加承受物理傷害。",
+      "summary": "Supports Attacks that Hit, causing them to Maim targets.",
       "stats": [
-        "施加 Maim 減速並放大物理易傷",
-        "物理攻擊與召喚物常用輔助"
+        "Tier: 2",
+        "Requires Skill Types: Attack, Hit, AND",
+        "Adds Skill Types: AppliesMaim",
+        "Effectiveness: 0.09272",
+        "maim_on_hit_% = 100"
       ]
     }
   },
@@ -821,13 +1096,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Blind"
+        "Support"
       ],
-      "summary": "賦予或強化致盲效果，降低敵人命中率與閃避。",
+      "summary": "Supports any Skill that Hits, causing Blind it inflicts to have increased effect.",
       "stats": [
-        "命中機率施加 Blind",
-        "低成本提升閃避流派生存"
+        "Tier: 5",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.055",
+        "blind_effect_+% = 40"
       ]
     }
   },
@@ -842,13 +1118,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Utility"
+        "Support"
       ],
-      "summary": "使被輔助技能命中時將敵人擊退。",
+      "summary": "Supports any Skill that Hits, causing it to Knock Back targets.",
       "stats": [
-        "命中附加 Knockback",
-        "搭配 Wind Dancer 等反擊技能拉開距離"
+        "Tier: 3",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.09272",
+        "generic_knockback_distance_limit = 30",
+        "support_arms_length_knockback_distance_+%_final = 40",
+        "global_knockback"
       ]
     }
   },
@@ -863,13 +1142,18 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Minion"
+        "Minion",
+        "Persistent",
+        "Duration"
       ],
-      "summary": "召喚物受到致命傷害時短暫免疫死亡並繼續作戰數秒。",
+      "summary": "Supports Skills that create Reviving Minions, causing those Minions to fight on when they are fatally wounded, dying after a short delay.",
       "stats": [
-        "延後召喚物死亡時間",
-        "確保高壓 Boss 戰召喚物不斷檔"
+        "Tier: 1",
+        "Requires Skill Types: CreatesMinion, Persistent, AND",
+        "Adds Skill Types: Duration",
+        "Excludes Skill Types: MinionsAreUndamagable",
+        "Effectiveness: 0.055",
+        "support_last_gasp_duration_ms = 4000"
       ]
     }
   },
@@ -884,14 +1168,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Minion",
-        "Elemental"
+        "Minion"
       ],
-      "summary": "大幅提高召喚物的元素抗性與元素生存力。",
+      "summary": "Supports Skills which create damageable Minions, bolstering the Elemental Resistances of those Minions.",
       "stats": [
-        "增加召喚物全元素抗性上限與抗性",
-        "保護輔助型召喚物不暴斃"
+        "Tier: 1",
+        "Requires Skill Types: CreatesMinion",
+        "Excludes Skill Types: MinionsAreUndamagable",
+        "Effectiveness: 0.09272",
+        "minion_elemental_resistance_% = 30"
       ]
     }
   },
@@ -906,13 +1191,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Minion"
       ],
-      "summary": "直接提升被輔助召喚物技能的寶石等級。",
+      "summary": "Supports Minion Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
       "stats": [
-        "+1 Level to Supported Minion Skill Gems",
-        "全面提升召喚物生命與基礎傷害"
+        "Tier: 5",
+        "Requires Skill Types: Minion",
+        "Excludes Skill Types: SingleLevelSkill",
+        "Effectiveness: 0.055",
+        "supported_minion_skill_gem_level_+ = 1"
       ]
     }
   },
@@ -927,13 +1214,20 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Charge"
+        "Lineage",
+        "Minion"
       ],
-      "summary": "傳承輔助寶石，改變充能球獲取與消耗機制。",
+      "summary": "Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage you would otherwise have taken, but have lowered maximum Life. A percentage of the redirected damage is Recouped by you as Life.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "點擊 poe2db 查閱當季完整詞綴"
+        "Requires Skill Types: Companion",
+        "Excludes Skill Types: MinionsAreUndamagable",
+        "Effectiveness: 0.055",
+        "support_trusty_companion_minion_life_+%_final = -30",
+        "support_loyalty_parent_damage_takes_%_from_companion_life = 10",
+        "loyalty_%_of_redirected_damage_recouped_as_life_for_owner = 200",
+        "\"Come, my faithful wife,\" he crooned. \"Sit. Eat. I wanted to",
+        "reward you for your loyalty. I even cooked this myself...\"",
+        "She looked 'round for her sons, but hers was the only chair."
       ]
     }
   },
@@ -949,13 +1243,16 @@
     "detail": {
       "tags": [
         "Unique",
-        "One Hand Mace",
-        "Minion"
+        "Mace"
       ],
-      "summary": "召喚物等級＋攻速傳奇單手錘，開荒至中後期召喚神武。",
+      "summary": "Spiked Club",
       "stats": [
-        "提供 +Minion Skill Levels",
-        "大幅提高召喚物攻擊速度，預算首選"
+        "Implicits: 1",
+        "25% increased Melee Strike Range with this weapon",
+        "Adds (13-15) to (22-25) Physical Damage",
+        "(20-30)% increased Attack Speed",
+        "+(1-2) to Level of all Minion Skills",
+        "Increases and Reductions to Minion Attack Speed also affect you"
       ]
     }
   },
@@ -971,13 +1268,19 @@
     "detail": {
       "tags": [
         "Unique",
-        "Belt",
-        "Minion"
+        "Spear"
       ],
-      "summary": "提供投射物連鎖或召喚／狩獵協同加成的傳奇腰帶。",
+      "summary": "Hunting Spear",
       "stats": [
-        "強化清圖覆蓋與夥伴體系表現",
-        "價格親民的過渡／中期傳奇"
+        "League: Dawn of the Hunt",
+        "Implicits: 2",
+        "Grants Skill: Spear Throw",
+        "(15-25)% chance to Maim on Hit",
+        "Adds (13-17) to (22-28) Physical Damage",
+        "+(100-150) to Accuracy Rating",
+        "10% increased Attack Speed",
+        "All Damage from Hits with this Weapon Contributes to Pin Buildup",
+        "(20-30)% increased Projectile Speed with this Weapon"
       ]
     }
   },
@@ -993,13 +1296,13 @@
     "detail": {
       "tags": [
         "Unique",
-        "Helmet",
-        "Resistance"
+        "Helmet"
       ],
-      "summary": "經典開荒傳奇頭盔，提供大量全元素抗性。",
+      "summary": "Felt Cap",
       "stats": [
-        "高額 All Elemental Resistances",
-        "劇情 1-60 級無腦補抗首選"
+        "+(30-50) to Evasion Rating",
+        "10% increased Rarity of Items found",
+        "+(25-35)% to all Elemental Resistances"
       ]
     }
   },
@@ -1015,13 +1318,14 @@
     "detail": {
       "tags": [
         "Unique",
-        "Boots",
-        "Lightning"
+        "Boots"
       ],
-      "summary": "行進留下感電地面並附加閃電傷害的傳奇鞋。",
+      "summary": "Secured Leggings",
       "stats": [
-        "移動時製造 Shocked Ground",
-        "附加閃電傷害，助力感電與清圖"
+        "10% increased Movement Speed",
+        "(30-60)% increased Armour and Energy Shield",
+        "Adds 1 to (30-50) Lightning damage to Attacks",
+        "Drop Shocked Ground while moving, lasting 8 seconds"
       ]
     }
   },
@@ -1037,13 +1341,20 @@
     "detail": {
       "tags": [
         "Unique",
-        "Weapon",
-        "Cold"
+        "Spear"
       ],
-      "summary": "冰冷／投射物連動傳奇武器，適合開荒與中期過渡。",
+      "summary": "Seaglass Spear",
       "stats": [
-        "強化冰冷或旋風投射物輸出",
-        "點擊 poe2db 查閱當季完整詞綴"
+        "League: Conquerors of Wraeclast",
+        "Implicits: 3",
+        "Grants Skill: Spear Throw",
+        "Grants Skill: Level (1-20) Tasalio's Charge",
+        "Strikes are Ancestrally Boosted, no more than once every 6 seconds",
+        "Adds (118-138) to (212-242) Cold Damage",
+        "Gain (15-25)% of Damage as Extra Cold Damage against Frozen targets",
+        "+(5-7)% to Critical Hit Chance",
+        "+(20-30) to Dexterity",
+        "(200-300)% increased Freeze Buildup inflicted on Parried targets"
       ]
     }
   },
@@ -1112,130 +1423,265 @@
     "name": "The Natural Order",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "The_Natural_Order",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 39887
+    "pob_node_id": 39887,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Tame Beast can capture Unique Beasts",
+        "Can have up to one Unique Tamed Beast summoned",
+        "Unique Tamed Beasts have 30% increased movement speed",
+        "Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds"
+      ]
+    }
   },
   {
     "id": "notable:idolatry",
     "name": "Idolatry",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Idolatry",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 56489
+    "pob_node_id": 56489,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Companions deal 10% increased damage per Idol in your Equipment",
+        "2% increased Reservation Efficiency of Skills per Idol in your Equipment",
+        "-4% to all Elemental Resistances per non-Idol Augment in your Equipment"
+      ]
+    }
   },
   {
     "id": "notable:wild-protector",
     "name": "Wild Protector",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Wild_Protector",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 62743
+    "pob_node_id": 62743,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Grants Skill: Wild Protector"
+      ]
+    }
   },
   {
     "id": "notable:the-morrigans-balance",
     "name": "The Mórrigan's Balance",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "The_Morrigans_Balance",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 765
+    "pob_node_id": 765,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Companions gain added Attack damage equal to 60% of your main hand Weapon's damage"
+      ]
+    }
   },
   {
     "id": "notable:the-mhachas-gift",
     "name": "The Mhacha's Gift",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "The_Mhachas_Gift",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 4367,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Dodging can expend up to 2 Owl Feathers, granting Primal Bounty 100% more",
+        "Empowerment effect per additional Feather expended",
+        "Gain Owl Feathers 50% faster"
+      ]
+    }
   },
   {
     "id": "notable:captivating-companionship",
     "name": "Captivating Companionship",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Captivating_Companionship",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 32799
+    "pob_node_id": 32799,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "5% of Damage from Hits is taken from your Damageable Companion's Life before you",
+        "20% increased Armour, Evasion and Energy Shield while your Companion is in your Presence"
+      ]
+    }
   },
   {
     "id": "notable:easy-going",
     "name": "Easy Going",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Easy_Going",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 10315
+    "pob_node_id": 10315,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "25% increased Reservation Efficiency of Companion Skills"
+      ]
+    }
   },
   {
     "id": "notable:the-wild-cat",
     "name": "The Wild Cat",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "The_Wild_Cat",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 22811
+    "pob_node_id": 22811,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain Deflection Rating equal to 12% of Evasion Rating",
+        "40% increased Evasion Rating while moving",
+        "+10 to Dexterity"
+      ]
+    }
   },
   {
     "id": "notable:staunch-deflection",
     "name": "Staunch Deflection",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Staunch_Deflection",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 34908
+    "pob_node_id": 34908,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain Deflection Rating equal to 8% of Evasion Rating",
+        "Deflected Hits cannot inflict Maim on you",
+        "Deflected Hits cannot inflict Bleeding on you"
+      ]
+    }
   },
   {
     "id": "notable:enhanced-reflexes",
     "name": "Enhanced Reflexes",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Enhanced_Reflexes",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 51707
+    "pob_node_id": 51707,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% increased Evasion Rating",
+        "Gain Deflection Rating equal to 5% of Evasion Rating",
+        "8% increased Dexterity"
+      ]
+    }
   },
   {
     "id": "keystone:trusted-kinship",
     "name": "Trusted Kinship",
     "name_zh": null,
     "kind": "keystone",
-    "poe2db_slug": null,
+    "poe2db_slug": "Trusted_Kinship",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 41861
+    "pob_node_id": 41861,
+    "detail": {
+      "tags": [
+        "Keystone"
+      ],
+      "summary": "",
+      "stats": [
+        "You can have two Companions of different types",
+        "30% more Reservation Efficiency of Companion Skills",
+        "20% less Reservation Efficiency of non-Companion Skills"
+      ]
+    }
   },
   {
     "id": "anoint:vile-mending",
     "name": "Vile Mending",
     "name_zh": null,
     "kind": "anoint",
-    "poe2db_slug": null,
+    "poe2db_slug": "Vile_Mending",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 36507
+    "pob_node_id": 36507,
+    "detail": {
+      "tags": [
+        "Anoint"
+      ],
+      "summary": "",
+      "stats": [
+        "Minions have 20% increased maximum Life",
+        "Minions Regenerate 3% of maximum Life per second",
+        "Minions have +13% to Chaos Resistance"
+      ]
+    }
   },
   {
     "id": "notable:a-solid-plan",
     "name": "A Solid Plan",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "A_Solid_Plan",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 15044
+    "pob_node_id": 15044,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Persistent Buffs have 50% less Reservation"
+      ]
+    }
   },
   {
     "id": "unique:against-the-darkness",
@@ -1270,14 +1716,18 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Shield",
-        "Defence"
+        "Lineage"
       ],
-      "summary": "安氏傳承輔助寶石，強化盾牌／陣地防禦與反擊輸出。",
+      "summary": "Supports Skills that create walls in a line, causing them to instead be created along a fissure.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "常搭配 Shield Wall 體系使用"
+        "Requires Skill Types: Wall",
+        "Adds Skill Types: CreatesFissure",
+        "Effectiveness: 0.055",
+        "wall_maximum_length_+% = 65",
+        "wall_is_created_along_a_fissure_instead",
+        "As possessed golems ravaged the land, Aul - crowned Ahn",
+        "by blood and tyranny - began the last ritual, causing azurite",
+        "crystals to rupture and grow throughout his doomed citadel."
       ]
     }
   },
@@ -1286,10 +1736,19 @@
     "name": "Anvil's Weight",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Anvils_Weight",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 58704
+    "pob_node_id": 58704,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Break Armour equal to 10% of Hit Damage dealt"
+      ]
+    }
   },
   {
     "id": "support_gem:bidding-i",
@@ -1302,14 +1761,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Minion",
         "Command"
       ],
-      "summary": "強化指揮型召喚物技能的爆發傷害。",
+      "summary": "Supports Minion Skills. Supported Minions deal more damage and have increased Cooldown Recovery Rate with Command Skills.",
       "stats": [
-        "提高 Command 技能傷害",
-        "適合 Supporting Fire 等指揮技"
+        "Tier: 2",
+        "Requires Skill Types: CommandableMinion, CommandsMinions",
+        "Effectiveness: 0.055",
+        "support_command_skill_damage_+%_final = 20",
+        "minion_command_skill_cooldown_speed_+% = 20"
       ]
     }
   },
@@ -1318,10 +1779,20 @@
     "name": "Blade Catcher",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Blade_Catcher",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 17029
+    "pob_node_id": 17029,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Defend with 200% of Armour against Critical Hits",
+        "+15 to Strength"
+      ]
+    }
   },
   {
     "id": "skill_gem:boneshatter",
@@ -1334,15 +1805,44 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
         "Melee",
         "Strike",
         "AoE"
       ],
-      "summary": "對處於 Heavy Stun 準備狀態的敵人打出重擊，引爆強力物理衝擊波。",
+      "summary": "Attack enemies with a melee Strike. The Strike will cause a Heavy Stun on enemies that are Primed for Stun. Heavy Stunning enemies creates a Shockwave, dealing a large amount of damage in an area and granting an Endurance Charge, with higher Rarity monsters granting additional Charges.",
       "stats": [
-        "命中可暈眩敵人時觸發大範圍物理爆炸",
-        "近戰開荒與清圖核心終結技"
+        "Tier: 1",
+        "Weapon: One Hand Mace, Two Hand Mace",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 9 (level 1) – 60 (level 20)",
+        "Quality: active_skill_physical_damage_+%_final = 1",
+        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
+        "Initial Strike: Effectiveness: 0.09272",
+        "Initial Strike: melee_conditional_step_distance = 17",
+        "Initial Strike: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "Initial Strike: skill_grant_X_endurance_charges_against_normal_and_magic_monsters = 1",
+        "Initial Strike: skill_grant_X_endurance_charges_against_rare_monsters = 2",
+        "Initial Strike: skill_grant_X_endurance_charges_against_unique_monsters = 3",
+        "Initial Strike: active_skill_show_crush_range",
+        "Initial Strike: crushing_blow",
+        "Initial Strike: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Initial Strike: is_area_damage",
+        "Initial Strike: cannot_heavy_stun",
+        "Initial Strike: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "Initial Strike: skill_can_add_multiple_charges_per_action",
+        "Shockwave: Effectiveness: 0.09272",
+        "Shockwave: melee_conditional_step_distance = 17",
+        "Shockwave: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "Shockwave: active_skill_base_area_of_effect_radius = 20",
+        "Shockwave: boneshatter_damage_+%_final_if_created_from_unique = 50",
+        "Shockwave: active_skill_show_crush_range",
+        "Shockwave: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Shockwave: is_area_damage",
+        "Shockwave: cannot_heavy_stun",
+        "Shockwave: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "Shockwave: skill_can_add_multiple_charges_per_action",
+        "Shockwave: display_statset_hide_usage_stats"
       ]
     }
   },
@@ -1351,10 +1851,21 @@
     "name": "Brutal",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Brutal",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 5710
+    "pob_node_id": 5710,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "10% increased Stun Buildup",
+        "16% increased Melee Damage",
+        "+10 to Strength"
+      ]
+    }
   },
   {
     "id": "support_gem:brutality-ii",
@@ -1367,13 +1878,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Physical"
       ],
-      "summary": "大幅提高物理傷害，但使技能無法造成元素或混沌傷害。",
+      "summary": "Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.",
       "stats": [
-        "提供高額 More Physical Damage",
-        "純物理猛擊與盾牆核心增傷"
+        "Tier: 2",
+        "Requires Skill Types: Hit, DamageOverTime",
+        "Effectiveness: 0.055",
+        "non_skill_base_all_damage_%_to_gain_as_physical = 30",
+        "support_steel_infusion_elemental_damage_+%_final = -50"
       ]
     }
   },
@@ -1382,10 +1895,20 @@
     "name": "Cacophony",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Cacophony",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 6514
+    "pob_node_id": 6514,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "40% increased Damage with Warcries",
+        "Warcry Skills have 25% increased Area of Effect"
+      ]
+    }
   },
   {
     "id": "support_gem:close-combat-ii",
@@ -1398,14 +1921,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Melee",
         "Attack"
       ],
-      "summary": "敵人越靠近玩家，被輔助攻擊造成的傷害越高。",
+      "summary": "Supports Attacks that Hit, causing them to deal more damage to targets based on how close they are to you.",
       "stats": [
-        "近距離提供高額 More Attack Damage",
-        "近戰與貼身盾牆輸出必選"
+        "Tier: 5",
+        "Requires Skill Types: Attack, Hit, AND",
+        "Effectiveness: 0.055",
+        "support_close_combat_attack_damage_+%_final_from_distance = 30"
       ]
     }
   },
@@ -1420,13 +1943,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "AoE"
       ],
-      "summary": "縮小技能範圍以換取高額範圍傷害增幅。",
+      "summary": "Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
       "stats": [
-        "提供高額 More Area Damage",
-        "降低 Area of Effect，打王爆發常用"
+        "Tier: 1",
+        "Requires Skill Types: Area, MinionsCanExplode",
+        "Effectiveness: 0.09272",
+        "support_concentrated_effect_skill_area_of_effect_+%_final = -50",
+        "support_area_concentrate_area_damage_+%_final = 30"
       ]
     }
   },
@@ -1442,13 +1967,15 @@
     "detail": {
       "tags": [
         "Unique",
-        "Helmet",
-        "Surrounded"
+        "Helmet"
       ],
-      "summary": "傳奇頭盔，降低觸發「被包圍（Surrounded）」所需的敵人數量門檻。",
+      "summary": "Viper Cap",
       "stats": [
-        "大幅放寬 Surrounded 判定條件（甚至單體 Boss 也可觸發）",
-        "解鎖天賦與裝備的包圍增傷／防禦詞綴"
+        "League: Dawn of the Hunt",
+        "+(80-120) to maximum Life",
+        "+(10-15) to all Attributes",
+        "(8-12) Life Regeneration per second",
+        "Require (2-4) fewer enemies to be Surrounded"
       ]
     }
   },
@@ -1457,10 +1984,19 @@
     "name": "Crystal Elixir",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Crystal_Elixir",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 38895
+    "pob_node_id": 38895,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "50% increased Elemental Damage with Attack Skills if you've used a Flask in the past 8 seconds"
+      ]
+    }
   },
   {
     "id": "lineage_gem:daresso-s-passion",
@@ -1473,13 +2009,17 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Attack"
+        "Banner",
+        "Lineage"
       ],
-      "summary": "達瑞索傳承輔助寶石，強化攻擊節奏與連擊爆發。",
+      "summary": "Supports Banner Skills, causing them to require significantly less Glory to use.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "終局攻擊技能進階增傷選項"
+        "Requires Skill Types: Banner",
+        "Effectiveness: 0.055",
+        "support_glory_required_+%_final = -50",
+        "\"I raised my eyes to look upon my death. Instead, I saw her.",
+        "Merveil. Fighting had always been about survival. Now the",
+        "fight became about something much greater... love.\""
       ]
     }
   },
@@ -1494,14 +2034,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Attack",
-        "Spell"
+        "Support"
       ],
-      "summary": "放慢施放／攻擊速度換取穩定更多傷害。",
+      "summary": "Supports Skills that can be used while moving, causing you to move slower while using them, but granting more damage in exchange.",
       "stats": [
-        "提供 More Damage，略微降低速度",
-        "適合單下重擊或引爆型技能"
+        "Tier: 3",
+        "Requires Skill Types: UsableWhileMoving",
+        "Effectiveness: 0.055",
+        "support_deliberation_movement_speed_penalty_+%_final_while_performing_action = 30",
+        "support_deliberation_damage_+%_final = 20"
       ]
     }
   },
@@ -1510,10 +2051,20 @@
     "name": "Devastation",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Devastation",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 48006
+    "pob_node_id": 48006,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "15% increased Attack Area Damage",
+        "12% increased Area of Effect for Attacks"
+      ]
+    }
   },
   {
     "id": "lineage_gem:dominus-grasp",
@@ -1526,13 +2077,19 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Lightning"
+        "Lineage",
+        "Projectile",
+        "Chaining"
       ],
-      "summary": "神主傳承輔助寶石，強化雷電打擊與處決效益。",
+      "summary": "Supports Projectile Skills and any other Skills that Chain, causing them to Chain more times.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "閃電十字弩終局替換輔助之一"
+        "Requires Skill Types: Chains, Projectile",
+        "Excludes Skill Types: CannotChain, ProjectileNoCollision",
+        "Effectiveness: 0.055",
+        "support_dominus_grasp_chain_count_+%_final = 100",
+        "The High Templar needed thousands of prisoners if his and",
+        "Piety's experiments were to succeed. Conspiring on the",
+        "matter, they decided to revive an age old tradition... exile."
       ]
     }
   },
@@ -1547,13 +2104,24 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Warcry"
+        "Warcry",
+        "AoE",
+        "Conditional"
       ],
-      "summary": "強化戰吼技能，增加賦能次數或重複觸發戰吼效果。",
+      "summary": "Supports Warcries. Supported Skills Echo twice, and their area grows larger each time, but are less effective and require you to have travelled a certain distance before use.",
       "stats": [
-        "提升 Warcry 賦能覆蓋率",
-        "戰吼猛擊流派核心輔助"
+        "Tier: 4",
+        "Requires Skill Types: Warcry",
+        "Adds Skill Types: HasUsageCondition, SupportedByEchoingCry",
+        "Excludes Skill Types: HasUsageCondition, SupportedByEchoingCry, NOT, AND, CannotHaveUsageCondition",
+        "Effectiveness: 0.055",
+        "warcry_echo_delay_ms_from_support = 1300",
+        "base_warcry_echo_X_times = 2",
+        "support_echoing_cry_area_of_effect_+%_final = -50",
+        "warcry_echo_area_of_effect_+%_final_per_repeat = 100",
+        "skill_unusable_until_moved_X_distance = 100",
+        "support_echoing_cry_warcry_monster_power_+%_final = -50",
+        "support_echoing_cry_damage_+%_final = -40"
       ]
     }
   },
@@ -1562,10 +2130,19 @@
     "name": "Efficient Loading",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Efficient_Loading",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 53683
+    "pob_node_id": 53683,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "30% chance when you Reload a Crossbow to be immediate"
+      ]
+    }
   },
   {
     "id": "support_gem:elemental-armament-ii",
@@ -1578,14 +2155,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Attack",
-        "Elemental"
+        "Attack"
       ],
-      "summary": "大幅提升武器攻擊造成的元素傷害。",
+      "summary": "Supports Attacks that Hit, causing them to deal more Elemental damage.",
       "stats": [
-        "提供高額 More Elemental Damage with Attacks",
-        "元素弩／弓主力通用增傷"
+        "Tier: 2",
+        "Requires Skill Types: Attack, Hit, AND",
+        "Effectiveness: 0.055",
+        "support_attack_skills_elemental_damage_+%_final = 25"
       ]
     }
   },
@@ -1600,13 +2177,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Elemental"
+        "Support"
       ],
-      "summary": "提供高額元素傷害，但使該技能無法施加元素異常狀態。",
+      "summary": "Supports any Skill that Hits, causing it to deal more Elemental damage but be unable to inflict Elemental Ailments.",
       "stats": [
-        "提供 More Elemental Damage",
-        "無法造成 Ignite / Freeze / Shock（需靠其他技能上狀態）"
+        "Tier: 3",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.09272",
+        "support_gem_elemental_damage_+%_final = 25",
+        "cannot_inflict_elemental_ailments"
       ]
     }
   },
@@ -1621,13 +2200,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Elemental"
+        "Lightning",
+        "Cold",
+        "Fire"
       ],
-      "summary": "使被輔助技能的擊中穿透目標部分元素抗性。",
+      "summary": "Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.",
       "stats": [
-        "穿透敵人 Fire / Cold / Lightning Resistance",
-        "高抗性 Boss 戰穩定增傷"
+        "Tier: 2",
+        "Requires Skill Types: Hit",
+        "Effectiveness: 0.09272",
+        "base_penetrate_elemental_resistances_% = 30"
       ]
     }
   },
@@ -1642,14 +2224,25 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Crossbow",
-        "Buff",
-        "Cooldown"
+        "Buff"
       ],
-      "summary": "立即重裝十字弩彈匣，並強化該彈匣內所有彈藥傷害。",
+      "summary": "Instantly Reload all your Crossbow Ammunition clips and Empower each clip's Ammunition to deal more damage for a duration.",
       "stats": [
-        "瞬間補滿目前弩箭彈藥",
-        "強化裝填後整個彈匣的攻擊傷害"
+        "Tier: 11",
+        "Weapon: Crossbow",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 12 (level 1) – 82 (level 20)",
+        "Quality: base_cooldown_speed_+% = 0.5",
+        "Alt Quality: emergency_reload_damage_+%_final = 0.5",
+        "Effectiveness: 0.055",
+        "base_osm_duration = 6000",
+        "skill_specific_stat_description_mode = 1",
+        "emergency_reload_damage_+%_final = 12 (level 1) – 31 (level 20)",
+        "can_be_used_instantly_in_any_set",
+        "action_can_be_used_in_aiming_stance",
+        "action_can_be_used_in_upward_aiming_stance",
+        "base_deal_no_damage"
       ]
     }
   },
@@ -1658,10 +2251,20 @@
     "name": "Escalation",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Escalation",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 9187
+    "pob_node_id": 9187,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "25% increased Warcry Speed",
+        "20% increased Damage for each different Warcry you've used Recently"
+      ]
+    }
   },
   {
     "id": "skill_gem:eternal-rage",
@@ -1674,14 +2277,19 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Persistent",
-        "Spirit",
-        "Rage"
+        "Persistent"
       ],
-      "summary": "常駐狂怒光環，自動生成並維持 Rage 層數不衰退。",
+      "summary": "While active, you constantly regenerate Rage.",
       "stats": [
-        "保留 Spirit，持續回復 Rage",
-        "穩定維持近戰／攻擊增傷"
+        "Tier: 14",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: ceaseless_rage_base_rage_regeneration_per_minute = 1.5",
+        "Alt Quality: base_spirit_reservation_efficiency_+% = 0.75",
+        "Effectiveness: 0.055",
+        "ceaseless_rage_base_rage_regeneration_per_minute = 15 (level 1) – 300 (level 20)",
+        "base_deal_no_damage",
+        "display_skill_reserves_in_all_weapon_sets"
       ]
     }
   },
@@ -1696,15 +2304,84 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
+        "Ammunition",
+        "Projectile",
+        "AoE",
         "Fire",
-        "AoE"
+        "Detonator"
       ],
-      "summary": "射出火焰爆裂弩箭，命中時爆炸並可引爆場上榴彈與結晶。",
+      "summary": "Load your Crossbow with flaming bolts that explode on impact. The explosion will cause any Grenades in its area of effect to also explode.",
       "stats": [
-        "將物理傷害轉為火焰範圍爆炸",
-        "可立即觸發未引爆的 Grenade 或冰晶"
+        "Tier: 7",
+        "Weapon: Crossbow",
+        "Cast Time: 1.5",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: active_skill_reload_speed_+%_final = 1",
+        "Alt Quality: base_number_of_crossbow_bolts = 0.1",
+        "Ammunition: Effectiveness: 0.055",
+        "Ammunition: base_number_of_crossbow_bolts = 1",
+        "Ammunition: action_allowed_queue_time_override_ms = 1000",
+        "Ammunition: active_skill_reload_speed_+%_final = -30",
+        "Ammunition: action_can_be_used_in_aiming_stance",
+        "Ammunition: can_perform_skill_while_moving",
+        "Ammunition: base_deal_no_damage",
+        "Ammunition: display_statset_hide_usage_stats",
+        "Ammunition: can_be_used_instantly_in_any_set",
+        "Fire a flaming bolt that explodes on impact. The explosion will cause a secondary Fire damage explosion from each Ignited target Hit, and cause any Grenades in its area of effect to also explode.",
+        "Projectile: Effectiveness: 0.055",
+        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Projectile: active_skill_base_physical_damage_%_to_convert_to_fire = 30",
+        "Projectile: crossbow_barrage_attack_time_ratio_% = 10",
+        "Projectile: crossbow_barrage_recoil_per_shot = 2",
+        "Projectile: crossbow_barrage_total_recoil_buff_count = 8",
+        "Projectile: crossbow_barrage_debuff_duration_ms = 300",
+        "Projectile: base_knockback_distance = 400",
+        "Projectile: movement_speed_+%_final_while_performing_action = -70",
+        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Projectile: base_is_projectile",
+        "Projectile: has_modular_projectiles_enabled",
+        "Projectile: action_requires_aiming_stance",
+        "Projectile: projectile_uses_contact_position",
+        "Projectile: projectile_uses_contact_direction",
+        "Projectile: check_for_targets_between_initiator_and_projectile_source",
+        "Projectile: projectiles_crossbow_barrage",
+        "Projectile: cannot_cancel_skill_before_contact_point",
+        "Projectile: disable_visual_hit_effect",
+        "Projectile: projectiles_fire_at_ground",
+        "Projectile: can_perform_skill_while_moving",
+        "Projectile: should_use_additive_aiming_animation",
+        "Projectile: base_skill_show_average_damage_instead_of_dps",
+        "Projectile: never_ignite",
+        "Explosion: Effectiveness: 0.055",
+        "Explosion: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Explosion: active_skill_base_physical_damage_%_to_convert_to_fire = 30",
+        "Explosion: crossbow_barrage_attack_time_ratio_% = 10",
+        "Explosion: crossbow_barrage_recoil_per_shot = 2",
+        "Explosion: crossbow_barrage_total_recoil_buff_count = 8",
+        "Explosion: crossbow_barrage_debuff_duration_ms = 300",
+        "Explosion: base_knockback_distance = 400",
+        "Explosion: movement_speed_+%_final_while_performing_action = -70",
+        "Explosion: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Explosion: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Explosion: active_skill_base_physical_damage_%_to_convert_to_fire = 50",
+        "Explosion: active_skill_base_area_of_effect_radius = 24 (level 1) – 30 (level 20)",
+        "Explosion: base_is_projectile",
+        "Explosion: has_modular_projectiles_enabled",
+        "Explosion: action_requires_aiming_stance",
+        "Explosion: projectile_uses_contact_position",
+        "Explosion: projectile_uses_contact_direction",
+        "Explosion: check_for_targets_between_initiator_and_projectile_source",
+        "Explosion: projectiles_crossbow_barrage",
+        "Explosion: cannot_cancel_skill_before_contact_point",
+        "Explosion: projectiles_fire_at_ground",
+        "Explosion: can_perform_skill_while_moving",
+        "Explosion: should_use_additive_aiming_animation",
+        "Explosion: base_skill_show_average_damage_instead_of_dps",
+        "Explosion: never_ignite",
+        "Explosion: is_area_damage",
+        "Explosion: display_statset_hide_usage_stats",
+        "Explosion: explosive_shot_do_secondary_explode_on_hitting_ignited_enemy"
       ]
     }
   },
@@ -1719,13 +2396,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Fire"
       ],
-      "summary": "直接提升被輔助火焰技能的寶石等級。",
+      "summary": "Supports Fire Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
       "stats": [
-        "+1 Level to Supported Fire Skill Gems",
-        "適合火焰戰吼與爆裂射擊"
+        "Tier: 5",
+        "Requires Skill Types: Fire",
+        "Excludes Skill Types: SingleLevelSkill",
+        "Effectiveness: 0.055",
+        "supported_fire_skill_gem_level_+ = 1"
       ]
     }
   },
@@ -1734,10 +2413,19 @@
     "name": "Forces of Nature",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Forces_of_Nature",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 3985
+    "pob_node_id": 3985,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Attack Damage Penetrates 15% of Enemy Elemental Resistances"
+      ]
+    }
   },
   {
     "id": "support_gem:fork",
@@ -1750,13 +2438,17 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
         "Projectile"
       ],
-      "summary": "投射物命中後分裂為兩發繼續飛行，大幅擴大清圖覆蓋。",
+      "summary": "Supports Projectile Skills, making their Projectiles Fork.",
       "stats": [
-        "Projectiles Fork on Hit",
-        "清圖極強，單體打王通常換下"
+        "Tier: 3",
+        "Requires Skill Types: Projectile",
+        "Excludes Skill Types: ProjectileNoCollision",
+        "Effectiveness: 0.09272",
+        "terrain_arrow_attachment_chance_reduction_+% = 100",
+        "support_fork_forked_projectile_damage_+%_final = -30",
+        "projectiles_fork"
       ]
     }
   },
@@ -1781,14 +2473,53 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Warcry",
+        "Attack",
+        "Trigger",
+        "Melee",
         "AoE",
-        "Shield"
+        "Physical",
+        "Duration",
+        "Nova"
       ],
-      "summary": "發出戰吼獲得護盾／防禦強化，並賦能後續盾牌或猛擊攻擊。",
+      "summary": "Perform a Warcry that grants Guard and Triggers Shield Wave when subsequent Shield Attacks deal damage. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
       "stats": [
-        "戰吼賦能下次攻擊並提供防禦屏障",
-        "可引爆或強化盾牌相關技能"
+        "Tier: 9",
+        "Weapon: Armoured Shield",
+        "Cast Time: 0.8",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 19 (level 1) – 85 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0.001",
+        "Alt Quality: fortifying_cry_guard_gained_+%_final = 1",
+        "Fortifying Cry: Effectiveness: 0.48",
+        "Fortifying Cry: base_skill_effect_duration = 8000",
+        "Fortifying Cry: active_skill_base_area_of_effect_radius = 40",
+        "Fortifying Cry: movement_speed_+%_final_while_performing_action = -70",
+        "Fortifying Cry: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Fortifying Cry: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Fortifying Cry: shielding_cry_an_additional_empowered_attack_per_X_mp = 5",
+        "Fortifying Cry: shielding_cry_an_additional_empowered_attack_per_X_mp_mp_cap = 50",
+        "Fortifying Cry: base_secondary_skill_effect_duration = 4000",
+        "Fortifying Cry: shielding_cry_grant_X_guard_per_5_mp_mp_cap = 20",
+        "Fortifying Cry: shielding_cry_grant_X_guard_per_5_mp = 2 (level 1) – 92 (level 20)",
+        "Fortifying Cry: display_statset_no_hit_damage",
+        "Fortifying Cry: warcry_count_power_from_enemies",
+        "Fortifying Cry: can_perform_skill_while_moving",
+        "Fortifying Cry: warcry_minimum_benefit_if_monster_power_present",
+        "Fortifying Cry: cannot_cancel_skill_before_contact_point",
+        "Shield Wave: Effectiveness: 0.2735",
+        "Shield Wave: active_skill_base_area_of_effect_radius = 20",
+        "Shield Wave: off_hand_weapon_minimum_physical_damage = 3 (level 1) – 85 (level 20)",
+        "Shield Wave: off_hand_weapon_maximum_physical_damage = 5 (level 1) – 128 (level 20)",
+        "Shield Wave: off_hand_minimum_added_physical_damage_per_15_shield_armour = 5",
+        "Shield Wave: off_hand_maximum_added_physical_damage_per_15_shield_armour = 7",
+        "Shield Wave: base_skill_show_average_damage_instead_of_dps",
+        "Shield Wave: display_statset_hide_usage_stats",
+        "Shield Wave: modifiers_to_warcry_damage_also_apply_to_this",
+        "Shield Wave: replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
+        "Shield Wave: attack_is_melee_override",
+        "Shield Wave: skill_triggered_manually_by_other_skill",
+        "Shield Wave: triggerable_in_any_set",
+        "Shield Wave: is_area_damage"
       ]
     }
   },
@@ -1803,15 +2534,93 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
+        "Ammunition",
         "Projectile",
-        "Physical"
+        "AoE",
+        "Payoff",
+        "Merging"
       ],
-      "summary": "射出散射破片弩箭，命中冰凍目標時觸發額外粉碎爆炸。",
+      "summary": "Load your Crossbow with Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of shrapnel. Bolts that hit an Ice Crystal cause it to explode. These fragments can Merge.",
       "stats": [
-        "近距離散射多發破片",
-        "對 Frozen 敵人造成高額碎冰範圍傷害"
+        "Tier: 1",
+        "Weapon: Crossbow",
+        "Cast Time: 0.8",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0",
+        "Alt Quality: active_skill_reload_speed_+%_final = 5",
+        "Ammunition: Effectiveness: 0.055",
+        "Ammunition: base_number_of_crossbow_bolts = 1",
+        "Ammunition: action_allowed_queue_time_override_ms = 1000",
+        "Ammunition: action_can_be_used_in_aiming_stance",
+        "Ammunition: can_perform_skill_while_moving",
+        "Ammunition: base_deal_no_damage",
+        "Ammunition: display_statset_hide_usage_stats",
+        "Ammunition: can_be_used_instantly_in_any_set",
+        "Fire Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of ice shards. These fragments can Merge.",
+        "Projectile: Effectiveness: 0.055",
+        "Projectile: projectiles_normal_distribution_height_mean = 3",
+        "Projectile: projectiles_normal_distribution_height_standard_deviation = 20",
+        "Projectile: projectiles_normal_distribution_spread_standard_deviation = 8",
+        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Projectile: base_number_of_projectiles = 10",
+        "Projectile: projectile_distance_variance = 10",
+        "Projectile: active_skill_projectile_speed_+%_variation_final = 60",
+        "Projectile: active_skill_hit_damage_stun_multiplier_+%_final = 0",
+        "Projectile: enemy_phys_reduction_%_penalty_vs_hit = 0",
+        "Projectile: base_knockback_distance = 100",
+        "Projectile: movement_speed_+%_final_while_performing_action = -70",
+        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Projectile: projectile_base_number_of_targets_to_pierce = 2 (level 1) – 4 (level 20)",
+        "Projectile: base_is_projectile",
+        "Projectile: projectiles_can_shotgun",
+        "Projectile: has_modular_projectiles_enabled",
+        "Projectile: action_requires_aiming_stance",
+        "Projectile: should_use_additive_aiming_animation",
+        "Projectile: projectile_uses_contact_position",
+        "Projectile: projectile_uses_contact_direction",
+        "Projectile: check_for_targets_between_initiator_and_projectile_source",
+        "Projectile: cannot_cancel_skill_before_contact_point",
+        "Projectile: destroy_frost_wall_segment_on_hit",
+        "Projectile: disable_visual_hit_effect",
+        "Projectile: can_perform_skill_while_moving",
+        "Projectile: base_skill_show_average_damage_instead_of_dps",
+        "Projectile: never_freeze",
+        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Projectile: console_ignore_aim_height_offset",
+        "Vs Frozen: Effectiveness: 0.055",
+        "Vs Frozen: projectiles_normal_distribution_height_mean = 3",
+        "Vs Frozen: projectiles_normal_distribution_height_standard_deviation = 20",
+        "Vs Frozen: projectiles_normal_distribution_spread_standard_deviation = 8",
+        "Vs Frozen: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Vs Frozen: projectile_distance_variance = 10",
+        "Vs Frozen: active_skill_projectile_speed_+%_variation_final = 60",
+        "Vs Frozen: active_skill_hit_damage_stun_multiplier_+%_final = 0",
+        "Vs Frozen: enemy_phys_reduction_%_penalty_vs_hit = 0",
+        "Vs Frozen: movement_speed_+%_final_while_performing_action = -70",
+        "Vs Frozen: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Vs Frozen: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Vs Frozen: active_skill_base_area_of_effect_radius = 20",
+        "Vs Frozen: skill_specific_stat_description_mode = 1",
+        "Vs Frozen: active_skill_base_physical_damage_%_to_convert_to_cold = 100",
+        "Vs Frozen: projectile_base_number_of_targets_to_pierce = 0",
+        "Vs Frozen: base_is_projectile",
+        "Vs Frozen: has_modular_projectiles_enabled",
+        "Vs Frozen: action_requires_aiming_stance",
+        "Vs Frozen: should_use_additive_aiming_animation",
+        "Vs Frozen: projectile_uses_contact_position",
+        "Vs Frozen: projectile_uses_contact_direction",
+        "Vs Frozen: check_for_targets_between_initiator_and_projectile_source",
+        "Vs Frozen: cannot_cancel_skill_before_contact_point",
+        "Vs Frozen: destroy_frost_wall_segment_on_hit",
+        "Vs Frozen: can_perform_skill_while_moving",
+        "Vs Frozen: base_skill_show_average_damage_instead_of_dps",
+        "Vs Frozen: never_freeze",
+        "Vs Frozen: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Vs Frozen: console_ignore_aim_height_offset",
+        "Vs Frozen: is_area_damage",
+        "Vs Frozen: display_statset_hide_usage_stats",
+        "Vs Frozen: projectiles_are_not_fired"
       ]
     }
   },
@@ -1820,10 +2629,19 @@
     "name": "Full Salvo",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Full_Salvo",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 33887
+    "pob_node_id": 33887,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "25% increased Damage with Crossbows for each type of Ammunition fired in the past 10 seconds"
+      ]
+    }
   },
   {
     "id": "skill_gem:galvanic-rounds",
@@ -1836,15 +2654,80 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
-        "Lightning",
-        "Projectile"
+        "Ammunition",
+        "Projectile",
+        "AoE",
+        "Lightning"
       ],
-      "summary": "射出感電散射弩箭，命中時釋放連鎖閃電清場。",
+      "summary": "Load your Crossbow with a clip of charged bolts which emit Chaining Lightning beams when they Hit enemies. Using this Skill again Reloads the clip.",
       "stats": [
-        "物理轉閃電，命中發出多目標連鎖電弧",
-        "十字弩主力清圖彈藥"
+        "Tier: 5",
+        "Weapon: Crossbow",
+        "Cast Time: 0.8",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: base_number_of_crossbow_bolts = 0.2",
+        "Ammunition: Effectiveness: 0.055",
+        "Ammunition: action_allowed_queue_time_override_ms = 1000",
+        "Ammunition: active_skill_reload_speed_+%_final = -20",
+        "Ammunition: base_number_of_crossbow_bolts = 10 (level 1) – 19 (level 20)",
+        "Ammunition: action_can_be_used_in_aiming_stance",
+        "Ammunition: can_perform_skill_while_moving",
+        "Ammunition: base_deal_no_damage",
+        "Ammunition: display_statset_hide_usage_stats",
+        "Ammunition: quality_display_base_number_of_crossbow_bolts_is_gem",
+        "Ammunition: can_be_used_instantly_in_any_set",
+        "Rapidly fire charged bolts which emit Chaining Lightning beams when they Hit enemies. Can fire a limited number of bolts before needing to Reload.",
+        "Projectile: Effectiveness: 0.055",
+        "Projectile: action_required_target_facing_angle_tolerance_degrees = 60",
+        "Projectile: active_skill_base_physical_damage_%_to_convert_to_lightning = 70",
+        "Projectile: active_skill_override_turn_duration_ms = 100",
+        "Projectile: active_skill_facing_angle_turn_duration_ms = 100",
+        "Projectile: crossbow_barrage_recoil_per_shot = 1",
+        "Projectile: crossbow_barrage_total_recoil_buff_count = 8",
+        "Projectile: crossbow_barrage_debuff_duration_ms = 300",
+        "Projectile: movement_speed_+%_final_while_performing_action = -70",
+        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Projectile: active_skill_shock_chance_+%_final = 400",
+        "Projectile: base_is_projectile",
+        "Projectile: has_modular_projectiles_enabled",
+        "Projectile: action_requires_aiming_stance",
+        "Projectile: should_use_additive_aiming_animation",
+        "Projectile: projectile_uses_contact_position",
+        "Projectile: projectile_uses_contact_direction",
+        "Projectile: check_for_targets_between_initiator_and_projectile_source",
+        "Projectile: projectiles_crossbow_barrage",
+        "Projectile: disable_visual_hit_effect",
+        "Projectile: action_do_not_face_target",
+        "Projectile: can_perform_skill_while_moving",
+        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Projectile: base_projectiles_cannot_chain",
+        "Beam: Effectiveness: 0.055",
+        "Beam: action_required_target_facing_angle_tolerance_degrees = 60",
+        "Beam: active_skill_base_physical_damage_%_to_convert_to_lightning = 70",
+        "Beam: active_skill_override_turn_duration_ms = 100",
+        "Beam: active_skill_facing_angle_turn_duration_ms = 100",
+        "Beam: crossbow_barrage_recoil_per_shot = 1",
+        "Beam: crossbow_barrage_total_recoil_buff_count = 8",
+        "Beam: crossbow_barrage_debuff_duration_ms = 300",
+        "Beam: movement_speed_+%_final_while_performing_action = -70",
+        "Beam: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Beam: active_skill_shock_chance_+%_final = 400",
+        "Beam: number_of_chains = 2",
+        "Beam: active_skill_base_physical_damage_%_to_convert_to_lightning = 30",
+        "Beam: active_skill_shock_chance_+%_final = -120",
+        "Beam: base_is_projectile",
+        "Beam: has_modular_projectiles_enabled",
+        "Beam: action_requires_aiming_stance",
+        "Beam: should_use_additive_aiming_animation",
+        "Beam: projectile_uses_contact_position",
+        "Beam: projectile_uses_contact_direction",
+        "Beam: check_for_targets_between_initiator_and_projectile_source",
+        "Beam: projectiles_crossbow_barrage",
+        "Beam: action_do_not_face_target",
+        "Beam: can_perform_skill_while_moving",
+        "Beam: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Beam: display_statset_hide_usage_stats",
+        "Beam: is_source_of_chaining_lightning_damage"
       ]
     }
   },
@@ -1869,15 +2752,28 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Persistent",
-        "Spirit",
+        "AoE",
         "Fire",
-        "AoE"
+        "Herald"
       ],
-      "summary": "常駐灰燼之捷，擊殺敵人時將溢出傷害引爆並點燃周圍敵人。",
+      "summary": "While active, enemies you sufficiently Overkill with non-Herald Attacks will cause an explosion that Ignites nearby enemies based on the Overkill damage dealt.",
       "stats": [
-        "保留 Spirit，擊殺時依過量傷害造成範圍燃燒",
-        "大幅提升物理／火焰流派清圖效率"
+        "Tier: 4",
+        "Weapon: Any Martial Weapon",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: herald_of_ash_%_overkill_damage_as_fire_attack_damage = 0.25",
+        "Alt Quality: herald_of_ash_fire_damage_+% = 1",
+        "Buff: Effectiveness: 0.055",
+        "Buff: herald_of_ash_overkill_threshold_% = 20",
+        "Buff: base_deal_no_damage",
+        "Explosion: Effectiveness: 0.055",
+        "Explosion: active_skill_base_area_of_effect_radius = 12",
+        "Explosion: herald_of_ash_%_overkill_damage_as_fire_attack_damage = 30 (level 1) – 49 (level 20)",
+        "Explosion: always_ignite",
+        "Explosion: replace_main_hand_unarmed_attack_stats_with_nothing_type"
       ]
     }
   },
@@ -1892,15 +2788,32 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Persistent",
-        "Spirit",
+        "AoE",
         "Lightning",
-        "AoE"
+        "Herald",
+        "Payoff"
       ],
-      "summary": "常駐閃電之捷，擊殺感電敵人後自動召喚落雷轟擊附近目標。",
+      "summary": "While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which deal Attack damage to all surrounding enemies.",
       "stats": [
-        "保留 Spirit，擊殺 Shocked 敵人觸發自動落雷",
-        "強化閃電系清圖連貫性"
+        "Tier: 4",
+        "Weapon: Any Martial Weapon",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: herald_of_thunder_storm_max_hits = 0.1",
+        "Alt Quality: herald_of_thunder_lightning_damage_+% = 1",
+        "Buff: Effectiveness: 0.055",
+        "Buff: herald_of_thunder_storm_max_hits = 2 (level 1) – 3 (level 20)",
+        "Buff: base_deal_no_damage",
+        "Bolt: Effectiveness: 0.055",
+        "Bolt: active_skill_base_physical_damage_%_to_convert_to_lightning = 100",
+        "Bolt: active_skill_base_area_of_effect_radius = 10",
+        "Bolt: herald_of_thunder_storm_max_hits = 2 (level 1) – 3 (level 20)",
+        "Bolt: base_skill_show_average_damage_instead_of_dps",
+        "Bolt: never_shock",
+        "Bolt: attack_is_not_melee_override",
+        "Bolt: global_always_hit"
       ]
     }
   },
@@ -1909,10 +2822,20 @@
     "name": "Imploding Impacts",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Imploding_Impacts",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 36659
+    "pob_node_id": 36659,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Fully Broken Armour you inflict increases all Damage Taken from Hits instead",
+        "You can Break Enemy Armour to below 0"
+      ]
+    }
   },
   {
     "id": "skill_gem:infernal-cry",
@@ -1926,13 +2849,45 @@
     "detail": {
       "tags": [
         "Warcry",
+        "Trigger",
+        "AoE",
         "Fire",
-        "AoE"
+        "Duration",
+        "Nova"
       ],
-      "summary": "戰吼嘲諷並賦能下次近戰攻擊，附加額外火焰傷害與擊殺爆炸。",
+      "summary": "Perform a Warcry, Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
       "stats": [
-        "賦能後續猛擊附帶額外火焰傷害",
-        "周圍敵人越多增傷幅度越高"
+        "Tier: 3",
+        "Cast Time: 0.8",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 19 (level 1) – 85 (level 20)",
+        "Quality: infernal_cry_exerted_attack_all_damage_%_to_gain_as_fire_% = 0.5",
+        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
+        "Infernal Cry: Effectiveness: 0.055",
+        "Infernal Cry: base_skill_effect_duration = 8000",
+        "Infernal Cry: active_skill_base_area_of_effect_radius = 40",
+        "Infernal Cry: infernal_cry_explosion_delay_ms = 200",
+        "Infernal Cry: movement_speed_+%_final_while_performing_action = -70",
+        "Infernal Cry: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Infernal Cry: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Infernal Cry: warcry_empowers_per_X_monster_power = 10",
+        "Infernal Cry: warcry_empowers_per_X_monster_power_mp_cap = 50",
+        "Infernal Cry: infernal_cry_exerted_attack_all_damage_%_to_gain_as_fire_% = 30 (level 1) – 49 (level 20)",
+        "Infernal Cry: warcry_count_power_from_enemies",
+        "Infernal Cry: can_perform_skill_while_moving",
+        "Infernal Cry: display_statset_no_hit_damage",
+        "Infernal Cry: warcry_minimum_benefit_if_monster_power_present",
+        "Infernal Cry: cannot_cancel_skill_before_contact_point",
+        "The enemy's Corpse violently explodes, dealing Fire damage in an area around it.",
+        "Combust: Effectiveness: 0.055",
+        "Combust: active_skill_base_area_of_effect_radius = 16",
+        "Combust: infernal_cry_explosion_fire_damage_+%_final_per_corpse_power = 10",
+        "Combust: active_skill_base_physical_damage_%_to_convert_to_fire = 100",
+        "Combust: base_skill_show_average_damage_instead_of_dps",
+        "Combust: damage_cannot_be_reflected",
+        "Combust: is_area_damage",
+        "Combust: triggered_by_infernal_cry",
+        "Combust: triggerable_in_any_set"
       ]
     }
   },
@@ -1947,13 +2902,19 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Lightning"
+        "Lightning",
+        "Duration"
       ],
-      "summary": "擊殺感電敵人時獲得 Innervation 增益，附加大量額外閃電傷害。",
+      "summary": "Supports damaging Skills you use or Trigger yourself. Shocking or Electrocuting targets with Supported Skills imbues your damage with Lightning damage for a short time.",
       "stats": [
-        "擊殺 Shocked 目標觸發持續閃電附加傷害",
-        "閃電清圖滾雪球核心輔助"
+        "Tier: 1",
+        "Requires Skill Types: Hit",
+        "Adds Skill Types: Duration",
+        "Excludes Skill Types: UsedByProxy, Persistent",
+        "Effectiveness: 0.055",
+        "support_innervate_buff_grant_%_added_lightning_attack_damage = 25",
+        "support_innervate_buff_base_duration_ms = 5000",
+        "support_innervate_chance_to_shock_+%_final = -50"
       ]
     }
   },
@@ -1968,14 +2929,21 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Slam",
-        "Fire"
+        "Lineage",
+        "Attack",
+        "Melee"
       ],
-      "summary": "岡姆傳承輔助寶石，以代價換取極端猛擊／近戰爆發。",
+      "summary": "Supports Skills which create fissures in the ground, causing them to create many additional fissures at the cost of damage, speed, and area of effect.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "適合高血量戰士終局強化"
+        "Requires Skill Types: CreatesFissure",
+        "Effectiveness: 0.055",
+        "base_number_of_additional_fissures = 3",
+        "support_additional_fissures_damage_+%_final = -20",
+        "support_additional_fissures_skill_speed_+%_final = -20",
+        "support_upheaval_area_of_effect_+%_final = -30",
+        "As King Kaom delved further into Wraeclast, so, too, did he",
+        "draw closer to the Beast. One night, in a nightmarish fit, he",
+        "swung his axe at his own men, slaughtering hundreds."
       ]
     }
   },
@@ -1990,15 +2958,37 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
         "Melee",
         "Slam",
-        "Movement"
+        "AoE",
+        "Travel",
+        "Payoff"
       ],
-      "summary": "躍起砸向目標位置，兼顧越障位移與高暈眩累積。",
+      "summary": "Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are\npushed out of the way.",
       "stats": [
-        "可跨越地形障礙並造成範圍物理傷害",
-        "附帶高 Stun Buildup，適合起手"
+        "Tier: 7",
+        "Weapon: One Hand Mace, Two Hand Mace",
+        "Cast Time: 1.4",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 14 (level 1) – 97 (level 20)",
+        "Quality: active_skill_damage_+%_final_vs_fully_broken_armour = 1",
+        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
+        "Effectiveness: 0.09272",
+        "broken_armour_consume_art_variation = 1",
+        "melee_conditional_step_distance = 5",
+        "moving_melee_conditional_step_distance = 15",
+        "skill_added_attack_time_by_distance_ms = 500",
+        "leap_slam_animation_distance_threshold = 30",
+        "active_skill_consume_enemy_fully_broken_armour_to_gain_hit_damage_stun_multiplier_+% = 500",
+        "active_skill_base_area_of_effect_radius = 25",
+        "active_skill_damage_+%_final_while_dual_wielding = -30",
+        "skill_minimum_use_time_ms = 650",
+        "active_skill_hit_damage_stun_multiplier_+%_final = 50 (level 1) – 88 (level 20)",
+        "is_area_damage",
+        "leap_slam_always_knockback_within_range",
+        "base_skill_show_average_damage_instead_of_dps",
+        "cannot_break_armour",
+        "display_skill_hits_with_both_weapons_when_dual_wielding"
       ]
     }
   },
@@ -2013,14 +3003,47 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
+        "Spell",
+        "Attack",
+        "Trigger",
+        "Melee",
         "Lightning",
-        "Minion"
+        "Duration",
+        "Chaining"
       ],
-      "summary": "閃電擊中或感電時生成活體閃電單位追擊敵人。",
+      "summary": "Supports Skills which Hit. When those skills deal Lightning damage with Hits they will Trigger Living Lightning to summon bolts of living electricity that use the Matching Living Bolt skill several times. Targets will not directly engage these bolts of lightning, and can pass through them. Cannot Support Skills used by Minions.",
       "stats": [
-        "觸發額外閃電自動追蹤目標",
-        "補足散怪收尾與感電覆蓋"
+        "Tier: 4",
+        "Requires Skill Types: Hit",
+        "Living Lightning II: Effectiveness: 0.055",
+        "Living Lightning II: supported_skill_triggers_living_lightning_on_dealing_lightning_damage",
+        "Summons a Living Lightning which uses the Matching Living Bolt skill.",
+        "Living Lightning: Effectiveness: 0.055",
+        "Living Lightning: base_skill_effect_duration = 30000",
+        "Living Lightning: base_number_of_living_lightning_allowed = 8",
+        "Living Lightning: living_lightning_maximum_number_of_attacks = 3",
+        "Living Lightning: triggerable_in_any_set",
+        "Living Lightning: skill_triggered_by_support_which_grants_it",
+        "Teleports through a target by becoming a Chaining beam that deals Lightning Attack Damage.",
+        "Living Bolt (Attack): Effectiveness: 0.055",
+        "Living Bolt (Attack): living_lightning_beam_attack_time_ms = 140",
+        "Living Bolt (Attack): number_of_chains = 3",
+        "Living Bolt (Attack): active_skill_base_physical_damage_%_to_convert_to_lightning = 100",
+        "Living Bolt (Attack): is_source_of_chaining_lightning_damage",
+        "Summons a Living Lightning which uses the Matching Living Bolt skill.",
+        "Living Lightning: Effectiveness: 0.055",
+        "Living Lightning: base_skill_effect_duration = 30000",
+        "Living Lightning: base_number_of_living_lightning_allowed = 8",
+        "Living Lightning: living_lightning_maximum_number_of_attacks = 3",
+        "Living Lightning: triggerable_in_any_set",
+        "Living Lightning: skill_triggered_by_support_which_grants_it",
+        "Teleports through a target by becoming a Chaining beam that deals Lightning Spell Damage.",
+        "Living Bolt (Spell): Effectiveness: 0.13",
+        "Living Bolt (Spell): living_lightning_beam_attack_time_ms = 140",
+        "Living Bolt (Spell): number_of_chains = 3",
+        "Living Bolt (Spell): spell_minimum_base_lightning_damage = 1",
+        "Living Bolt (Spell): spell_maximum_base_lightning_damage = 2",
+        "Living Bolt (Spell): is_source_of_chaining_lightning_damage"
       ]
     }
   },
@@ -2029,10 +3052,19 @@
     "name": "Lockdown",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Lockdown",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 31745
+    "pob_node_id": 31745,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "60% increased Damage against Immobilised Enemies"
+      ]
+    }
   },
   {
     "id": "skill_gem:oil-grenade",
@@ -2045,15 +3077,77 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
+        "Projectile",
+        "AoE",
         "Grenade",
-        "Fire"
+        "Fire",
+        "Duration"
       ],
-      "summary": "投擲油彈製造緩速油面，對敵人施加火焰曝曬（Fire Exposure）。",
+      "summary": "Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or when it impacts an Enemy, dealing minimal damage but covering the ground and nearby enemies in Oil. Oil created this way can be Ignited by Detonator Skills or Ignited Ground.",
       "stats": [
-        "留下油面降低敵人移速並降低火焰抗性",
-        "可被火焰技能點燃形成燃燒地面"
+        "Tier: 9",
+        "Weapon: Crossbow",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 9 (level 1) – 60 (level 20)",
+        "Quality: base_cooldown_speed_+% = 1",
+        "Alt Quality: skill_base_oil_exposure_-_to_total_elemental_resistance = 0.5",
+        "Primary Grenade: Effectiveness: 0.055",
+        "Primary Grenade: action_allowed_queue_time_override_ms = 1000",
+        "Primary Grenade: ground_oil_art_variation = 2000",
+        "Primary Grenade: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Primary Grenade: base_skill_detonation_time = 1600",
+        "Primary Grenade: base_secondary_skill_effect_duration = 6000",
+        "Primary Grenade: movement_speed_+%_final_while_performing_action = -70",
+        "Primary Grenade: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Primary Grenade: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Primary Grenade: skill_base_oil_movement_speed_+%_final_to_apply = -40",
+        "Primary Grenade: skill_base_oil_exposure_-_to_total_elemental_resistance = 30",
+        "Primary Grenade: fixed_projectile_spread = 30",
+        "Primary Grenade: active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles = 15",
+        "Primary Grenade: crossbow_barrage_attack_time_ratio_% = 30",
+        "Primary Grenade: subsequent_barraging_projectile_random_angle_based_on_distance_to_target_location_% = 60",
+        "Primary Grenade: active_skill_base_area_of_effect_radius = 20 (level 1) – 26 (level 20)",
+        "Primary Grenade: base_is_projectile",
+        "Primary Grenade: projectile_ballistic_angle_from_reference_event",
+        "Primary Grenade: projectile_uses_contact_position",
+        "Primary Grenade: is_area_damage",
+        "Primary Grenade: action_can_be_used_in_aiming_stance",
+        "Primary Grenade: ballistic_projectiles_always_bounce",
+        "Primary Grenade: can_perform_skill_while_moving",
+        "Primary Grenade: projectile_uses_contact_direction",
+        "Primary Grenade: base_skill_show_average_damage_instead_of_dps",
+        "Primary Grenade: projectiles_cannot_fork",
+        "Primary Grenade: projectiles_crossbow_barrage",
+        "Primary Grenade: crossbow_barrage_uses_manual_cooldown_each_time",
+        "Oil Ground: Effectiveness: 0.055",
+        "Oil Ground: action_allowed_queue_time_override_ms = 1000",
+        "Oil Ground: ground_oil_art_variation = 2000",
+        "Oil Ground: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Oil Ground: base_skill_detonation_time = 1600",
+        "Oil Ground: base_secondary_skill_effect_duration = 6000",
+        "Oil Ground: movement_speed_+%_final_while_performing_action = -70",
+        "Oil Ground: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Oil Ground: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Oil Ground: skill_base_oil_movement_speed_+%_final_to_apply = -40",
+        "Oil Ground: skill_base_oil_exposure_-_to_total_elemental_resistance = 30",
+        "Oil Ground: fixed_projectile_spread = 30",
+        "Oil Ground: active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles = 15",
+        "Oil Ground: skill_main_hand_total_attack_fire_damage_permyriad_to_add_as_unscalable_damage_to_oil_ground_ignite = 15000",
+        "Oil Ground: active_skill_base_physical_damage_%_to_convert_to_fire = 100",
+        "Oil Ground: active_skill_base_area_of_effect_radius = 20 (level 1) – 26 (level 20)",
+        "Oil Ground: base_is_projectile",
+        "Oil Ground: projectile_ballistic_angle_from_reference_event",
+        "Oil Ground: projectile_uses_contact_position",
+        "Oil Ground: is_area_damage",
+        "Oil Ground: action_can_be_used_in_aiming_stance",
+        "Oil Ground: ballistic_projectiles_always_bounce",
+        "Oil Ground: can_perform_skill_while_moving",
+        "Oil Ground: projectile_uses_contact_direction",
+        "Oil Ground: base_skill_show_average_damage_instead_of_dps",
+        "Oil Ground: projectiles_cannot_fork",
+        "Oil Ground: projectiles_crossbow_barrage",
+        "Oil Ground: display_statset_no_hit_damage"
       ]
     }
   },
@@ -2069,13 +3163,16 @@
     "detail": {
       "tags": [
         "Unique",
-        "Gloves",
-        "Elemental"
+        "Gloves"
       ],
-      "summary": "將元素傷害均勻轉換為火／冰／雷三元素的傳奇手套。",
+      "summary": "Torn Gloves",
       "stats": [
-        "平均轉換元素傷害以穩定維持 Trinity 三色共振",
-        "注意 Lightning 轉換數值 roll 避免失衡"
+        "Gain (5-10)% of Elemental Damage as Extra Fire Damage",
+        "Gain (5-10)% of Elemental Damage as Extra Lightning Damage",
+        "Gain (5-10)% of Elemental Damage as Extra Cold Damage",
+        "33% of Elemental Damage Converted to Fire Damage",
+        "33% of Elemental Damage Converted to Lightning Damage",
+        "33% of Elemental Damage Converted to Cold Damage"
       ]
     }
   },
@@ -2090,15 +3187,61 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
+        "Ammunition",
+        "Projectile",
+        "AoE",
         "Cold",
-        "Projectile"
+        "Merging"
       ],
-      "summary": "射出寒冰散射弩箭，快速累積冰凍值控場。",
+      "summary": "Load your Crossbow with icy bolts that fragment in flight, damaging enemies on hit and in a small cone behind their final target. The icy coating on the bolts makes them extremely potent at Freezing enemies. These fragments can Merge.",
       "stats": [
-        "物理轉冰冷並大幅加速 Freeze Buildup",
-        "常搭配 Fragmentation Rounds 打碎冰連招"
+        "Tier: 1",
+        "Weapon: Crossbow",
+        "Cast Time: 0.8",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0",
+        "Alt Quality: active_skill_reload_speed_+%_final = 5",
+        "Ammunition: Effectiveness: 0.055",
+        "Ammunition: base_number_of_crossbow_bolts = 1",
+        "Ammunition: action_allowed_queue_time_override_ms = 1000",
+        "Ammunition: action_can_be_used_in_aiming_stance",
+        "Ammunition: can_perform_skill_while_moving",
+        "Ammunition: base_deal_no_damage",
+        "Ammunition: display_statset_hide_usage_stats",
+        "Ammunition: can_be_used_instantly_in_any_set",
+        "Fire icy bolts that  fragment in flight, damaging enemies on hit and in a small cone behind their final target. The icy coating on the bolts makes them extremely potent at Freezing enemies. These fragments can Merge.",
+        "Projectile: Effectiveness: 0.055",
+        "Projectile: projectiles_normal_distribution_height_mean = 3",
+        "Projectile: projectiles_normal_distribution_height_standard_deviation = 20",
+        "Projectile: projectiles_normal_distribution_spread_standard_deviation = 14",
+        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Projectile: base_number_of_projectiles = 10",
+        "Projectile: projectile_distance_variance = 10",
+        "Projectile: active_skill_projectile_speed_+%_variation_final = 60",
+        "Projectile: active_skill_base_physical_damage_%_to_convert_to_cold = 80",
+        "Projectile: base_knockback_distance = 100",
+        "Projectile: burst_shot_cone_angle = 40",
+        "Projectile: active_skill_base_area_of_effect_radius = 27",
+        "Projectile: movement_speed_+%_final_while_performing_action = -70",
+        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Projectile: active_skill_hit_damage_freeze_multiplier_+%_final = 200 (level 1) – 504 (level 20)",
+        "Projectile: projectile_base_number_of_targets_to_pierce = 2 (level 1) – 4 (level 20)",
+        "Projectile: active_skill_chill_effect_+%_final = 200 (level 1) – 504 (level 20)",
+        "Projectile: base_is_projectile",
+        "Projectile: projectiles_can_shotgun",
+        "Projectile: has_modular_projectiles_enabled",
+        "Projectile: disable_visual_hit_effect",
+        "Projectile: action_requires_aiming_stance",
+        "Projectile: should_use_additive_aiming_animation",
+        "Projectile: projectile_uses_contact_position",
+        "Projectile: projectile_uses_contact_direction",
+        "Projectile: check_for_targets_between_initiator_and_projectile_source",
+        "Projectile: cannot_cancel_skill_before_contact_point",
+        "Projectile: can_perform_skill_while_moving",
+        "Projectile: base_skill_show_average_damage_instead_of_dps",
+        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Projectile: console_ignore_aim_height_offset"
       ]
     }
   },
@@ -2107,20 +3250,40 @@
     "name": "Polish That Gear",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Polish_That_Gear",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 44371
+    "pob_node_id": 44371,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain Deflection Rating equal to 20% of Armour",
+        "Gain 100% of Evasion Rating as extra Ailment Threshold"
+      ]
+    }
   },
   {
     "id": "notable:polished-iron",
     "name": "Polished Iron",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Polished_Iron",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 27950
+    "pob_node_id": 27950,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "25% increased Armour",
+        "Gain additional Stun Threshold equal to 30% of Item Armour on Equipped Armour Items"
+      ]
+    }
   },
   {
     "id": "skill_gem:projected-mirage",
@@ -2134,13 +3297,30 @@
     "detail": {
       "tags": [
         "Persistent",
-        "Spirit",
-        "Crossbow"
+        "Trigger",
+        "Duration",
+        "Meta"
       ],
-      "summary": "翻滾閃避時留下幻象協助攻擊或觸發弩箭連招。",
+      "summary": "While active, dodge rolling will Trigger a Mirage that uses Socketed Projectile Attacks for a short duration, then vanishes.",
       "stats": [
-        "需透過翻滾（Dodge Roll）觸發幻象",
-        "可引爆場上 Stormblast Bolts 等地雷彈"
+        "Tier: 8",
+        "Weapon: Spear, Bow, Crossbow",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0",
+        "Alt Quality: base_reservation_efficiency_+% = 1",
+        "Projected Mirage: Effectiveness: 0.055",
+        "SupportMirageArcherPlayer: Effectiveness: 0.055",
+        "SupportMirageArcherPlayer: support_lingering_mirage_damage_+%_final = -30",
+        "SupportMirageArcherPlayer: skill_disabled_unless_cloned = 1",
+        "SupportMirageArcherPlayer: cannot_consume_power_frenzy_endurance_charges",
+        "SupportMirageArcherPlayer: minion_treats_windstorms_as_owned_by_owner",
+        "Mirage: Effectiveness: 0.055",
+        "Mirage: base_skill_effect_duration = 5050 (level 1) – 6000 (level 20)",
+        "Mirage: triggered_by_lingering_mirage",
+        "Mirage: hide_minion_frame",
+        "Mirage: quality_display_lingering_mirage_is_gem",
+        "Mirage: base_deal_no_damage_over_time"
       ]
     }
   },
@@ -2155,14 +3335,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Support",
-        "Crossbow",
-        "Speed"
+        "Support"
       ],
-      "summary": "加快十字弩裝填速度並優化彈藥連發節奏。",
+      "summary": "Supports Crossbow Skills, granting them more damage for each bolt Reloaded by that Skill in the last 4 seconds.",
       "stats": [
-        "提高 Crossbow Reload Speed",
-        "減少換彈空窗、提升持續 DPS"
+        "Tier: 4",
+        "Requires Skill Types: CrossbowAmmoSkill, CrossbowSkill",
+        "Effectiveness: 0.055",
+        "support_damage_+%_final_per_crossbow_bolt_reloaded_in_past_4_seconds = 2"
       ]
     }
   },
@@ -2171,60 +3351,122 @@
     "name": "Relentless",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Relentless",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 7721
+    "pob_node_id": 7721,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "15% increased Armour",
+        "Regenerate 0.5% of maximum Life per second",
+        "+10 to Strength"
+      ]
+    }
   },
   {
     "id": "notable:remorseless",
     "name": "Remorseless",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Remorseless",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 44605
+    "pob_node_id": 44605,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "15% increased Projectile Damage",
+        "30% increased Stun Buildup against enemies within 2 metres",
+        "+5 to Strength and Dexterity"
+      ]
+    }
   },
   {
     "id": "notable:reusable-ammunition",
     "name": "Reusable Ammunition",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Reusable_Ammunition",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 7062
+    "pob_node_id": 7062,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Bolts fired by Crossbow Attacks have 30% chance to not",
+        "expend Ammunition if you've Reloaded Recently"
+      ]
+    }
   },
   {
     "id": "notable:reverberating-impact",
     "name": "Reverberating Impact",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Reverberating_Impact",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 59767
+    "pob_node_id": 59767,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Break 25% increased Armour",
+        "12% increased Area of Effect for Attacks"
+      ]
+    }
   },
   {
     "id": "notable:ricochet",
     "name": "Ricochet",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Ricochet",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 41210
+    "pob_node_id": 41210,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "15% increased Projectile Damage",
+        "Projectiles have 10% chance to Chain an additional time from terrain"
+      ]
+    }
   },
   {
     "id": "notable:right-where-we-want-them",
     "name": "Right Where We Want Them",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Right_Where_We_Want_Them",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 54838
+    "pob_node_id": 54838,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Projectile Damage builds Pin",
+        "Pinned enemies cannot perform actions"
+      ]
+    }
   },
   {
     "id": "lineage_gem:rigwald-s-ferocity",
@@ -2237,14 +3479,21 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Attack",
-        "Speed"
+        "Lineage",
+        "Attack"
       ],
-      "summary": "瑞佛傳承輔助寶石，強化狂野攻速與撕裂爆發。",
+      "summary": "Supports Attacks, granting them Attack speed at the cost of damage or damage at the cost of Attack speed depending on the Weapon Set they are used in. Cannot Support Skills used by Minions.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "高頻攻擊／野獸體系終局輔助"
+        "Requires Skill Types: Attack",
+        "Excludes Skill Types: NoAttackOrCastTime, Instant",
+        "Effectiveness: 0.055",
+        "support_rigwald_attack_speed_+%_in_weapon_set_one = 30",
+        "support_rigwald_damage_+%_final_in_weapon_set_one = -15",
+        "support_rigwald_attack_speed_+%_in_weapon_set_two = -10",
+        "support_rigwald_damage_+%_final_in_weapon_set_two = 30",
+        "\"Skothe kept us idle, sitting safe on these islands, while our",
+        "brethren remain slaves. We are one and the same! We must",
+        "fight! So, I bring you his head. I am now your Wolven King!\""
       ]
     }
   },
@@ -2253,10 +3502,19 @@
     "name": "Roaring Cries",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Roaring_Cries",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 28613
+    "pob_node_id": 28613,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Warcries have a minimum of 10 Power"
+      ]
+    }
   },
   {
     "id": "skill_gem:rolling-slam",
@@ -2269,14 +3527,59 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
         "Melee",
-        "Slam"
+        "Slam",
+        "AoE"
       ],
-      "summary": "向前翻滾並連續砸出兩段重擊，第二段具更高傷害與暈眩。",
+      "summary": "Slam the ground to Stun enemies and knock them away, then continue forward and perform a devastating second Slam.",
       "stats": [
-        "兩段式位移猛擊，前段破衡後段爆發",
-        "戰士開荒過渡主力技能之一"
+        "Tier: 1",
+        "Weapon: One Hand Mace, Two Hand Mace",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 14 (level 1) – 96 (level 20)",
+        "Quality: active_skill_stun_threshold_+%_while_performing_action = 5",
+        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
+        "Rolling Slam: Effectiveness: 0.09272",
+        "Rolling Slam: melee_conditional_step_distance = 15",
+        "Rolling Slam: attack_maximum_action_distance_+ = 20",
+        "Rolling Slam: totemified_rolling_slam_attack_maximum_action_distance_+ = 36",
+        "Rolling Slam: dps_display_statset_index = 1",
+        "Rolling Slam: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "Rolling Slam: cascade_aftershock_additional_offset_distance = 10",
+        "Rolling Slam: is_area_damage",
+        "Rolling Slam: base_skill_show_average_damage_instead_of_dps",
+        "Rolling Slam: console_do_not_cancel_from_turn_angle",
+        "Rolling Slam: base_deal_no_damage",
+        "Rolling Slam: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "First Slam: Effectiveness: 0.09272",
+        "First Slam: melee_conditional_step_distance = 15",
+        "First Slam: attack_maximum_action_distance_+ = 20",
+        "First Slam: totemified_rolling_slam_attack_maximum_action_distance_+ = 36",
+        "First Slam: dps_display_statset_index = 1",
+        "First Slam: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "First Slam: cascade_aftershock_additional_offset_distance = 10",
+        "First Slam: active_skill_base_area_of_effect_radius = 14",
+        "First Slam: active_skill_hit_damage_stun_multiplier_+%_final = 50",
+        "First Slam: is_area_damage",
+        "First Slam: base_skill_show_average_damage_instead_of_dps",
+        "First Slam: console_do_not_cancel_from_turn_angle",
+        "First Slam: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "First Slam: display_statset_hide_usage_stats",
+        "Second Slam: Effectiveness: 0.09272",
+        "Second Slam: melee_conditional_step_distance = 15",
+        "Second Slam: attack_maximum_action_distance_+ = 20",
+        "Second Slam: totemified_rolling_slam_attack_maximum_action_distance_+ = 36",
+        "Second Slam: dps_display_statset_index = 1",
+        "Second Slam: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "Second Slam: cascade_aftershock_additional_offset_distance = 10",
+        "Second Slam: active_skill_base_secondary_area_of_effect_radius = 18",
+        "Second Slam: active_skill_damage_+%_final_against_heavy_stunned_enemies = 50",
+        "Second Slam: is_area_damage",
+        "Second Slam: base_skill_show_average_damage_instead_of_dps",
+        "Second Slam: console_do_not_cancel_from_turn_angle",
+        "Second Slam: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "Second Slam: display_statset_hide_usage_stats"
       ]
     }
   },
@@ -2285,10 +3588,20 @@
     "name": "Run and Gun",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Run_and_Gun",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 53566
+    "pob_node_id": 53566,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "5% reduced Movement Speed Penalty from using Skills while moving",
+        "Projectile Attacks have a 12% chance to fire two additional Projectiles while moving"
+      ]
+    }
   },
   {
     "id": "skill_gem:scavenged-plating",
@@ -2302,13 +3615,23 @@
     "detail": {
       "tags": [
         "Persistent",
-        "Spirit",
-        "Armour"
+        "Physical",
+        "Duration"
       ],
-      "summary": "常駐護甲技能，破甲敵人時疊加額外護甲值與反傷。",
+      "summary": "While active, uses fragments of armour scavenged from enemies to bolster your own. Fully Breaking an enemy's Armour grants you stacks of Scavenged Plating for a duration based on the enemy's Rarity, and you gain Armour and Thorns per stack. Normal enemies grant 1 stack, Magic enemies grant 2 stacks, Rare enemies grant 5 stacks and Unique enemies grant 10 stacks.",
       "stats": [
-        "保留 Spirit，觸發 Armour Break 時獲得疊層",
-        "顯著提高護甲減傷上限"
+        "Tier: 4",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: base_skill_effect_duration = 100",
+        "Alt Quality: scavenged_plating_armour_+%_final_per_stack = 0.05",
+        "Effectiveness: 0.2735",
+        "base_skill_effect_duration = 8000",
+        "scavenged_plating_maximum_stacks_display = 10",
+        "scavenged_plating_armour_+%_final_per_stack = 4",
+        "scavenged_plating_thorns_minimum_physical_damage = 2 (level 1) – 43 (level 20)",
+        "scavenged_plating_thorns_maximum_physical_damage = 2 (level 1) – 64 (level 20)",
+        "base_deal_no_damage"
       ]
     }
   },
@@ -2325,13 +3648,69 @@
       "tags": [
         "Attack",
         "Melee",
-        "Shield",
-        "Movement"
+        "AoE",
+        "Physical",
+        "Channelling",
+        "Travel"
       ],
-      "summary": "舉盾高速衝鋒撞擊路徑敵人，衝鋒期間維持格擋。",
+      "summary": "Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.",
       "stats": [
-        "傷害隨盾牌護甲值成長",
-        "位移同時保有格擋防禦"
+        "Tier: 3",
+        "Weapon: Armoured Shield",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "ManaPerMinute Cost: 432 (level 1) – 2921 (level 20)",
+        "Quality: base_additional_damage_from_distance_+%_final = 2",
+        "Alt Quality: shield_charge_extra_distance = 1.5",
+        "Area of Effect: Effectiveness: 0.2735",
+        "Area of Effect: active_skill_base_area_of_effect_radius = 24",
+        "Area of Effect: base_minimum_channel_time_ms = 1300",
+        "Area of Effect: shield_charge_base_movement_speed = 90",
+        "Area of Effect: shield_charge_extra_distance = 80",
+        "Area of Effect: shield_charge_acceleration_duration_ms = 0",
+        "Area of Effect: shield_charge_hit_damage_stun_multiplier_when_fully_charged_+%_final = 400",
+        "Area of Effect: active_skill_on_start_gain_pushiness_+ = 10",
+        "Area of Effect: shield_charge_pushiness_+_while_fully_charged = -30",
+        "Area of Effect: shield_charge_pushiness_+_while_decelerating = -10",
+        "Area of Effect: base_additional_damage_from_distance_+%_final = 100",
+        "Area of Effect: off_hand_weapon_minimum_physical_damage = 3 (level 1) – 85 (level 20)",
+        "Area of Effect: off_hand_weapon_maximum_physical_damage = 5 (level 1) – 128 (level 20)",
+        "Area of Effect: off_hand_minimum_added_physical_damage_per_15_shield_armour = 3",
+        "Area of Effect: off_hand_maximum_added_physical_damage_per_15_shield_armour = 5",
+        "Area of Effect: base_movement_velocity_+% = 0",
+        "Area of Effect: is_area_damage",
+        "Area of Effect: attack_is_melee_override",
+        "Area of Effect: base_skill_show_average_damage_instead_of_dps",
+        "Area of Effect: active_block_cannot_be_stunned",
+        "Area of Effect: replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
+        "Area of Effect: display_charge_speed_is_move_speed",
+        "Area of Effect: attack_speed_modifiers_apply_to_over_time_cost",
+        "Collision: Effectiveness: 0.055",
+        "Collision: active_skill_base_area_of_effect_radius = 24",
+        "Collision: shield_charge_base_movement_speed = 90",
+        "Collision: shield_charge_extra_distance = 80",
+        "Collision: shield_charge_acceleration_duration_ms = 0",
+        "Collision: shield_charge_hit_damage_stun_multiplier_when_fully_charged_+%_final = 400",
+        "Collision: active_skill_on_start_gain_pushiness_+ = 10",
+        "Collision: shield_charge_pushiness_+_while_fully_charged = -30",
+        "Collision: shield_charge_pushiness_+_while_decelerating = -10",
+        "Collision: base_additional_damage_from_distance_+%_final = 100",
+        "Collision: base_knockback_distance = 900",
+        "Collision: active_skill_hit_damage_stun_multiplier_+%_final = 50",
+        "Collision: off_hand_weapon_minimum_physical_damage = 3 (level 1) – 85 (level 20)",
+        "Collision: off_hand_weapon_maximum_physical_damage = 5 (level 1) – 128 (level 20)",
+        "Collision: off_hand_minimum_added_physical_damage_per_15_shield_armour = 0",
+        "Collision: off_hand_maximum_added_physical_damage_per_15_shield_armour = 0",
+        "Collision: base_movement_velocity_+% = 0",
+        "Collision: off_hand_minimum_added_physical_damage_per_15_shield_armour = 6",
+        "Collision: off_hand_maximum_added_physical_damage_per_15_shield_armour = 8",
+        "Collision: is_area_damage",
+        "Collision: attack_is_melee_override",
+        "Collision: base_skill_show_average_damage_instead_of_dps",
+        "Collision: active_block_cannot_be_stunned",
+        "Collision: replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
+        "Collision: display_charge_speed_is_move_speed",
+        "Collision: attack_speed_modifiers_apply_to_over_time_cost"
       ]
     }
   },
@@ -2346,14 +3725,40 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Shield",
-        "AoE"
+        "Melee",
+        "AoE",
+        "Physical",
+        "Duration"
       ],
-      "summary": "猛擊地面築起可被擊碎爆炸的盾牆，兼具阻擋與高範圍爆發。",
+      "summary": "Ram your Shield into the ground, throwing up an Earthen wall. Enemies can attack your wall segments, and your Slams, Warcries, and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.",
       "stats": [
-        "盾牆受戰吼或猛擊引爆造成巨量物理範圍傷害",
-        "傷害高度吃盾牌基礎護甲"
+        "Tier: 7",
+        "Weapon: Armoured Shield",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 13 (level 1) – 92 (level 20)",
+        "Quality: shield_wall_damage_+%_final_when_slammed = 2",
+        "Alt Quality: active_skill_base_physical_damage_%_to_gain_as_fire = 1",
+        "Effectiveness: 0.2735",
+        "base_skill_effect_duration = 6000",
+        "wall_expand_delay_ms = 40",
+        "active_skill_base_area_of_effect_radius = 40",
+        "active_skill_base_secondary_area_of_effect_radius = 14",
+        "base_number_of_shield_walls_allowed = 2",
+        "shield_wall_damage_+%_final_for_first_500_ms_when_not_killed_by_self = -80",
+        "shield_wall_damage_+%_final_when_slammed = 100",
+        "off_hand_weapon_minimum_physical_damage = 4 (level 1) – 103 (level 20)",
+        "off_hand_weapon_maximum_physical_damage = 6 (level 1) – 155 (level 20)",
+        "wall_maximum_length = 70",
+        "shield_wall_maximum_life = 36 (level 1) – 12714 (level 20)",
+        "off_hand_minimum_added_physical_damage_per_15_shield_armour = 5",
+        "off_hand_maximum_added_physical_damage_per_15_shield_armour = 7",
+        "skill_does_not_pathfind",
+        "is_shield_barricade_segment",
+        "shield_wall_segment_display_stat",
+        "quality_display_shield_wall_is_gem",
+        "replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
+        "is_area_damage"
       ]
     }
   },
@@ -2368,15 +3773,88 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
+        "Ammunition",
+        "Projectile",
         "Lightning",
-        "Projectile"
+        "Chaining",
+        "Payoff",
+        "Merging"
       ],
-      "summary": "高速連發電能弩箭，命中感電目標時觸發額外脈衝爆炸。",
+      "summary": "Load your Crossbow with charged bolts that fragment in flight, releasing damaging pulses upon Hitting an enemy affected by a Lightning Ailment. These fragments can Merge.",
       "stats": [
-        "對 Shocked 敵人產生高頻範圍電脈衝",
-        "十字弩單體打王主力輸出"
+        "Tier: 9",
+        "Weapon: Crossbow",
+        "Cast Time: 0.6",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0.001",
+        "Alt Quality: base_number_of_crossbow_bolts = 0.1",
+        "Ammunition: Effectiveness: 0.055",
+        "Ammunition: base_number_of_crossbow_bolts = 1",
+        "Ammunition: action_allowed_queue_time_override_ms = 1000",
+        "Ammunition: action_can_be_used_in_aiming_stance",
+        "Ammunition: can_perform_skill_while_moving",
+        "Ammunition: base_deal_no_damage",
+        "Ammunition: display_statset_hide_usage_stats",
+        "Ammunition: quality_display_base_number_of_crossbow_bolts_is_gem",
+        "Ammunition: can_be_used_instantly_in_any_set",
+        "Rapidly fire charged bolts that fragment in flight, releasing damaging pulses upon Hitting an enemy affected by a Lightning Ailment. Can fire a limited number of bursts before needing to Reload. These fragments can Merge.",
+        "Projectile: Effectiveness: 0.055",
+        "Projectile: projectiles_normal_distribution_height_mean = 3",
+        "Projectile: projectiles_normal_distribution_height_standard_deviation = 20",
+        "Projectile: projectiles_normal_distribution_spread_standard_deviation = 14",
+        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Projectile: base_number_of_projectiles = 8",
+        "Projectile: projectile_distance_variance = 10",
+        "Projectile: active_skill_projectile_speed_+%_variation_final = 40",
+        "Projectile: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
+        "Projectile: base_knockback_distance = 100",
+        "Projectile: movement_speed_+%_final_while_performing_action = -70",
+        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Projectile: active_skill_electrocutes_as_though_dealt_damage_+%_final = -100",
+        "Projectile: base_is_projectile",
+        "Projectile: projectiles_can_shotgun",
+        "Projectile: has_modular_projectiles_enabled",
+        "Projectile: action_requires_aiming_stance",
+        "Projectile: should_use_additive_aiming_animation",
+        "Projectile: projectile_uses_contact_position",
+        "Projectile: projectile_uses_contact_direction",
+        "Projectile: check_for_targets_between_initiator_and_projectile_source",
+        "Projectile: cannot_cancel_skill_before_contact_point",
+        "Projectile: disable_visual_hit_effect",
+        "Projectile: can_perform_skill_while_moving",
+        "Projectile: quality_display_base_number_of_crossbow_bolts_is_gem",
+        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Projectile: never_shock",
+        "Pulse: Effectiveness: 0.055",
+        "Pulse: projectiles_normal_distribution_height_mean = 3",
+        "Pulse: projectiles_normal_distribution_height_standard_deviation = 20",
+        "Pulse: projectiles_normal_distribution_spread_standard_deviation = 14",
+        "Pulse: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Pulse: projectile_distance_variance = 10",
+        "Pulse: active_skill_projectile_speed_+%_variation_final = 40",
+        "Pulse: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
+        "Pulse: movement_speed_+%_final_while_performing_action = -70",
+        "Pulse: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Pulse: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Pulse: active_skill_electrocutes_as_though_dealt_damage_+%_final = -100",
+        "Pulse: active_skill_base_physical_damage_%_to_convert_to_lightning = 40",
+        "Pulse: active_skill_base_area_of_effect_radius = 15",
+        "Pulse: shockburst_shards_pulse_area_of_effect_+%_final_per_source_hit_count = 10",
+        "Pulse: base_is_projectile",
+        "Pulse: has_modular_projectiles_enabled",
+        "Pulse: action_requires_aiming_stance",
+        "Pulse: should_use_additive_aiming_animation",
+        "Pulse: projectile_uses_contact_position",
+        "Pulse: projectile_uses_contact_direction",
+        "Pulse: check_for_targets_between_initiator_and_projectile_source",
+        "Pulse: cannot_cancel_skill_before_contact_point",
+        "Pulse: can_perform_skill_while_moving",
+        "Pulse: quality_display_base_number_of_crossbow_bolts_is_gem",
+        "Pulse: precise_cursor_targeting_uses_contact_point_height_offset",
+        "Pulse: never_shock",
+        "Pulse: is_area_damage",
+        "Pulse: display_statset_hide_usage_stats"
       ]
     }
   },
@@ -2394,12 +3872,47 @@
         "Totem",
         "Melee",
         "Slam",
-        "AoE"
+        "AoE",
+        "Duration",
+        "Nova"
       ],
-      "summary": "插下圖騰持續釋放震波猛擊，自動攻擊並引爆裂地效果。",
+      "summary": "Raise a Totem that Slams the ground around it, repeatedly damaging nearby enemies. Jagged Ground erupts when hit by this Slam, damaging enemies standing on it. The Totem cannot create Jagged Ground. This Skill can be used while Shapeshifted.",
       "stats": [
-        "圖騰獨立輸出，不佔人物攻擊空檔",
-        "可觸發 Jagged Ground 等地面連動"
+        "Tier: 3",
+        "Weapon: Any Martial Weapon",
+        "Cast Time: 0.6",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 4 (level 1) – 30 (level 20)",
+        "Quality: base_totem_duration = 200",
+        "Alt Quality: base_number_of_totems_allowed = 0.05",
+        "Totem: Effectiveness: 0.055",
+        "Totem: base_totem_duration = 12000",
+        "Totem: base_totem_range = 80",
+        "Totem: base_number_of_totems_allowed = 1",
+        "Totem: cascade_aftershock_angle_offset_override = 35",
+        "Totem: cascade_aftershock_additional_offset_distance = -5",
+        "Totem: console_cast_on_self_custom_range = 15",
+        "Totem: totem_elemental_resistance_% = 0 (level 1) – 75 (level 20)",
+        "Totem: totem_chaos_resistance_% = 0 (level 1) – 35 (level 20)",
+        "Totem: base_skill_summons_melee_attacking_totems",
+        "Totem: totem_targets_ignoring_action_distance",
+        "Totem: cannot_create_jagged_ground",
+        "Slam: Effectiveness: 0.055",
+        "Slam: active_skill_base_area_of_effect_radius = 30",
+        "Slam: skill_disabled_unless_cloned = 2",
+        "Slam: is_area_damage",
+        "Slam: attack_is_melee_override",
+        "Slam: skill_used_by_totem",
+        "Slam: skill_used_by_melee_totem",
+        "Slam: cannot_create_jagged_ground",
+        "Jagged Ground Eruption: Effectiveness: 0.055",
+        "Jagged Ground Eruption: active_skill_base_area_of_effect_radius = 30",
+        "Jagged Ground Eruption: skill_disabled_unless_cloned = 2",
+        "Jagged Ground Eruption: is_area_damage",
+        "Jagged Ground Eruption: attack_is_melee_override",
+        "Jagged Ground Eruption: skill_used_by_totem",
+        "Jagged Ground Eruption: skill_used_by_melee_totem",
+        "Jagged Ground Eruption: cannot_create_jagged_ground"
       ]
     }
   },
@@ -2414,15 +3927,67 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Crossbow",
+        "Ammunition",
+        "Projectile",
+        "AoE",
         "Lightning",
-        "AoE"
+        "Duration"
       ],
-      "summary": "射出埋入地面的蓄電弩箭，被引爆時產生連鎖閃電爆炸。",
+      "summary": "Load your Crossbow with charged bolts that land around the target location and explode if hit by a Detonator Skill or if a Lightning beam has chained to it. Using this Skill again Reloads the clip.",
       "stats": [
-        "可在 Boss 腳下預先疊放多發彈藥",
-        "配合翻滾／引爆技一次傾瀉爆發傷害"
+        "Tier: 11",
+        "Weapon: Crossbow",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: dummy_stat_display_nothing = 0.001",
+        "Alt Quality: base_number_of_crossbow_bolts = 0.1",
+        "Ammunition: Effectiveness: 0.055",
+        "Ammunition: base_number_of_crossbow_bolts = 5",
+        "Ammunition: action_allowed_queue_time_override_ms = 1000",
+        "Ammunition: action_can_be_used_in_aiming_stance",
+        "Ammunition: action_can_be_used_in_upward_aiming_stance",
+        "Ammunition: can_perform_skill_while_moving",
+        "Ammunition: base_deal_no_damage",
+        "Ammunition: display_statset_hide_usage_stats",
+        "Ammunition: quality_display_base_number_of_crossbow_bolts_is_gem",
+        "Ammunition: can_be_used_instantly_in_any_set",
+        "Aims skyward and fires charged bolts that land around the target location, dealing damage and lodging in the ground for a duration. Lightning beams and Detonator Skills will cause these bolts to explode. Can fire a limited number of bolts before needing to Reload.",
+        "Impact: Effectiveness: 0.055",
+        "Impact: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Impact: base_number_of_projectiles = 3",
+        "Impact: siege_cascade_fall_time_ms = 150",
+        "Impact: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
+        "Impact: movement_speed_+%_final_while_performing_action = -70",
+        "Impact: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Impact: active_skill_base_area_of_effect_radius = 8",
+        "Impact: active_skill_base_secondary_area_of_effect_radius = 35",
+        "Impact: base_skill_effect_duration = 10000",
+        "Impact: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Impact: stormblast_bolts_maximum_active_bolt_count = 30",
+        "Impact: base_is_projectile",
+        "Impact: is_area_damage",
+        "Impact: can_perform_skill_while_moving",
+        "Impact: has_modular_projectiles_enabled",
+        "Impact: action_requires_upward_aiming_stance",
+        "Explosion: Effectiveness: 0.055",
+        "Explosion: action_required_target_facing_angle_tolerance_degrees = 90",
+        "Explosion: siege_cascade_fall_time_ms = 150",
+        "Explosion: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
+        "Explosion: movement_speed_+%_final_while_performing_action = -70",
+        "Explosion: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
+        "Explosion: active_skill_base_area_of_effect_radius = 8",
+        "Explosion: active_skill_base_secondary_area_of_effect_radius = 35",
+        "Explosion: movement_speed_while_performing_action_locked_duration_% = 50",
+        "Explosion: stormblast_bolts_maximum_active_bolt_count = 30",
+        "Explosion: active_skill_base_physical_damage_%_to_convert_to_lightning = 40",
+        "Explosion: active_skill_base_area_of_effect_radius = 8",
+        "Explosion: active_skill_damage_+%_final_if_detonated_by_detonator = 30",
+        "Explosion: base_is_projectile",
+        "Explosion: is_area_damage",
+        "Explosion: can_perform_skill_while_moving",
+        "Explosion: has_modular_projectiles_enabled",
+        "Explosion: action_requires_upward_aiming_stance",
+        "Explosion: display_statset_hide_usage_stats"
       ]
     }
   },
@@ -2431,10 +3996,19 @@
     "name": "Sturdy Metal",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Sturdy_Metal",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 32416
+    "pob_node_id": 32416,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "80% increased Armour from Equipped Body Armour"
+      ]
+    }
   },
   {
     "id": "skill_gem:sunder",
@@ -2447,15 +4021,54 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
         "Melee",
         "Slam",
-        "AoE"
+        "AoE",
+        "Duration",
+        "Payoff"
       ],
-      "summary": "重劈地面送出直線裂地衝擊波，對破甲目標必出暴擊。",
+      "summary": "Slam the ground, creating a roiling fissure that damages enemies in a sequence of areas in front of you. A number of enemies hit by the wave will release a shockwave, damaging other enemies. Hitting an enemy with Fully Broken Armour applies Sundered Armour, making it take additional increased Physical damage.",
       "stats": [
-        "遠距直線物理猛擊，命中產生次級震波",
-        "消耗 Fully Broken Armour 觸發高額暴擊"
+        "Tier: 9",
+        "Weapon: One Hand Mace, Two Hand Mace",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Mana Cost: 15 (level 1) – 106 (level 20)",
+        "Quality: accuracy_range_penalty_+% = -2.5",
+        "Alt Quality: sunder_armor_break_extra_magnitude = 0.5",
+        "Wave: Effectiveness: 0.09272",
+        "Wave: sunder_wave_radius_+_per_step = 2",
+        "Wave: sunder_wave_max_steps = 5",
+        "Wave: sunder_shockwave_limit_per_cascade = 7",
+        "Wave: active_skill_area_of_effect_radius_+%_final = 0",
+        "Wave: melee_conditional_step_distance = 11",
+        "Wave: attack_maximum_action_distance_+ = 24",
+        "Wave: active_skill_base_area_of_effect_radius = 9",
+        "Wave: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "Wave: sunder_armor_break_extra_magnitude = 25",
+        "Wave: cascade_aftershock_spacing_area_%_override = 90",
+        "Wave: cascade_aftershock_angle_offset_override = 60",
+        "Wave: is_area_damage",
+        "Wave: base_skill_show_average_damage_instead_of_dps",
+        "Wave: cannot_break_armour",
+        "Wave: skill_effect_duration_is_sundered_armour_duration",
+        "Wave: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "Shockwave: Effectiveness: 0.055",
+        "Shockwave: sunder_shockwave_limit_per_cascade = 7",
+        "Shockwave: active_skill_area_of_effect_radius_+%_final = 0",
+        "Shockwave: melee_conditional_step_distance = 11",
+        "Shockwave: attack_maximum_action_distance_+ = 24",
+        "Shockwave: active_skill_damage_+%_final_while_dual_wielding = -30",
+        "Shockwave: sunder_armor_break_extra_magnitude = 25",
+        "Shockwave: cascade_aftershock_spacing_area_%_override = 90",
+        "Shockwave: cascade_aftershock_angle_offset_override = 60",
+        "Shockwave: active_skill_base_secondary_area_of_effect_radius = 12",
+        "Shockwave: is_area_damage",
+        "Shockwave: base_skill_show_average_damage_instead_of_dps",
+        "Shockwave: cannot_break_armour",
+        "Shockwave: skill_effect_duration_is_sundered_armour_duration",
+        "Shockwave: display_skill_hits_with_both_weapons_when_dual_wielding",
+        "Shockwave: display_statset_hide_usage_stats"
       ]
     }
   },
@@ -2470,14 +4083,18 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Attack",
-        "Ascendancy",
-        "AoE"
+        "Persistent"
       ],
-      "summary": "戰術家昇華專屬支援火力，召喚箭雨轟炸指定區域。",
+      "summary": "Recruit artillery Minions that take up positions behind you. They will lie in wait for your Command, then fire volleys of arrows at the target location.",
       "stats": [
-        "吃召喚物／指揮系與範圍加成",
-        "不中斷走位的輔助清圖與壓制技能"
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: active_skill_minion_damage_+%_final = 1",
+        "Effectiveness: 0.055",
+        "minion_1%_damage_+%_per_X_player_strength = 1",
+        "minion_1%_area_of_effect_+%_per_X_player_dexterity = 3",
+        "skill_desired_amount_override = 1",
+        "display_statset_no_hit_damage"
       ]
     }
   },
@@ -2486,20 +4103,36 @@
     "name": "Suppressing Fire",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Suppressing_Fire",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 44746
+    "pob_node_id": 44746,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "40% more Immobilisation buildup"
+      ]
+    }
   },
   {
     "id": "ascendancy:tactician",
     "name": "Tactician",
     "name_zh": null,
     "kind": "ascendancy",
-    "poe2db_slug": null,
+    "poe2db_slug": "Tactician",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 36252,
+    "detail": {
+      "tags": [
+        "Ascendancy"
+      ],
+      "summary": "",
+      "stats": []
+    }
   },
   {
     "id": "base:tawhoan-tower-shield",
@@ -2516,10 +4149,21 @@
     "name": "The Molten One's Gift",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "The_Molten_Ones_Gift",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 28542
+    "pob_node_id": 28542,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "+10% to Fire Resistance",
+        "15% increased effect of Fully Broken Armour",
+        "Fully Broken Armour you inflict also increases Fire Damage Taken from Hits"
+      ]
+    }
   },
   {
     "id": "unique:thrillsteel",
@@ -2533,13 +4177,11 @@
     "detail": {
       "tags": [
         "Unique",
-        "Helmet",
-        "Onslaught"
+        "Helmet"
       ],
-      "summary": "常駐猛攻（Onslaught）的開荒神頭，大幅提升跑速與攻速。",
+      "summary": "Spired Greathelm",
       "stats": [
-        "永久獲得 Onslaught（+20% 攻速／施法／跑速）",
-        "前期跑圖與手感質變傳奇"
+        "Onslaught"
       ]
     }
   },
@@ -2555,13 +4197,24 @@
     "detail": {
       "tags": [
         "Persistent",
-        "Spirit",
-        "Elemental"
+        "Lightning",
+        "Cold",
+        "Fire"
       ],
-      "summary": "常駐元素共振光環，平衡輸出多種元素時獲得大量更多元素傷害。",
+      "summary": "Become attuned to all Elements building up Fire, Cold and Lightning Affinity based off the highest Elemental Damage type dealt by your Hits. Your Elemental Damage is enhanced the more Affinity of any type you have.",
       "stats": [
-        "保留 Spirit，依最高元素傷害累積對應共振",
-        "三元素共振均衡時提供高額 More Elemental Damage"
+        "Tier: 14",
+        "Cast Time: 0",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: trinity_skill_speed_+%_while_all_resonance_is_at_least_250_to_grant = 0.75",
+        "Alt Quality: trinity_%_physical_damage_to_convert_to_random_element_granted = 1",
+        "Effectiveness: 0.055",
+        "trinity_resonance_decay_delay_ms = 8000",
+        "trinity_resonance_loss_per_second = 10",
+        "trinity_loss_per_hit = 3",
+        "trinity_damage_+%_final_to_grant_per_50_resonance = 1 (level 1) – 6 (level 20)",
+        "trinity_resonance_to_grant = 5 (level 1) – 13 (level 20)",
+        "quality_display_trinity_is_gem"
       ]
     }
   },
@@ -2586,13 +4239,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Lineage Support",
-        "Warcry"
+        "Lineage"
       ],
-      "summary": "烏特雷德傳承輔助寶石，強化戰吼與怒火連動。",
+      "summary": "Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.",
       "stats": [
-        "PoE2 1.0 Lineage Support 稀有輔助",
-        "戰吼猛擊終局進階選項"
+        "Excludes Skill Types: SingleLevelSkill",
+        "Effectiveness: 0.055",
+        "supported_active_skill_gem_level_+_if_one_other_support = 2",
+        "Day and night, his priests followed each of the Kalguuran",
+        "heroes. When Medved disappeared, Uhtred grew even more",
+        "paranoid. Now, only two remained... Olroth and Vorana."
       ]
     }
   },
@@ -2601,10 +4257,19 @@
     "name": "Unleash Hell!",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Unleash_Hell",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 1988
+    "pob_node_id": 1988,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Grants Skill: Supporting Fire"
+      ]
+    }
   },
   {
     "id": "skill_gem:war-banner",
@@ -2617,14 +4282,35 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
-        "Banner",
+        "Buff",
+        "Persistent",
         "AoE",
-        "Buff"
+        "Aura",
+        "Duration",
+        "Conditional"
       ],
-      "summary": "戰鬥累積榮耀後插下戰旗，大幅強化範圍內攻擊與物理傷害。",
+      "summary": "While active, Attacking enemies builds Glory. When you have maximum Glory, you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Attack damage, Attack speed and Accuracy.",
       "stats": [
-        "消耗 Valour 放置光環區域",
-        "Boss 爆發期常駐增傷手段"
+        "Tier: 4",
+        "Cast Time: 1",
+        "Level Requirement: 0 (level 1) – 90 (level 20)",
+        "Quality: base_reservation_efficiency_+% = 0.5",
+        "Alt Quality: active_skill_area_of_effect_+%_final = 1.5",
+        "War Banner: Effectiveness: 0.055",
+        "War Banner: base_deal_no_damage",
+        "War Banner: display_statset_hide_usage_stats",
+        "War Banner: Effectiveness: 0.055",
+        "War Banner: active_skill_requires_X_glory = 100",
+        "War Banner: active_skill_generates_mp_%_glory_per_attack_hit = 100",
+        "War Banner: glory_generated_from_unique_monsters_+%_final = -50",
+        "War Banner: base_skill_effect_duration = 10000",
+        "War Banner: base_skill_buff_attack_damage_+%_final_to_apply = 25",
+        "War Banner: base_skill_buff_banner_accuracy_+%_to_apply = 50",
+        "War Banner: base_skill_buff_banner_attack_speed_+%_to_apply = 25",
+        "War Banner: active_skill_base_area_of_effect_radius = 45 (level 1) – 61 (level 20)",
+        "War Banner: can_perform_skill_while_moving",
+        "War Banner: base_deal_no_damage",
+        "War Banner: active_skill_can_generate_glory_even_if_an_instance_of_this_skill_is_active"
       ]
     }
   },
@@ -2633,19 +4319,36 @@
     "name": "Warbringer",
     "name_zh": null,
     "kind": "ascendancy",
-    "poe2db_slug": null,
+    "poe2db_slug": "Warbringer",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": null
+    "pob_node_id": 33812,
+    "detail": {
+      "tags": [
+        "Ascendancy"
+      ],
+      "summary": "",
+      "stats": []
+    }
   },
   {
     "id": "notable:warcaller-s-bellow",
     "name": "Warcaller's Bellow",
     "name_zh": null,
     "kind": "notable",
-    "poe2db_slug": null,
+    "poe2db_slug": "Warcallers_Bellow",
     "icon": null,
     "poe_ninja_name": null,
-    "pob_node_id": 47097
+    "pob_node_id": 47097,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Warcries Explode Corpses dealing 25% of their Life as Physical Damage",
+        "Warcries do not expend their Cooldown when used"
+      ]
+    }
   }
 ]

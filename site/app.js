@@ -114,9 +114,20 @@ const ENTITY_KIND_LABELS = {
   anoint: "塗油",
 };
 
-const HOVER_DETAIL_KINDS = new Set(["skill_gem", "support_gem", "lineage_gem", "unique"]);
+const HOVER_DETAIL_KINDS = new Set([
+  "skill_gem", "support_gem", "lineage_gem", "unique",
+  "notable", "keystone", "ascendancy", "anoint",
+]);
 
 let entityTooltipEl = null;
+let entityTooltipHideTimer = null;
+
+function cancelEntityTooltipHide() {
+  if (entityTooltipHideTimer != null) {
+    clearTimeout(entityTooltipHideTimer);
+    entityTooltipHideTimer = null;
+  }
+}
 
 function ensureEntityTooltip() {
   if (typeof document === "undefined") return null;
@@ -126,6 +137,10 @@ function ensureEntityTooltip() {
   entityTooltipEl = el("div", "entity-tooltip");
   entityTooltipEl.hidden = true;
   entityTooltipEl.setAttribute("role", "tooltip");
+  // Tall verbatim stat blocks scroll inside the tooltip; keep it open
+  // while the pointer is over it.
+  entityTooltipEl.addEventListener("pointerenter", cancelEntityTooltipHide);
+  entityTooltipEl.addEventListener("pointerleave", hideEntityTooltip);
   document.body.append(entityTooltipEl);
   return entityTooltipEl;
 }
@@ -145,6 +160,7 @@ function positionEntityTooltip(tip, clientX, clientY) {
 function showEntityTooltip(entity, poe2dbUrl, anchorOrEvent) {
   const tip = ensureEntityTooltip();
   if (tip == null || entity == null) return;
+  cancelEntityTooltipHide();
   tip.replaceChildren();
   const header = el("div", "entity-tooltip-head");
   header.append(el("span",
@@ -183,20 +199,27 @@ function showEntityTooltip(entity, poe2dbUrl, anchorOrEvent) {
 }
 
 function hideEntityTooltip() {
+  cancelEntityTooltipHide();
   if (entityTooltipEl != null) entityTooltipEl.hidden = true;
+}
+
+function scheduleHideEntityTooltip() {
+  cancelEntityTooltipHide();
+  entityTooltipHideTimer = setTimeout(hideEntityTooltip, 250);
 }
 
 function attachEntityHover(node, entity, poe2dbUrl) {
   if (entity == null) return;
   if (entity.detail == null && !HOVER_DETAIL_KINDS.has(entity.kind)) return;
   node.classList.add("entity-hoverable");
+  if (node.tagName !== "A") node.tabIndex = 0;
   node.addEventListener("pointerenter", (event) => showEntityTooltip(entity, poe2dbUrl, event));
   node.addEventListener("pointermove", (event) => {
     if (entityTooltipEl != null && !entityTooltipEl.hidden) {
       positionEntityTooltip(entityTooltipEl, event.clientX, event.clientY);
     }
   });
-  node.addEventListener("pointerleave", hideEntityTooltip);
+  node.addEventListener("pointerleave", scheduleHideEntityTooltip);
   node.addEventListener("focus", () => showEntityTooltip(entity, poe2dbUrl, node));
   node.addEventListener("blur", hideEntityTooltip);
 }
@@ -762,9 +785,9 @@ function renderTree(build, state) {
     facts.append(li);
   };
   fact("Keystones", (tree.keystones ?? []).length > 0
-    ? tree.keystones.join(" · ") : "?");
+    ? renderRichText(tree.keystones.join(" · "), state.entityIndex) : "?");
   fact("昇華順序", (tree.ascendancy_order ?? []).length > 0
-    ? tree.ascendancy_order.join(" → ") : "?");
+    ? renderRichText(tree.ascendancy_order.join(" → "), state.entityIndex) : "?");
   fact("Anoint", tree.anoint ? renderRichText(tree.anoint, state.entityIndex) : "?");
   treePanel.append(facts);
   const buildNodes = (Array.isArray(tree.nodes) ? tree.nodes : [])
