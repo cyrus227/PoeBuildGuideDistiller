@@ -804,6 +804,7 @@ function renderTree(build, state) {
       buildNodes,
       userNodes,
       progression: Array.isArray(tree.progression) ? tree.progression : null,
+      renderNote: (text) => renderRichText(text, state.entityIndex),
     });
   } else {
     treePanel.append(el("div", "muted", "尚未載入天賦樹座標檔 data/tree.json；可透過 scripts/build_tree_json.py 匯入 MIT PoB2 樹資料。"));

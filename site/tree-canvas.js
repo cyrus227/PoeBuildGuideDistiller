@@ -415,6 +415,7 @@ export function mountTreeCanvas(container, options) {
   }
   wrap.append(toolbar);
 
+  const renderNote = typeof options?.renderNote === "function" ? options.renderNote : null;
   let progNote = null;
   if (progression.length > 0) {
     const progWrap = makeElement("div", "tree-progression");
@@ -429,11 +430,16 @@ export function mountTreeCanvas(container, options) {
       });
       if (stageIndex === progression.length) {
         activeBuildNodes = fullBuildNodes;
-        progNote.textContent = `完整配置 · 共 ${fullBuildNodes.size} 個已配點節點`;
+        progNote.replaceChildren(
+          document.createTextNode(`完整配置 · 共 ${fullBuildNodes.size} 個已配點節點`));
       } else {
         const stage = progression[stageIndex];
         activeBuildNodes = normalizeNodeIds(stage.nodes);
-        progNote.textContent = `Lv ${stage.level}（${activeBuildNodes.size} 點）— ${stage.note ?? ""}`;
+        const noteText = stage.note ?? "";
+        const rendered = renderNote ? renderNote(noteText) : document.createTextNode(noteText);
+        progNote.replaceChildren(
+          document.createTextNode(`Lv ${stage.level}（${activeBuildNodes.size} 點）— `),
+          rendered);
       }
       diff = computeTreeDiff(activeBuildNodes, userNodes);
       renderLegend();
