@@ -1,0 +1,26 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "term": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "definition": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "required": [
+      "id",
+      "term",
+      "definition"
+    ]
+  }
+}
