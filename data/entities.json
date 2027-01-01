@@ -27,6 +27,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Minion",
         "Companion",
         "Persistent",
         "Duration"
@@ -34,24 +35,12 @@
       "summary": "Conjure Azmeri wisps to engulf a Rare Beast for a duration, Hindering them. If you defeat the Beast while it is engulfed in wisps, it will be captured by this gem, transforming the gem to instead allow you to summon the Beast as a Reviving Companion.",
       "stats": [
         "Tier: 7",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 22 (level 1) – 99 (level 20)",
-        "Quality: base_skill_effect_duration = 80",
-        "Alt Quality: base_mana_cost_-% = 2.5",
-        "Effectiveness: 0.055",
-        "spell_maximum_action_distance_+% = -82",
-        "movement_speed_+%_final_while_performing_action = -70",
-        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "movement_speed_while_performing_action_locked_duration_% = 50",
-        "tame_beast_hinder_% = 30",
-        "base_skill_effect_duration = 8000 (level 1) – 11800 (level 20)",
-        "base_deal_no_damage",
-        "skill_can_see_monster_categories",
-        "can_perform_skill_while_moving",
-        "quality_display_base_skill_effect_duration_is_gem",
-        "display_tame_beast_mod_limit",
-        "usable_with_talisman"
+        "Cast Time: 1s",
+        "Cost: (22-99) Mana",
+        "While this Gem is Socketed you can view Monster Categories on Enemies",
+        "Wisp duration is (8-11.8) seconds",
+        "Tamed Beast retains up to four monster modifiers when summoned",
+        "Quality (0–20%): +(0-1.6) seconds to Wisp duration"
       ]
     }
   },
@@ -66,6 +55,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Minion",
         "Companion",
         "Persistent",
         "Physical",
@@ -74,15 +64,10 @@
       "summary": "Activate to summon a Pack of Wolf Companions.",
       "stats": [
         "Tier: 8",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: skill_wolf_pack_size = 0.05",
-        "Alt Quality: active_skill_minion_attack_speed_+%_final = 1",
-        "Effectiveness: 0.09272",
-        "skill_minion_summon_delay_interval_ms = 100",
-        "skill_wolf_pack_size = 3 (level 1) – 6 (level 20)",
-        "is_resummoning_minion",
-        "display_statset_no_hit_damage"
+        "Cast Time: 1s",
+        "Reservation: 60",
+        "Summons (3-6) Wolves",
+        "Quality (0–20%): Summons (0-1) Wolf"
       ]
     }
   },
@@ -97,19 +82,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Minion",
         "Companion",
         "Persistent",
         "Physical"
       ],
       "summary": "Call upon a Bear Spirit Companion to maul your foes. The Bear Spirit leaps at enemies to Maim them, Leeches Life with its slam, and periodically roars to Intimidate enemies. The Bear Spirit does not count toward your Companion limit.",
       "stats": [
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: active_skill_minion_damage_+%_final = 1",
-        "Quality: active_skill_minion_life_+%_final = 1",
-        "Effectiveness: 0.055",
-        "skill_desired_amount_override = 1",
-        "is_resummoning_minion"
+        "Quality (0–20%): Minions deal (0-20)% more damage",
+        "Quality (0–20%): Minions have (0-20)% more Maximum Life"
       ]
     }
   },
@@ -124,31 +105,22 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Minion",
         "Buff",
         "AoE",
         "Duration"
       ],
-      "summary": "Skewer a Skeleton on a bone spike to send nearby Minions into a frenzy as long as the spike remains, making their skills faster and harder hitting. \nThe bone spike is itself a Minion. If it dies, the effect ends immediately.",
+      "summary": "Skewer a Skeleton on a bone spike to send nearby Minions into a frenzy as long as the spike remains, making their skills faster and harder hitting. \r\nThe bone spike is itself a Minion. If it dies, the effect ends immediately.",
       "stats": [
         "Tier: 5",
-        "Cast Time: 0.6",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 25 (level 1) – 110 (level 20)",
-        "Quality: active_skill_base_area_of_effect_radius = 1.2",
-        "Alt Quality: pain_offering_attack_and_cast_speed_+% = 1",
-        "Effectiveness: 0.055",
-        "base_skill_effect_duration = 6000",
-        "base_secondary_skill_effect_duration = 6000",
-        "active_skill_base_area_of_effect_radius = 60",
-        "movement_speed_+%_final_while_performing_action = -70",
-        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "movement_speed_while_performing_action_locked_duration_% = 50",
-        "base_number_of_pain_offerings_allowed = 1",
-        "pain_offering_attack_and_cast_speed_+% = 20 (level 1) – 29 (level 20)",
-        "pain_offering_damage_+% = 20 (level 1) – 58 (level 20)",
-        "can_perform_skill_while_moving",
-        "display_statset_no_hit_damage",
-        "quality_display_active_skill_base_area_of_effect_radius_is_gem"
+        "Cast Time: 0.6s",
+        "Cost: (25-110) Mana",
+        "Limit 1 Pain Offering Spike",
+        "Minion Aura radius is 6 metres",
+        "Spike duration is 6 seconds",
+        "Aura grants Minions (20-29)% increased Attack and Cast Speed",
+        "Aura grants Minions (20-58)% increased damage",
+        "Quality (0–20%): +(0-2.4) metres to Minion Aura radius"
       ]
     }
   },
@@ -163,26 +135,20 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Mark",
         "Duration"
       ],
       "summary": "Mark a target. The next Critical Hit the target receives Activates the Mark, Consuming it to deal extra damage and grant you a Frenzy Charge, with higher Rarity monsters granting additional Charges.",
       "stats": [
         "Tier: 7",
-        "Cast Time: 0.5",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 18 (level 1) – 79 (level 20)",
-        "Quality: enemy_additional_critical_strike_multiplier_against_self = 0.75",
-        "Alt Quality: gem_quality_marked_enemy_damage_dealt_+%_final = -0.5",
-        "Effectiveness: 0.09272",
-        "base_skill_effect_duration = 8000",
-        "movement_speed_+%_final_while_performing_action = -70",
-        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "movement_speed_while_performing_action_locked_duration_% = 50",
-        "number_of_marks_allowed_per_type = 1",
-        "skill_specific_stat_description_mode = 1",
-        "enemy_additional_critical_strike_multiplier_against_self = 20 (level 1) – 77 (level 20)",
-        "base_deal_no_damage",
-        "can_perform_skill_while_moving"
+        "Cast Time: 0.5s",
+        "Cost: (18-79) Mana",
+        "Cooldown: 6s",
+        "Limit 1 Marked target",
+        "Maximum Mark duration is 8 seconds",
+        "Next Critical Hit against Marked Enemy has (20-77)% increased Critical Damage Bonus",
+        "Normal and Magic monsters grant 1 Frenzy Charge\nRare monsters grant 2 Frenzy Charges\nUnique monsters grant 3 Frenzy Charges",
+        "Quality (0–20%): Next Critical Hit against Marked Enemy has (0-15)% increased Critical Damage Bonus"
       ]
     }
   },
@@ -197,6 +163,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Spell",
         "AoE",
         "Chaos",
         "Duration",
@@ -206,22 +173,14 @@
       "summary": "Curse all targets in an area after a short delay, lowering their Chaos Resistance.",
       "stats": [
         "Tier: 9",
-        "Cast Time: 0.7",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 41 (level 1) – 178 (level 20)",
-        "Quality: curse_effect_+% = 0.5",
-        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
-        "Effectiveness: 0.09272",
-        "curse_delay_duration_ms = 1500",
-        "movement_speed_+%_final_while_performing_action = -70",
-        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "movement_speed_while_performing_action_locked_duration_% = 50",
-        "base_skill_effect_duration = 8000 (level 1) – 9000 (level 20)",
-        "active_skill_base_area_of_effect_radius = 15 (level 1) – 31 (level 20)",
-        "base_skill_buff_chaos_damage_resistance_%_to_apply = -35 (level 1) – -49 (level 20)",
-        "skill_curses_cannot_apply_to_targets_above_level = 20 (level 1) – 0 (level 20)",
-        "base_deal_no_damage",
-        "can_perform_skill_while_moving"
+        "Cast Time: 0.7s",
+        "Cost: (41-178) Mana",
+        "Curse applies after 1.5 seconds delay",
+        "Curse does not apply to enemies above level 20",
+        "Curse inflicts (-35--49)% to Chaos Resistance",
+        "Curse radius is (1.5-3.1) metres",
+        "Curse duration is (8-9) seconds",
+        "Quality (0–20%): (0-10)% increased Curse Magnitudes"
       ]
     }
   },
@@ -236,6 +195,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Warcry",
         "Attack",
         "Trigger",
         "Melee",
@@ -245,31 +205,17 @@
       "summary": "Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
       "stats": [
         "Tier: 3",
-        "Cast Time: 0.8",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 19 (level 1) – 85 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0",
-        "Alt Quality: warcry_speed_+% = 2",
-        "Intimidate: Effectiveness: 0.055",
-        "Intimidate: warcry_empowers_per_X_monster_power = 10",
-        "Intimidate: warcry_empowers_per_X_monster_power_mp_cap = 50",
-        "Intimidate: active_skill_base_area_of_effect_radius = 40",
-        "Intimidate: movement_speed_+%_final_while_performing_action = -70",
-        "Intimidate: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Intimidate: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Intimidate: warcry_intimidate_for_ms = 8000",
-        "Intimidate: skill_specific_stat_description_mode = 1",
-        "Intimidate: insulting_cry_max_triggered_shockwaves_per_action = 5 (level 1) – 7 (level 20)",
-        "Intimidate: cannot_cancel_skill_before_contact_point",
-        "Intimidate: can_perform_skill_while_moving",
-        "Intimidate: warcry_minimum_benefit_if_monster_power_present",
-        "Intimidate: base_skill_show_average_damage_instead_of_dps",
-        "Shockwave: Effectiveness: 0.055",
-        "Shockwave: active_skill_base_area_of_effect_radius = 14",
-        "Shockwave: active_skill_hit_damage_stun_multiplier_+%_final = 100",
-        "Shockwave: is_area_damage",
-        "Shockwave: secondary_skill_triggered_by_primary_skill_of_gem",
-        "Shockwave: attack_is_melee_override"
+        "Cast Time: 0.8s",
+        "Cost: (19-85) Mana",
+        "Cooldown: 8s",
+        "Empowers one Attack per 10 enemy Power in\nrange, counting up to 50 Power",
+        "Intimidates enemies for 8 seconds",
+        "Warcry radius is 4 metres",
+        "Empowered Attacks Trigger a Shockwave on up to the first (5-7) enemies Hit",
+        "[Shockwave] Attack Damage: 40–145%",
+        "[Shockwave] 100% more Stun buildup",
+        "[Shockwave] Explosion radius is 1.4 metres",
+        "[Shockwave] Quality (0–20%): Explosion radius is (0-0.3) metres"
       ]
     }
   },
@@ -284,6 +230,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Attack",
         "Persistent",
         "Trigger",
@@ -294,25 +241,18 @@
       "stats": [
         "Tier: 4",
         "Weapon: Any Martial Weapon",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Buff: Effectiveness: 0.055",
-        "Buff: wind_dancer_maximum_number_of_stages = 3",
-        "Buff: wind_dancer_evasion_rating_+%_final_per_stage = 10",
-        "Buff: wind_dancer_stages_gained_every_x_ms = 1500 (level 1) – 1120 (level 20)",
-        "Buff: base_deal_no_damage",
-        "Gale Force: Effectiveness: 0.055",
-        "Gale Force: chance_to_trigger_wind_dancer_on_taken_hit_% = 100",
-        "Gale Force: active_skill_base_area_of_effect_radius = 16",
-        "Gale Force: wind_dancer_damage_+%_final_per_stage = 50",
-        "Gale Force: wind_dancer_area_of_effect_+%_final_per_stage = 100",
-        "Gale Force: wind_dancer_knockback_+%_final_per_stage = 25",
-        "Gale Force: global_knockback",
-        "Gale Force: triggerable_in_any_set",
-        "Gale Force: quality_display_active_skill_base_area_of_effect_radius_is_gem",
-        "Gale Force: visual_hit_effect_physical_is_wind",
-        "Gale Force: is_area_damage",
-        "Gale Force: attack_is_not_melee_override"
+        "Cast Time: 1s",
+        "Reservation: 30",
+        "3 maximum stages",
+        "Gain a stage every (1.5-1.12) seconds",
+        "10% more Evasion Rating per stage\nLose all stages when Hit by an Enemy to Trigger Gale Force",
+        "[Gale Force] Attack Damage: 20–82%",
+        "[Gale Force] Knocks Back Enemies",
+        "[Gale Force] Explosion radius is 1.6 metres",
+        "[Gale Force] 100% more area of effect per stage lost",
+        "[Gale Force] 50% more damage per stage lost",
+        "[Gale Force] 25% more Knockback distance per stage lost",
+        "[Gale Force] Quality (0–20%): +(0-0.4) metres to explosion radius"
       ]
     }
   },
@@ -327,21 +267,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Minion",
         "Persistent",
         "Undead"
       ],
       "summary": "Activate to summon Reviving Skeletal Clerics that heal other minions and revive fallen Skeletons.",
       "stats": [
         "Tier: 13",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: skeletal_cleric_revived_skeletons_immune_for_X_ms = 150",
-        "Alt Quality: minion_damage_taken_+% = -1",
-        "Effectiveness: 0.055",
-        "display_minion_monster_type = 2",
-        "skeletal_graft_buff_effect_magnitude = 15",
-        "is_resummoning_minion",
-        "display_statset_no_hit_damage"
+        "Reservation: 60–20",
+        "Quality (0–20%): Revived Skeletons are immune to Damage for (0-3) seconds after being Revived"
       ]
     }
   },
@@ -356,6 +290,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Projectile",
         "AoE",
         "Duration",
@@ -366,33 +301,18 @@
       "stats": [
         "Tier: 1",
         "Weapon: Spear",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 4 (level 1) – 32 (level 20)",
-        "Quality: twister_%_chance_for_additional_twister = 1",
-        "Alt Quality: active_skill_quality_duration_+%_final = 1",
-        "Effectiveness: 0.055",
-        "base_skill_effect_duration = 3000",
-        "movement_speed_+%_final_while_performing_action = -70",
-        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "movement_speed_while_performing_action_locked_duration_% = 50",
-        "twister_base_movement_speed = 30",
-        "twister_damage_+%_final_per_whirling_slash_stage = 80",
-        "active_skill_base_area_of_effect_radius = 5",
-        "twister_hit_interval_ms = 1000",
-        "attacks_chance_to_blind_on_hit_% = 100",
-        "twister_gain_%_elemental_damage_of_corresponding_type = 50",
-        "minimum_per_projectile_spread_angle_degrees = 15",
-        "twister_bounce_check_angle = 360",
-        "main_hand_weapon_range_+ = 65",
-        "can_perform_skill_while_moving",
-        "is_area_damage",
-        "skill_can_add_multiple_charges_per_action",
-        "twister_consumes_wind_storm",
-        "visual_hit_effect_physical_is_wind",
-        "base_is_projectile",
-        "always_pierce",
-        "active_skill_ignore_setting_aim_stance"
+        "Cast Time: 1s",
+        "Cost: (4-32) Mana",
+        "Attack Damage: 65–171%",
+        "Attack Speed: 80% of base",
+        "Blinds targets Hit",
+        "Pierces all Targets",
+        "Twister radius is 0.5 metres",
+        "Twister duration is 3 seconds",
+        "Consumes Whirlwinds to create an additional twister and deal 80% more damage per Whirlwind stage",
+        "Elemental twisters Gain 50% of damage as damage of the corresponding Type",
+        "Twisters fired at the same time can Hit the same\ntarget no more than once per second",
+        "Quality (0–20%): (0-20)% chance for an additional twister"
       ]
     }
   },
@@ -407,6 +327,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Melee",
         "Strike",
         "AoE",
@@ -417,39 +338,21 @@
       "stats": [
         "Tier: 1",
         "Weapon: Spear",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 5 (level 1) – 39 (level 20)",
-        "Quality: sandstorm_swipe_storm_damage_+%_final_per_stage = 2",
-        "Alt Quality: windstorm_gain_all_damage_%_as_corresponding_element_if_empowered = 0.75",
-        "Melee: Effectiveness: 0.055",
-        "Melee: generic_knockback_+%_final_at_min_distance = 50",
-        "Melee: generic_knockback_+%_final_at_max_distance = -90",
-        "Melee: generic_knockback_distance_limit = 15",
-        "Melee: melee_conditional_step_distance = 26",
-        "Melee: visual_hit_effect_physical_is_wind",
-        "Melee: is_area_damage",
-        "Melee: sandstorm_swipe_display",
-        "Melee: global_knockback",
-        "Melee: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Whirlwind: Effectiveness: 0.055",
-        "Whirlwind: melee_conditional_step_distance = 26",
-        "Whirlwind: active_skill_base_area_of_effect_radius = 18",
-        "Whirlwind: sandstorm_swipe_storm_radius_+_per_stage = 3",
-        "Whirlwind: base_knockback_distance = 250",
-        "Whirlwind: whirling_slash_knockback_distance_+%_final_per_stage = 10",
-        "Whirlwind: active_skill_base_slow_debuff_movement_speed_+%_final = -30",
-        "Whirlwind: sandstorm_swipe_storm_damage_+%_final_per_stage = 150",
-        "Whirlwind: sandstorm_swipe_max_stages = 3",
-        "Whirlwind: windstorm_base_maximum_number_of_storms = 1",
-        "Whirlwind: windstorm_gain_all_damage_%_as_corresponding_element_if_empowered = 50",
-        "Whirlwind: sandstorm_swipe_nova_radius_+_per_stage = 3",
-        "Whirlwind: visual_hit_effect_physical_is_wind",
-        "Whirlwind: is_area_damage",
-        "Whirlwind: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Whirlwind: display_statset_hide_usage_stats",
-        "Whirlwind: quality_display_sandstorm_swipe_is_gem",
-        "Whirlwind: base_skill_show_average_damage_instead_of_dps"
+        "Cast Time: 1s",
+        "Cost: (5-39) Mana",
+        "Attack Damage: 70–218%",
+        "Attack Speed: 70% of base",
+        "Knocks Back Enemies",
+        "[Whirlwind] Attack Damage: 60–217%",
+        "[Whirlwind] Knocks Back Enemies",
+        "[Whirlwind] Slows enemy movement speed by 30%",
+        "[Whirlwind] Maximum 3 stages",
+        "[Whirlwind] Collapse deals 150% more damage per additional stage",
+        "[Whirlwind] 10% more Knockback distance per stage",
+        "[Whirlwind] Whirlwind radius is 1.8 metres",
+        "[Whirlwind] +0.3m to Radius per additional stage",
+        "[Whirlwind] Elemental Whirlwinds Gain 50% of damage as damage of the corresponding Type",
+        "Quality (0–20%): Collapse deals +(0-40)% more damage per additional stage"
       ]
     }
   },
@@ -464,30 +367,20 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Spell",
         "Buff"
       ],
       "summary": "Ready a volley of arrows or spears, Empowering your next Repeatable Bow or Projectile Spear Attack to Repeat multiple times. Consumes your Frenzy Charges on use to add additional repeats.",
       "stats": [
         "Tier: 5",
         "Weapon: Spear, Bow",
-        "Cast Time: 0.7",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 11 (level 1) – 51 (level 20)",
-        "Quality: empower_barrage_damage_-%_final_with_repeated_projectiles = -0.25",
-        "Alt Quality: charge_skip_consume_chance_% = 0.5",
-        "Effectiveness: 0.09272",
-        "base_osm_duration = 5000",
-        "empowered_barrage_maximum_cooldown_ms = 30000",
-        "empower_barrage_base_number_of_barrage_repeats = 2",
-        "empower_barrage_number_of_barrage_repeats_per_frenzy_charge = 1",
-        "movement_speed_+%_final_while_performing_action = -70",
-        "movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "movement_speed_while_performing_action_locked_duration_% = 50",
-        "empower_barrage_damage_-%_final_with_repeated_projectiles = 50",
-        "empower_barrage_cooldown_%_of_attack_time = 600 (level 1) – 410 (level 20)",
-        "can_perform_skill_while_moving",
-        "base_deal_no_damage",
-        "active_skill_ignore_setting_aim_stance"
+        "Cast Time: 0.7s",
+        "Cost: (11-51) Mana",
+        "Cooldown: 2s",
+        "Empowered Attacks Repeat +2 times, and a further +1 time per Frenzy Charge consumed",
+        "Repeats deal 50% less Damage",
+        "(600-410)% of Empowered Skill's attack time is added to this skill's cooldown, to a maximum of 30 seconds",
+        "Quality (0–20%): Repeats deal +(0-5)% more Damage"
       ]
     }
   },
@@ -502,21 +395,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Trigger"
       ],
       "summary": "Empowers the next Projectile Skill you use, causing it to create additional Projectiles and fly faster.",
       "stats": [
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: multishot_empowered_projectile_speed_+% = 1",
-        "Effectiveness: 0.055",
-        "feathered_ground_evasion_rating_+% = 30",
-        "feathered_ground_damage_on_full_life_+% = 40",
-        "owl_feather_buff_timer_ms = 8000",
-        "multishot_empowered_projectile_speed_+% = 20 (level 1) – 25 (level 20)",
-        "multishot_empowered_damage_%_to_gain_as_cold = 5 (level 1) – 8 (level 20)",
-        "base_deal_no_damage",
-        "skill_triggered_by_owl_feathers"
+        "Empowered Skills Gain (5-8)% of Damage as Extra Cold Damage",
+        "Empowered Skills fire 2 additional Projectiles\nEmpowered Skills have (20-25)% increased Projectile speed",
+        "This Skill is Triggered by consuming a Primal Owl Feather when you Dodge Roll",
+        "Quality (0–20%): Empowered Skills have (0-20)% increased Projectile speed"
       ]
     }
   },
@@ -531,16 +418,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion"
       ],
       "summary": "Supports Skills which create damageable Minions, making those Minions both deal and take more damage.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: CreatesMinion",
-        "Excludes Skill Types: MinionsAreUndamagable",
-        "Effectiveness: 0.09272",
-        "feeding_frenzy_minion_damage_taken_+%_final = 30",
-        "feeding_frenzy_minion_damage_+%_final = 35"
+        "Minions from Supported Skills deal 35% more Damage",
+        "Minions from Supported Skills take 30% more Damage"
       ]
     }
   },
@@ -555,15 +440,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion",
         "Persistent"
       ],
       "summary": "Supports Skills which summon Reviving Minions. Supported Minions are larger, have more Life, and deal more damage, but cost significantly more Spirit.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Minion, Persistent, AND",
-        "Effectiveness: 0.055",
-        "minions_are_gigantic"
+        "Minions from Supported Skills are Gigantic"
       ]
     }
   },
@@ -583,10 +467,8 @@
       "summary": "Supports any Skill that Hits, causing it to deal more damage with Critical Hits but have less Critical Hit chance.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.09272",
-        "base_critical_strike_multiplier_+ = 75",
-        "support_critical_damage_critical_strike_chance_+%_final = -20"
+        "Supported Skills have 75% increased Critical Damage Bonus",
+        "Supported Skills have 20% less Critical Hit chance"
       ]
     }
   },
@@ -601,17 +483,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Attack",
         "Melee"
       ],
       "summary": "Supports Melee Attacks, causing them to grant Rage on Hit. Supported Skills have signficantly higher Attack speed while the user is not at maximum Rage.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Melee",
-        "Effectiveness: 0.09272",
-        "gain_x_rage_on_melee_hit = 5",
-        "support_rage_attack_damage_+%_final = 0",
-        "support_rage_attack_speed_+%_while_not_at_maximum_rage = 10"
+        "Supported Skills grant 5 Rage on Melee Hit",
+        "Supported Skills have 10% increased Attack speed while you are not at maximum Rage"
       ]
     }
   },
@@ -626,15 +506,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Attack"
       ],
       "summary": "Supports Attacks, causing them to Attack faster.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Attack",
-        "Excludes Skill Types: Herald, NoAttackOrCastTime",
-        "Effectiveness: 0.09272",
-        "attack_speed_+% = 20"
+        "Supported Skills have 20% increased Attack Speed"
       ]
     }
   },
@@ -649,6 +527,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Attack",
         "Melee",
         "Physical"
@@ -656,10 +535,8 @@
       "summary": "Supports Melee Attacks, boosting their Physical damage at the cost of Attack Speed.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Melee",
-        "Effectiveness: 0.09272",
-        "support_melee_physical_damage_+%_final = 35",
-        "support_melee_physical_damage_attack_speed_+%_final = -10"
+        "Supported Skills deal 35% more Melee Physical Damage",
+        "Supported Skills have 10% less Attack Speed"
       ]
     }
   },
@@ -674,14 +551,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Physical"
       ],
       "summary": "Supports Skills which deal damage, increasing the maximum Physical damage of their Hits.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.055",
-        "support_heft_maximum_physical_damage_+%_final = 30"
+        "Cost Multiplier: 120%",
+        "Supported Skills deal 30% more Maximum Physical Hit Damage"
       ]
     }
   },
@@ -696,16 +573,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion"
       ],
       "summary": "Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage you would otherwise have taken, but have lowered maximum Life.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: Companion",
-        "Excludes Skill Types: MinionsAreUndamagable",
-        "Effectiveness: 0.055",
-        "support_trusty_companion_minion_life_+%_final = -30",
-        "support_loyalty_parent_damage_takes_%_from_companion_life = 10"
+        "10% of Damage you take from Hits is taken from Supported Companions' Life before you",
+        "Minions from Supported Skills have 30% less maximum Life"
       ]
     }
   },
@@ -720,18 +595,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Chaos",
         "Duration"
       ],
       "summary": "Supports any Skill that Hits, giving it a chance to Wither targets on Hit.",
       "stats": [
         "Tier: 1",
-        "Requires Skill Types: Hit",
-        "Adds Skill Types: Duration",
-        "Effectiveness: 0.09272",
-        "support_withered_base_duration_ms = 4000",
-        "withered_on_hit_chance_%_for_every_100%_target_ailment_threshold_dealt_as_chaos_damage = 175",
-        "wither_on_hit_chance_rollovercapped"
+        "Withered lasts 4 seconds",
+        "Chance to inflict Withered on Hit with Supported\nSkills can Surpass 100%",
+        "Supported Skills have 1% chance to inflict\nWithered on Hit for every 0.57% of enemy\nAilment Threshold dealt as Chaos damage"
       ]
     }
   },
@@ -746,14 +619,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Chaos"
       ],
       "summary": "Supports any Skill that Hits, causing it to Gain Chaos damage but cost more Mana.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.09272",
-        "non_skill_base_all_damage_%_to_gain_as_chaos = 20"
+        "Cost Multiplier: 120%",
+        "Supported Skills Gain 20% of Damage as extra Chaos Damage"
       ]
     }
   },
@@ -768,16 +641,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Physical",
         "Chaos"
       ],
       "summary": "Supports any Skill that Hits, causing Poison it applies to also Break target Armour. Cannot Support Skills that Consume Fully Broken Armour.",
       "stats": [
         "Tier: 1",
-        "Requires Skill Types: Hit",
-        "Excludes Skill Types: ConsumesFullyBrokenArmour",
-        "Effectiveness: 0.055",
-        "armour_break_for_%_of_poison_damage_over_poison_duration = 30"
+        "Cost Multiplier: 110%",
+        "Poison applied by supported Skills also\nBreaks Armour equal to 30% of Poison damage"
       ]
     }
   },
@@ -792,16 +664,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion"
       ],
       "summary": "Supports Skills which create damageable Minions, making those Minions both take and deal less damage.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: CreatesMinion",
-        "Excludes Skill Types: MinionsAreUndamagable",
-        "Effectiveness: 0.09272",
-        "support_minion_defensive_stance_minion_damage_taken_+%_final = -40",
-        "support_meat_shield_minion_damage_+%_final = -40"
+        "Minions from Supported Skills deal 40% less Damage",
+        "Minions from Supported Skills take 40% less Damage"
       ]
     }
   },
@@ -821,11 +691,9 @@
       "summary": "Supports Offering Skills. Supported Skills have increased Buff effect and deal more damage, but will target an additional skeletal Minion when cast. If there is not an additional skeletal Minion to target, no damage or Buff effect will be granted.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: Offering",
-        "Effectiveness: 0.055",
-        "support_danse_macabre_offering_skill_damage_+%_final_if_consumed_additional_skeleton = 30",
-        "offering_spells_effect_+%_if_consumed_additional_skeleton = 30",
-        "skill_offering_targets_an_additional_skeleton"
+        "Supported Offering Skills have 30% increased Buff effect",
+        "Supported Offering Skills target an additional skeletal Minion\nSupport Effects are only applied if an additional skeletal Minion is targeted",
+        "Supported Offering Skills deal 30% more Damage"
       ]
     }
   },
@@ -840,14 +708,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Duration"
       ],
       "summary": "Supports any Skill with a duration, making that duration longer.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Duration",
-        "Effectiveness: 0.09272",
-        "support_more_duration_skill_effect_duration_+%_final = 35"
+        "Cost Multiplier: 120%",
+        "Supported Skills have 35% more Skill Effect Duration"
       ]
     }
   },
@@ -862,14 +730,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "AoE"
       ],
       "summary": "Supports any Skill with an area of effect, making it larger.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Area, MinionsCanExplode",
-        "Effectiveness: 0.09272",
-        "base_skill_area_of_effect_+% = 45"
+        "Cost Multiplier: 130%",
+        "Supported Skills have 45% increased Area of Effect"
       ]
     }
   },
@@ -889,9 +757,8 @@
       "summary": "Supports Skills with Cooldowns, increasing the rate at which those Cooldowns Recover. Cannot Support the Skills of Minions.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Cooldown, AffectedByCooldownRate",
-        "Effectiveness: 0.055",
-        "support_cooldown_reduction_cooldown_recovery_+% = 40"
+        "Cost Multiplier: 130%",
+        "Supported Skills have 40% increased cooldown recovery rate"
       ]
     }
   },
@@ -906,6 +773,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Spell",
         "Trigger",
         "AoE",
@@ -915,14 +783,9 @@
       "summary": "Supports Mark Skills, causing them to Trigger Charged Mark when they are Activated. Charged Mark creates Shocked Ground at the target's location.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Mark",
-        "Charged Mark: Effectiveness: 0.055",
-        "Charged Mark: support_trigger_shocked_ground_on_mark_activate",
-        "Charged Mark: Effectiveness: 0.055",
-        "Charged Mark: chance_to_trigger_shocked_ground_on_mark_activated_% = 100",
-        "Charged Mark: base_skill_effect_duration = 6000",
-        "Charged Mark: active_skill_base_area_of_effect_radius = 14",
-        "Charged Mark: triggerable_in_any_set"
+        "Supported Mark Skills Trigger Charged Mark when they are Activated",
+        "Shocked Ground radius is 1.4 metres",
+        "Creates Shocked Ground with a 6 second duration"
       ]
     }
   },
@@ -937,15 +800,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Mark",
         "Physical"
       ],
       "summary": "Supports Mark Skills. Armour Break applied to targets affected by Supported Marks is more effective.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Mark",
-        "Effectiveness: 0.055",
-        "marked_enemy_armour_break_taken_+% = 40"
+        "Cost Multiplier: 120%",
+        "Targets Marked by Supported Skills take 40% increased Armour Break"
       ]
     }
   },
@@ -960,14 +823,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Mark"
       ],
       "summary": "Supports Mark Skills, causing them to not be Consumed the first time they are Activated.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Mark",
-        "Effectiveness: 0.055",
-        "marks_avoid_consumption_when_first_activated"
+        "Cost Multiplier: 110%",
+        "Marks from Supported Skills are not Consumed the\nfirst time they Activate"
       ]
     }
   },
@@ -982,14 +845,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Curse"
       ],
       "summary": "Supports Curse Skills, magnifying their power.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: AppliesCurse, IsBlasphemy",
-        "Effectiveness: 0.055",
-        "curse_effect_+% = 25"
+        "Cost Multiplier: 140%",
+        "Supported Curses have 25% increased Magnitudes"
       ]
     }
   },
@@ -1004,16 +867,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "AoE",
         "Curse"
       ],
       "summary": "Supports Curses, spreading their effects when a Cursed target dies.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: AppliesCurse",
-        "Adds Skill Types: Area",
-        "Effectiveness: 0.09272",
-        "transfer_hexes_to_X_nearby_enemies_on_kill = 1"
+        "Cost Multiplier: 120%",
+        "Curses from Supported Skills spread to enemies within 3 metres when a Cursed enemy dies"
       ]
     }
   },
@@ -1028,15 +890,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Chaos"
       ],
       "summary": "Supports Chaos Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Chaos",
-        "Excludes Skill Types: SingleLevelSkill",
-        "Effectiveness: 0.055",
-        "supported_chaos_skill_gem_level_+ = 1"
+        "+1 to Level of Supported Chaos Skills"
       ]
     }
   },
@@ -1056,9 +916,7 @@
       "summary": "Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit.",
       "stats": [
         "Tier: 4",
-        "Excludes Skill Types: Persistent",
-        "Effectiveness: 0.09272",
-        "support_inspiration_cost_+%_final = -40"
+        "Supported Skills have 40% less Cost"
       ]
     }
   },
@@ -1073,15 +931,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Attack"
       ],
       "summary": "Supports Attacks that Hit, causing them to Maim targets.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: Attack, Hit, AND",
-        "Adds Skill Types: AppliesMaim",
-        "Effectiveness: 0.09272",
-        "maim_on_hit_% = 100"
+        "Supported Attacks always Maim on Hit"
       ]
     }
   },
@@ -1101,9 +957,8 @@
       "summary": "Supports any Skill that Hits, causing Blind it inflicts to have increased effect.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.055",
-        "blind_effect_+% = 40"
+        "Cost Multiplier: 110%",
+        "Blind inflicted with Supported Skills has 40% increased Effect"
       ]
     }
   },
@@ -1123,11 +978,8 @@
       "summary": "Supports any Skill that Hits, causing it to Knock Back targets.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.09272",
-        "generic_knockback_distance_limit = 30",
-        "support_arms_length_knockback_distance_+%_final = 40",
-        "global_knockback"
+        "Supported Skills Knock Enemies Back on Hit",
+        "Supported Skills have 40% more Knockback Distance"
       ]
     }
   },
@@ -1142,6 +994,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion",
         "Persistent",
         "Duration"
@@ -1149,11 +1002,7 @@
       "summary": "Supports Skills that create Reviving Minions, causing those Minions to fight on when they are fatally wounded, dying after a short delay.",
       "stats": [
         "Tier: 1",
-        "Requires Skill Types: CreatesMinion, Persistent, AND",
-        "Adds Skill Types: Duration",
-        "Excludes Skill Types: MinionsAreUndamagable",
-        "Effectiveness: 0.055",
-        "support_last_gasp_duration_ms = 4000"
+        "Minions from Supported Skills die 4 seconds after their Life is reduced to 0"
       ]
     }
   },
@@ -1168,15 +1017,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion"
       ],
       "summary": "Supports Skills which create damageable Minions, bolstering the Elemental Resistances of those Minions.",
       "stats": [
         "Tier: 1",
-        "Requires Skill Types: CreatesMinion",
-        "Excludes Skill Types: MinionsAreUndamagable",
-        "Effectiveness: 0.09272",
-        "minion_elemental_resistance_% = 30"
+        "Minions from Supported Skills have +30% to all Elemental Resistances"
       ]
     }
   },
@@ -1191,15 +1038,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion"
       ],
       "summary": "Supports Minion Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Minion",
-        "Excludes Skill Types: SingleLevelSkill",
-        "Effectiveness: 0.055",
-        "supported_minion_skill_gem_level_+ = 1"
+        "+1 to Level of Supported Minion Skills"
       ]
     }
   },
@@ -1214,20 +1059,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lineage",
         "Minion"
       ],
       "summary": "Supports Skills that create damageable Companions. Minions created by Supported Skills take a portion of Hit damage you would otherwise have taken, but have lowered maximum Life. A percentage of the redirected damage is Recouped by you as Life.",
       "stats": [
-        "Requires Skill Types: Companion",
-        "Excludes Skill Types: MinionsAreUndamagable",
-        "Effectiveness: 0.055",
-        "support_trusty_companion_minion_life_+%_final = -30",
-        "support_loyalty_parent_damage_takes_%_from_companion_life = 10",
-        "loyalty_%_of_redirected_damage_recouped_as_life_for_owner = 200",
-        "\"Come, my faithful wife,\" he crooned. \"Sit. Eat. I wanted to",
-        "reward you for your loyalty. I even cooked this myself...\"",
-        "She looked 'round for her sons, but hers was the only chair."
+        "10% of Damage you take from Hits is taken from Supported Companions' Life before you",
+        "You Recoup 200% of Damage taken from Supported Minions' Life this way as Life",
+        "Minions from Supported Skills have 30% less maximum Life"
       ]
     }
   },
@@ -1716,18 +1556,12 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lineage"
       ],
       "summary": "Supports Skills that create walls in a line, causing them to instead be created along a fissure.",
       "stats": [
-        "Requires Skill Types: Wall",
-        "Adds Skill Types: CreatesFissure",
-        "Effectiveness: 0.055",
-        "wall_maximum_length_+% = 65",
-        "wall_is_created_along_a_fissure_instead",
-        "As possessed golems ravaged the land, Aul - crowned Ahn",
-        "by blood and tyranny - began the last ritual, causing azurite",
-        "crystals to rupture and grow throughout his doomed citadel."
+        "Walls from Supported Skills are created along a Fissure instead"
       ]
     }
   },
@@ -1761,16 +1595,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Minion",
         "Command"
       ],
       "summary": "Supports Minion Skills. Supported Minions deal more damage and have increased Cooldown Recovery Rate with Command Skills.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: CommandableMinion, CommandsMinions",
-        "Effectiveness: 0.055",
-        "support_command_skill_damage_+%_final = 20",
-        "minion_command_skill_cooldown_speed_+% = 20"
+        "Cost Multiplier: 130%",
+        "Supported Minions have 20% increased Cooldown Recovery Rate for Command Skills",
+        "Supported Minions' Command Skills deal 20% more Damage"
       ]
     }
   },
@@ -1805,6 +1639,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Melee",
         "Strike",
         "AoE"
@@ -1813,36 +1648,18 @@
       "stats": [
         "Tier: 1",
         "Weapon: One Hand Mace, Two Hand Mace",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 9 (level 1) – 60 (level 20)",
-        "Quality: active_skill_physical_damage_+%_final = 1",
-        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
-        "Initial Strike: Effectiveness: 0.09272",
-        "Initial Strike: melee_conditional_step_distance = 17",
-        "Initial Strike: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "Initial Strike: skill_grant_X_endurance_charges_against_normal_and_magic_monsters = 1",
-        "Initial Strike: skill_grant_X_endurance_charges_against_rare_monsters = 2",
-        "Initial Strike: skill_grant_X_endurance_charges_against_unique_monsters = 3",
-        "Initial Strike: active_skill_show_crush_range",
-        "Initial Strike: crushing_blow",
-        "Initial Strike: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Initial Strike: is_area_damage",
-        "Initial Strike: cannot_heavy_stun",
-        "Initial Strike: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "Initial Strike: skill_can_add_multiple_charges_per_action",
-        "Shockwave: Effectiveness: 0.09272",
-        "Shockwave: melee_conditional_step_distance = 17",
-        "Shockwave: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "Shockwave: active_skill_base_area_of_effect_radius = 20",
-        "Shockwave: boneshatter_damage_+%_final_if_created_from_unique = 50",
-        "Shockwave: active_skill_show_crush_range",
-        "Shockwave: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Shockwave: is_area_damage",
-        "Shockwave: cannot_heavy_stun",
-        "Shockwave: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "Shockwave: skill_can_add_multiple_charges_per_action",
-        "Shockwave: display_statset_hide_usage_stats"
+        "Cast Time: 1s",
+        "Cost: (9-60) Mana",
+        "Attack Damage: 312%",
+        "Cannot cause Stun Buildup",
+        "While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "Normal and Magic monsters grant 1 Endurance Charge\nRare monsters grant 2 Endurance Charges\nUnique monsters grant 3 Endurance Charges",
+        "[Shockwave] Attack Damage: 200–724%",
+        "[Shockwave] Cannot cause Stun Buildup",
+        "[Shockwave] While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "[Shockwave] Shockwave radius is 2 metres",
+        "[Shockwave] 50% more damage with Hits for Shockwaves originating\nfrom a Unique enemy",
+        "Quality (0–20%): Deals (0-20)% more Physical damage"
       ]
     }
   },
@@ -1878,15 +1695,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Physical"
       ],
       "summary": "Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: Hit, DamageOverTime",
-        "Effectiveness: 0.055",
-        "non_skill_base_all_damage_%_to_gain_as_physical = 30",
-        "support_steel_infusion_elemental_damage_+%_final = -50"
+        "Cost Multiplier: 120%",
+        "Supported Skills Gain 30% of Damage as Extra Physical Damage",
+        "Supported Skills deal 50% less Elemental Damage"
       ]
     }
   },
@@ -1921,14 +1738,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Attack"
       ],
       "summary": "Supports Attacks that Hit, causing them to deal more damage to targets based on how close they are to you.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Attack, Hit, AND",
-        "Effectiveness: 0.055",
-        "support_close_combat_attack_damage_+%_final_from_distance = 30"
+        "Cost Multiplier: 120%",
+        "Supported Skills deal 30% more Attack Damage to \nenemies within 1 metre of you, scaling down to\nno bonus at 3.5 metres or further"
       ]
     }
   },
@@ -1943,15 +1760,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "AoE"
       ],
       "summary": "Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
       "stats": [
         "Tier: 1",
-        "Requires Skill Types: Area, MinionsCanExplode",
-        "Effectiveness: 0.09272",
-        "support_concentrated_effect_skill_area_of_effect_+%_final = -50",
-        "support_area_concentrate_area_damage_+%_final = 30"
+        "Supported Skills deal 30% more Area Damage",
+        "Supported Skills have 50% less Area of Effect"
       ]
     }
   },
@@ -2009,17 +1825,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Banner",
         "Lineage"
       ],
       "summary": "Supports Banner Skills, causing them to require significantly less Glory to use.",
       "stats": [
-        "Requires Skill Types: Banner",
-        "Effectiveness: 0.055",
-        "support_glory_required_+%_final = -50",
-        "\"I raised my eyes to look upon my death. Instead, I saw her.",
-        "Merveil. Fighting had always been about survival. Now the",
-        "fight became about something much greater... love.\""
+        "Supported Skills require 50% less Glory to use"
       ]
     }
   },
@@ -2039,10 +1851,8 @@
       "summary": "Supports Skills that can be used while moving, causing you to move slower while using them, but granting more damage in exchange.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: UsableWhileMoving",
-        "Effectiveness: 0.055",
-        "support_deliberation_movement_speed_penalty_+%_final_while_performing_action = 30",
-        "support_deliberation_damage_+%_final = 20"
+        "Supported Skills deal 20% more Damage",
+        "30% more Movement Speed penalty while\nusing Supported Skills"
       ]
     }
   },
@@ -2077,19 +1887,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lineage",
         "Projectile",
         "Chaining"
       ],
       "summary": "Supports Projectile Skills and any other Skills that Chain, causing them to Chain more times.",
       "stats": [
-        "Requires Skill Types: Chains, Projectile",
-        "Excludes Skill Types: CannotChain, ProjectileNoCollision",
-        "Effectiveness: 0.055",
-        "support_dominus_grasp_chain_count_+%_final = 100",
-        "The High Templar needed thousands of prisoners if his and",
-        "Piety's experiments were to succeed. Conspiring on the",
-        "matter, they decided to revive an age old tradition... exile."
+        "Supported Skills Chain 100% more times"
       ]
     }
   },
@@ -2104,6 +1909,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Warcry",
         "AoE",
         "Conditional"
@@ -2111,17 +1917,13 @@
       "summary": "Supports Warcries. Supported Skills Echo twice, and their area grows larger each time, but are less effective and require you to have travelled a certain distance before use.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Warcry",
-        "Adds Skill Types: HasUsageCondition, SupportedByEchoingCry",
-        "Excludes Skill Types: HasUsageCondition, SupportedByEchoingCry, NOT, AND, CannotHaveUsageCondition",
-        "Effectiveness: 0.055",
-        "warcry_echo_delay_ms_from_support = 1300",
-        "base_warcry_echo_X_times = 2",
-        "support_echoing_cry_area_of_effect_+%_final = -50",
-        "warcry_echo_area_of_effect_+%_final_per_repeat = 100",
-        "skill_unusable_until_moved_X_distance = 100",
-        "support_echoing_cry_warcry_monster_power_+%_final = -50",
-        "support_echoing_cry_damage_+%_final = -40"
+        "Cost Multiplier: 150%",
+        "Supported Skills become usable after you have moved 10 metres\nSupported Skills become unusable again after use",
+        "Supported Skills have 50% less Area of Effect",
+        "Supported Skills deal 40% less Damage",
+        "Supported Skills count enemies as having 50% less Power",
+        "Supported Skills Echo 2 times, with a 1.3 second delay",
+        "Supported Skills have 100% more area of effect per time they have Echoed"
       ]
     }
   },
@@ -2155,14 +1957,14 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Attack"
       ],
       "summary": "Supports Attacks that Hit, causing them to deal more Elemental damage.",
       "stats": [
         "Tier: 2",
-        "Requires Skill Types: Attack, Hit, AND",
-        "Effectiveness: 0.055",
-        "support_attack_skills_elemental_damage_+%_final = 25"
+        "Cost Multiplier: 120%",
+        "Supported Skills deal 25% more Elemental Attack damage"
       ]
     }
   },
@@ -2182,10 +1984,8 @@
       "summary": "Supports any Skill that Hits, causing it to deal more Elemental damage but be unable to inflict Elemental Ailments.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.09272",
-        "support_gem_elemental_damage_+%_final = 25",
-        "cannot_inflict_elemental_ailments"
+        "Supported Skills deal 25% more Elemental Damage",
+        "Supported Skills cannot inflict Elemental Ailments"
       ]
     }
   },
@@ -2200,16 +2000,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lightning",
         "Cold",
         "Fire"
       ],
       "summary": "Supports any Skill that Hits, making those Hits Penetrate target Elemental resistances.",
       "stats": [
-        "Tier: 2",
-        "Requires Skill Types: Hit",
-        "Effectiveness: 0.09272",
-        "base_penetrate_elemental_resistances_% = 30"
+        "Cost Multiplier: 120%",
+        "Supported Skills Penetrate 30% of Enemy Elemental Resistances"
       ]
     }
   },
@@ -2230,19 +2029,11 @@
       "stats": [
         "Tier: 11",
         "Weapon: Crossbow",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 12 (level 1) – 82 (level 20)",
-        "Quality: base_cooldown_speed_+% = 0.5",
-        "Alt Quality: emergency_reload_damage_+%_final = 0.5",
-        "Effectiveness: 0.055",
-        "base_osm_duration = 6000",
-        "skill_specific_stat_description_mode = 1",
-        "emergency_reload_damage_+%_final = 12 (level 1) – 31 (level 20)",
-        "can_be_used_instantly_in_any_set",
-        "action_can_be_used_in_aiming_stance",
-        "action_can_be_used_in_upward_aiming_stance",
-        "base_deal_no_damage"
+        "Cost: (12-82) Mana",
+        "Cooldown: 45s",
+        "Buff Empowers bolts with (12-31)% more damage",
+        "Number of each clip's Empowered bolts is equal to the maximum Ammunition of the clip",
+        "Quality (0–20%): (0-10)% increased Cooldown Recovery Rate"
       ]
     }
   },
@@ -2277,19 +2068,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Persistent"
       ],
       "summary": "While active, you constantly regenerate Rage.",
       "stats": [
         "Tier: 14",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: ceaseless_rage_base_rage_regeneration_per_minute = 1.5",
-        "Alt Quality: base_spirit_reservation_efficiency_+% = 0.75",
-        "Effectiveness: 0.055",
-        "ceaseless_rage_base_rage_regeneration_per_minute = 15 (level 1) – 300 (level 20)",
-        "base_deal_no_damage",
-        "display_skill_reserves_in_all_weapon_sets"
+        "Reservation: 100",
+        "Must be active in both Weapon Sets",
+        "Regenerate (0.25-5) Rage per second",
+        "Quality (0–20%): Regenerate (0-0.5) Rage per second"
       ]
     }
   },
@@ -2304,6 +2092,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Ammunition",
         "Projectile",
         "AoE",
@@ -2314,74 +2103,24 @@
       "stats": [
         "Tier: 7",
         "Weapon: Crossbow",
-        "Cast Time: 1.5",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: active_skill_reload_speed_+%_final = 1",
-        "Alt Quality: base_number_of_crossbow_bolts = 0.1",
-        "Ammunition: Effectiveness: 0.055",
-        "Ammunition: base_number_of_crossbow_bolts = 1",
-        "Ammunition: action_allowed_queue_time_override_ms = 1000",
-        "Ammunition: active_skill_reload_speed_+%_final = -30",
-        "Ammunition: action_can_be_used_in_aiming_stance",
-        "Ammunition: can_perform_skill_while_moving",
-        "Ammunition: base_deal_no_damage",
-        "Ammunition: display_statset_hide_usage_stats",
-        "Ammunition: can_be_used_instantly_in_any_set",
-        "Fire a flaming bolt that explodes on impact. The explosion will cause a secondary Fire damage explosion from each Ignited target Hit, and cause any Grenades in its area of effect to also explode.",
-        "Projectile: Effectiveness: 0.055",
-        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Projectile: active_skill_base_physical_damage_%_to_convert_to_fire = 30",
-        "Projectile: crossbow_barrage_attack_time_ratio_% = 10",
-        "Projectile: crossbow_barrage_recoil_per_shot = 2",
-        "Projectile: crossbow_barrage_total_recoil_buff_count = 8",
-        "Projectile: crossbow_barrage_debuff_duration_ms = 300",
-        "Projectile: base_knockback_distance = 400",
-        "Projectile: movement_speed_+%_final_while_performing_action = -70",
-        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Projectile: base_is_projectile",
-        "Projectile: has_modular_projectiles_enabled",
-        "Projectile: action_requires_aiming_stance",
-        "Projectile: projectile_uses_contact_position",
-        "Projectile: projectile_uses_contact_direction",
-        "Projectile: check_for_targets_between_initiator_and_projectile_source",
-        "Projectile: projectiles_crossbow_barrage",
-        "Projectile: cannot_cancel_skill_before_contact_point",
-        "Projectile: disable_visual_hit_effect",
-        "Projectile: projectiles_fire_at_ground",
-        "Projectile: can_perform_skill_while_moving",
-        "Projectile: should_use_additive_aiming_animation",
-        "Projectile: base_skill_show_average_damage_instead_of_dps",
-        "Projectile: never_ignite",
-        "Explosion: Effectiveness: 0.055",
-        "Explosion: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Explosion: active_skill_base_physical_damage_%_to_convert_to_fire = 30",
-        "Explosion: crossbow_barrage_attack_time_ratio_% = 10",
-        "Explosion: crossbow_barrage_recoil_per_shot = 2",
-        "Explosion: crossbow_barrage_total_recoil_buff_count = 8",
-        "Explosion: crossbow_barrage_debuff_duration_ms = 300",
-        "Explosion: base_knockback_distance = 400",
-        "Explosion: movement_speed_+%_final_while_performing_action = -70",
-        "Explosion: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Explosion: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Explosion: active_skill_base_physical_damage_%_to_convert_to_fire = 50",
-        "Explosion: active_skill_base_area_of_effect_radius = 24 (level 1) – 30 (level 20)",
-        "Explosion: base_is_projectile",
-        "Explosion: has_modular_projectiles_enabled",
-        "Explosion: action_requires_aiming_stance",
-        "Explosion: projectile_uses_contact_position",
-        "Explosion: projectile_uses_contact_direction",
-        "Explosion: check_for_targets_between_initiator_and_projectile_source",
-        "Explosion: projectiles_crossbow_barrage",
-        "Explosion: cannot_cancel_skill_before_contact_point",
-        "Explosion: projectiles_fire_at_ground",
-        "Explosion: can_perform_skill_while_moving",
-        "Explosion: should_use_additive_aiming_animation",
-        "Explosion: base_skill_show_average_damage_instead_of_dps",
-        "Explosion: never_ignite",
-        "Explosion: is_area_damage",
-        "Explosion: display_statset_hide_usage_stats",
-        "Explosion: explosive_shot_do_secondary_explode_on_hitting_ignited_enemy"
+        "Cast Time: 1.5s",
+        "30% less Reload speed",
+        "+1 Bolt loaded per clip",
+        "[Projectile] Cost: (9-64) Mana",
+        "[Projectile] Attack Damage: 130–405%",
+        "[Projectile] Converts 30% of Physical damage to Fire damage",
+        "[Projectile] Cannot Ignite",
+        "[Projectile] [Explosion] Attack Damage: 130–405%",
+        "[Projectile] [Explosion] Converts 80% of Physical damage to Fire damage",
+        "[Projectile] [Explosion] Cannot Ignite",
+        "[Projectile] [Explosion] Explosion radius is (2.4-3) metres",
+        "[Projectile] [Explosion] Causes Secondary Explosion on hitting an Ignited target",
+        "[Projectile] [Secondary Explosion] Attack Damage: 130–405%",
+        "[Projectile] [Secondary Explosion] Cannot Ignite",
+        "[Projectile] [Secondary Explosion] Explosion radius is (2.4-3) metres",
+        "[Projectile] [Secondary Explosion] Deals 50% of Ignite Magnitude as unscalable Fire damage",
+        "[Projectile] [Secondary Explosion] Only one secondary explosion from each Projectile explosion can Hit each target",
+        "Quality (0–20%): (0-20)% more Reload speed"
       ]
     }
   },
@@ -2396,15 +2135,13 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Fire"
       ],
       "summary": "Supports Fire Skills, granting them an additional level. Cannot Support Skills which do not have levels.",
       "stats": [
         "Tier: 5",
-        "Requires Skill Types: Fire",
-        "Excludes Skill Types: SingleLevelSkill",
-        "Effectiveness: 0.055",
-        "supported_fire_skill_gem_level_+ = 1"
+        "+1 to Level of Supported Fire Skills"
       ]
     }
   },
@@ -2438,17 +2175,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Projectile"
       ],
       "summary": "Supports Projectile Skills, making their Projectiles Fork.",
       "stats": [
         "Tier: 3",
-        "Requires Skill Types: Projectile",
-        "Excludes Skill Types: ProjectileNoCollision",
-        "Effectiveness: 0.09272",
-        "terrain_arrow_attachment_chance_reduction_+% = 100",
-        "support_fork_forked_projectile_damage_+%_final = -30",
-        "projectiles_fork"
+        "Cost Multiplier: 110%",
+        "Projectiles from Supported Skills Fork",
+        "Projectiles from Supported Skills deal\n30% less Damage after Forking"
       ]
     }
   },
@@ -2473,6 +2208,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Warcry",
         "Attack",
         "Trigger",
         "Melee",
@@ -2485,41 +2221,20 @@
       "stats": [
         "Tier: 9",
         "Weapon: Armoured Shield",
-        "Cast Time: 0.8",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 19 (level 1) – 85 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0.001",
-        "Alt Quality: fortifying_cry_guard_gained_+%_final = 1",
-        "Fortifying Cry: Effectiveness: 0.48",
-        "Fortifying Cry: base_skill_effect_duration = 8000",
-        "Fortifying Cry: active_skill_base_area_of_effect_radius = 40",
-        "Fortifying Cry: movement_speed_+%_final_while_performing_action = -70",
-        "Fortifying Cry: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Fortifying Cry: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Fortifying Cry: shielding_cry_an_additional_empowered_attack_per_X_mp = 5",
-        "Fortifying Cry: shielding_cry_an_additional_empowered_attack_per_X_mp_mp_cap = 50",
-        "Fortifying Cry: base_secondary_skill_effect_duration = 4000",
-        "Fortifying Cry: shielding_cry_grant_X_guard_per_5_mp_mp_cap = 20",
-        "Fortifying Cry: shielding_cry_grant_X_guard_per_5_mp = 2 (level 1) – 92 (level 20)",
-        "Fortifying Cry: display_statset_no_hit_damage",
-        "Fortifying Cry: warcry_count_power_from_enemies",
-        "Fortifying Cry: can_perform_skill_while_moving",
-        "Fortifying Cry: warcry_minimum_benefit_if_monster_power_present",
-        "Fortifying Cry: cannot_cancel_skill_before_contact_point",
-        "Shield Wave: Effectiveness: 0.2735",
-        "Shield Wave: active_skill_base_area_of_effect_radius = 20",
-        "Shield Wave: off_hand_weapon_minimum_physical_damage = 3 (level 1) – 85 (level 20)",
-        "Shield Wave: off_hand_weapon_maximum_physical_damage = 5 (level 1) – 128 (level 20)",
-        "Shield Wave: off_hand_minimum_added_physical_damage_per_15_shield_armour = 5",
-        "Shield Wave: off_hand_maximum_added_physical_damage_per_15_shield_armour = 7",
-        "Shield Wave: base_skill_show_average_damage_instead_of_dps",
-        "Shield Wave: display_statset_hide_usage_stats",
-        "Shield Wave: modifiers_to_warcry_damage_also_apply_to_this",
-        "Shield Wave: replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
-        "Shield Wave: attack_is_melee_override",
-        "Shield Wave: skill_triggered_manually_by_other_skill",
-        "Shield Wave: triggerable_in_any_set",
-        "Shield Wave: is_area_damage"
+        "Cast Time: 0.8s",
+        "Cost: (19-85) Mana",
+        "Cooldown: 8s",
+        "Warcry radius is 4 metres",
+        "Guard duration is 4 seconds",
+        "Can Trigger Shield Wave once per 5 enemy Power in\nrange, counting up to 50 Power",
+        "Grants (2-92) Guard for every 5 enemy Power in\nrange, counting up to 20 Power",
+        "[Shield Wave] Attack Damage: 50–204%",
+        "[Shield Wave] (3-85) to (5-128) Base Off Hand Physical Damage",
+        "[Shield Wave] 5 to 7 Added Physical Damage per 15 Armour on Shield",
+        "[Shield Wave] This Attack is Triggered by Fortifying Cry and counts as Empowered by it",
+        "[Shield Wave] Shockwave radius is 2 metres",
+        "[Shield Wave] Modifiers to Damage with Warcries affect this Skill",
+        "[Shield Wave] Quality (0–20%): Shockwave radius is (0-0.4) metres"
       ]
     }
   },
@@ -2534,6 +2249,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Ammunition",
         "Projectile",
         "AoE",
@@ -2544,83 +2260,17 @@
       "stats": [
         "Tier: 1",
         "Weapon: Crossbow",
-        "Cast Time: 0.8",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0",
-        "Alt Quality: active_skill_reload_speed_+%_final = 5",
-        "Ammunition: Effectiveness: 0.055",
-        "Ammunition: base_number_of_crossbow_bolts = 1",
-        "Ammunition: action_allowed_queue_time_override_ms = 1000",
-        "Ammunition: action_can_be_used_in_aiming_stance",
-        "Ammunition: can_perform_skill_while_moving",
-        "Ammunition: base_deal_no_damage",
-        "Ammunition: display_statset_hide_usage_stats",
-        "Ammunition: can_be_used_instantly_in_any_set",
-        "Fire Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of ice shards. These fragments can Merge.",
-        "Projectile: Effectiveness: 0.055",
-        "Projectile: projectiles_normal_distribution_height_mean = 3",
-        "Projectile: projectiles_normal_distribution_height_standard_deviation = 20",
-        "Projectile: projectiles_normal_distribution_spread_standard_deviation = 8",
-        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Projectile: base_number_of_projectiles = 10",
-        "Projectile: projectile_distance_variance = 10",
-        "Projectile: active_skill_projectile_speed_+%_variation_final = 60",
-        "Projectile: active_skill_hit_damage_stun_multiplier_+%_final = 0",
-        "Projectile: enemy_phys_reduction_%_penalty_vs_hit = 0",
-        "Projectile: base_knockback_distance = 100",
-        "Projectile: movement_speed_+%_final_while_performing_action = -70",
-        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Projectile: projectile_base_number_of_targets_to_pierce = 2 (level 1) – 4 (level 20)",
-        "Projectile: base_is_projectile",
-        "Projectile: projectiles_can_shotgun",
-        "Projectile: has_modular_projectiles_enabled",
-        "Projectile: action_requires_aiming_stance",
-        "Projectile: should_use_additive_aiming_animation",
-        "Projectile: projectile_uses_contact_position",
-        "Projectile: projectile_uses_contact_direction",
-        "Projectile: check_for_targets_between_initiator_and_projectile_source",
-        "Projectile: cannot_cancel_skill_before_contact_point",
-        "Projectile: destroy_frost_wall_segment_on_hit",
-        "Projectile: disable_visual_hit_effect",
-        "Projectile: can_perform_skill_while_moving",
-        "Projectile: base_skill_show_average_damage_instead_of_dps",
-        "Projectile: never_freeze",
-        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Projectile: console_ignore_aim_height_offset",
-        "Vs Frozen: Effectiveness: 0.055",
-        "Vs Frozen: projectiles_normal_distribution_height_mean = 3",
-        "Vs Frozen: projectiles_normal_distribution_height_standard_deviation = 20",
-        "Vs Frozen: projectiles_normal_distribution_spread_standard_deviation = 8",
-        "Vs Frozen: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Vs Frozen: projectile_distance_variance = 10",
-        "Vs Frozen: active_skill_projectile_speed_+%_variation_final = 60",
-        "Vs Frozen: active_skill_hit_damage_stun_multiplier_+%_final = 0",
-        "Vs Frozen: enemy_phys_reduction_%_penalty_vs_hit = 0",
-        "Vs Frozen: movement_speed_+%_final_while_performing_action = -70",
-        "Vs Frozen: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Vs Frozen: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Vs Frozen: active_skill_base_area_of_effect_radius = 20",
-        "Vs Frozen: skill_specific_stat_description_mode = 1",
-        "Vs Frozen: active_skill_base_physical_damage_%_to_convert_to_cold = 100",
-        "Vs Frozen: projectile_base_number_of_targets_to_pierce = 0",
-        "Vs Frozen: base_is_projectile",
-        "Vs Frozen: has_modular_projectiles_enabled",
-        "Vs Frozen: action_requires_aiming_stance",
-        "Vs Frozen: should_use_additive_aiming_animation",
-        "Vs Frozen: projectile_uses_contact_position",
-        "Vs Frozen: projectile_uses_contact_direction",
-        "Vs Frozen: check_for_targets_between_initiator_and_projectile_source",
-        "Vs Frozen: cannot_cancel_skill_before_contact_point",
-        "Vs Frozen: destroy_frost_wall_segment_on_hit",
-        "Vs Frozen: can_perform_skill_while_moving",
-        "Vs Frozen: base_skill_show_average_damage_instead_of_dps",
-        "Vs Frozen: never_freeze",
-        "Vs Frozen: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Vs Frozen: console_ignore_aim_height_offset",
-        "Vs Frozen: is_area_damage",
-        "Vs Frozen: display_statset_hide_usage_stats",
-        "Vs Frozen: projectiles_are_not_fired"
+        "Cast Time: 0.8s",
+        "+1 Bolt loaded per clip",
+        "[Projectile] Cost: (6-42) Mana",
+        "[Projectile] Attack Damage: 20–72%",
+        "[Projectile] Fires 10 fragments per shot",
+        "[Projectile] Bolts Pierce (2-4) Targets",
+        "[Projectile] [Vs Frozen] Attack Damage: 350–1429%",
+        "[Projectile] [Vs Frozen] Converts 100% of Physical damage to Cold damage",
+        "[Projectile] [Vs Frozen] Explosion radius is 2 metres",
+        "[Projectile] [Vs Frozen] Consumes Freeze on enemies Hit to\ntrigger a secondary explosion at their location\nSecondary explosions cannot Consume Freeze",
+        "[Projectile] Quality (0–20%): Fires (0-2) fragments per shot"
       ]
     }
   },
@@ -2654,6 +2304,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Ammunition",
         "Projectile",
         "AoE",
@@ -2663,71 +2314,19 @@
       "stats": [
         "Tier: 5",
         "Weapon: Crossbow",
-        "Cast Time: 0.8",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: base_number_of_crossbow_bolts = 0.2",
-        "Ammunition: Effectiveness: 0.055",
-        "Ammunition: action_allowed_queue_time_override_ms = 1000",
-        "Ammunition: active_skill_reload_speed_+%_final = -20",
-        "Ammunition: base_number_of_crossbow_bolts = 10 (level 1) – 19 (level 20)",
-        "Ammunition: action_can_be_used_in_aiming_stance",
-        "Ammunition: can_perform_skill_while_moving",
-        "Ammunition: base_deal_no_damage",
-        "Ammunition: display_statset_hide_usage_stats",
-        "Ammunition: quality_display_base_number_of_crossbow_bolts_is_gem",
-        "Ammunition: can_be_used_instantly_in_any_set",
-        "Rapidly fire charged bolts which emit Chaining Lightning beams when they Hit enemies. Can fire a limited number of bolts before needing to Reload.",
-        "Projectile: Effectiveness: 0.055",
-        "Projectile: action_required_target_facing_angle_tolerance_degrees = 60",
-        "Projectile: active_skill_base_physical_damage_%_to_convert_to_lightning = 70",
-        "Projectile: active_skill_override_turn_duration_ms = 100",
-        "Projectile: active_skill_facing_angle_turn_duration_ms = 100",
-        "Projectile: crossbow_barrage_recoil_per_shot = 1",
-        "Projectile: crossbow_barrage_total_recoil_buff_count = 8",
-        "Projectile: crossbow_barrage_debuff_duration_ms = 300",
-        "Projectile: movement_speed_+%_final_while_performing_action = -70",
-        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Projectile: active_skill_shock_chance_+%_final = 400",
-        "Projectile: base_is_projectile",
-        "Projectile: has_modular_projectiles_enabled",
-        "Projectile: action_requires_aiming_stance",
-        "Projectile: should_use_additive_aiming_animation",
-        "Projectile: projectile_uses_contact_position",
-        "Projectile: projectile_uses_contact_direction",
-        "Projectile: check_for_targets_between_initiator_and_projectile_source",
-        "Projectile: projectiles_crossbow_barrage",
-        "Projectile: disable_visual_hit_effect",
-        "Projectile: action_do_not_face_target",
-        "Projectile: can_perform_skill_while_moving",
-        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Projectile: base_projectiles_cannot_chain",
-        "Beam: Effectiveness: 0.055",
-        "Beam: action_required_target_facing_angle_tolerance_degrees = 60",
-        "Beam: active_skill_base_physical_damage_%_to_convert_to_lightning = 70",
-        "Beam: active_skill_override_turn_duration_ms = 100",
-        "Beam: active_skill_facing_angle_turn_duration_ms = 100",
-        "Beam: crossbow_barrage_recoil_per_shot = 1",
-        "Beam: crossbow_barrage_total_recoil_buff_count = 8",
-        "Beam: crossbow_barrage_debuff_duration_ms = 300",
-        "Beam: movement_speed_+%_final_while_performing_action = -70",
-        "Beam: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Beam: active_skill_shock_chance_+%_final = 400",
-        "Beam: number_of_chains = 2",
-        "Beam: active_skill_base_physical_damage_%_to_convert_to_lightning = 30",
-        "Beam: active_skill_shock_chance_+%_final = -120",
-        "Beam: base_is_projectile",
-        "Beam: has_modular_projectiles_enabled",
-        "Beam: action_requires_aiming_stance",
-        "Beam: should_use_additive_aiming_animation",
-        "Beam: projectile_uses_contact_position",
-        "Beam: projectile_uses_contact_direction",
-        "Beam: check_for_targets_between_initiator_and_projectile_source",
-        "Beam: projectiles_crossbow_barrage",
-        "Beam: action_do_not_face_target",
-        "Beam: can_perform_skill_while_moving",
-        "Beam: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Beam: display_statset_hide_usage_stats",
-        "Beam: is_source_of_chaining_lightning_damage"
+        "Cast Time: 0.8s",
+        "20% less Reload speed",
+        "(10-19) Bolts loaded per clip",
+        "[Projectile] Cost: (1-7) Mana",
+        "[Projectile] Attack Damage: 30–109%",
+        "[Projectile] Converts 70% of Physical damage to Lightning damage",
+        "[Projectile] 400% more chance to Shock",
+        "[Projectile] Cannot Chain",
+        "[Projectile] [Beam] Attack Damage: 30–109%",
+        "[Projectile] [Beam] Converts 100% of Physical damage to Lightning damage",
+        "[Projectile] [Beam] 280% more chance to Shock",
+        "[Projectile] [Beam] Beam Chains to 2 enemies",
+        "Quality (0–20%): +(0-4) Bolts loaded per clip"
       ]
     }
   },
@@ -2752,6 +2351,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Buff",
         "Persistent",
         "AoE",
@@ -2762,18 +2362,12 @@
       "stats": [
         "Tier: 4",
         "Weapon: Any Martial Weapon",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: herald_of_ash_%_overkill_damage_as_fire_attack_damage = 0.25",
-        "Alt Quality: herald_of_ash_fire_damage_+% = 1",
-        "Buff: Effectiveness: 0.055",
-        "Buff: herald_of_ash_overkill_threshold_% = 20",
-        "Buff: base_deal_no_damage",
-        "Explosion: Effectiveness: 0.055",
-        "Explosion: active_skill_base_area_of_effect_radius = 12",
-        "Explosion: herald_of_ash_%_overkill_damage_as_fire_attack_damage = 30 (level 1) – 49 (level 20)",
-        "Explosion: always_ignite",
-        "Explosion: replace_main_hand_unarmed_attack_stats_with_nothing_type"
+        "Reservation: 30",
+        "Ignite surrounding enemies if Overkill damage is at least 20% of enemy's maximum Life",
+        "[Explosion] Always Ignites",
+        "[Explosion] Explosion radius is 1.2 metres",
+        "[Explosion] Ignites as though dealing (30-49)% of\nOverkill damage as unscalable Fire damage",
+        "Quality (0–20%): Ignites as though dealing +(0-5)% of\nOverkill damage as unscalable Fire damage"
       ]
     }
   },
@@ -2788,6 +2382,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Attack",
         "Persistent",
         "AoE",
@@ -2799,21 +2394,13 @@
       "stats": [
         "Tier: 4",
         "Weapon: Any Martial Weapon",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: herald_of_thunder_storm_max_hits = 0.1",
-        "Alt Quality: herald_of_thunder_lightning_damage_+% = 1",
-        "Buff: Effectiveness: 0.055",
-        "Buff: herald_of_thunder_storm_max_hits = 2 (level 1) – 3 (level 20)",
-        "Buff: base_deal_no_damage",
-        "Bolt: Effectiveness: 0.055",
-        "Bolt: active_skill_base_physical_damage_%_to_convert_to_lightning = 100",
-        "Bolt: active_skill_base_area_of_effect_radius = 10",
-        "Bolt: herald_of_thunder_storm_max_hits = 2 (level 1) – 3 (level 20)",
-        "Bolt: base_skill_show_average_damage_instead_of_dps",
-        "Bolt: never_shock",
-        "Bolt: attack_is_not_melee_override",
-        "Bolt: global_always_hit"
+        "Reservation: 30",
+        "Lightning Bolts strike the targets of your next (2-3) Attack Hits\nafter killing a Shocked enemy with Attack damage",
+        "[Bolt] Attack Damage: 30–122%",
+        "[Bolt] Can't be Evaded",
+        "[Bolt] Bolt impact radius is 1 metre",
+        "[Bolt] 100% of Bolt Physical Damage\nConverted to Lightning Damage",
+        "Quality (0–20%): Lightning Bolts strike the targets of your next (0-2) Attack Hits\nafter killing a Shocked enemy with Attack damage"
       ]
     }
   },
@@ -2848,6 +2435,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Warcry",
         "Trigger",
         "AoE",
@@ -2858,36 +2446,18 @@
       "summary": "Perform a Warcry, Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
       "stats": [
         "Tier: 3",
-        "Cast Time: 0.8",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 19 (level 1) – 85 (level 20)",
-        "Quality: infernal_cry_exerted_attack_all_damage_%_to_gain_as_fire_% = 0.5",
-        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
-        "Infernal Cry: Effectiveness: 0.055",
-        "Infernal Cry: base_skill_effect_duration = 8000",
-        "Infernal Cry: active_skill_base_area_of_effect_radius = 40",
-        "Infernal Cry: infernal_cry_explosion_delay_ms = 200",
-        "Infernal Cry: movement_speed_+%_final_while_performing_action = -70",
-        "Infernal Cry: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Infernal Cry: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Infernal Cry: warcry_empowers_per_X_monster_power = 10",
-        "Infernal Cry: warcry_empowers_per_X_monster_power_mp_cap = 50",
-        "Infernal Cry: infernal_cry_exerted_attack_all_damage_%_to_gain_as_fire_% = 30 (level 1) – 49 (level 20)",
-        "Infernal Cry: warcry_count_power_from_enemies",
-        "Infernal Cry: can_perform_skill_while_moving",
-        "Infernal Cry: display_statset_no_hit_damage",
-        "Infernal Cry: warcry_minimum_benefit_if_monster_power_present",
-        "Infernal Cry: cannot_cancel_skill_before_contact_point",
-        "The enemy's Corpse violently explodes, dealing Fire damage in an area around it.",
-        "Combust: Effectiveness: 0.055",
-        "Combust: active_skill_base_area_of_effect_radius = 16",
-        "Combust: infernal_cry_explosion_fire_damage_+%_final_per_corpse_power = 10",
-        "Combust: active_skill_base_physical_damage_%_to_convert_to_fire = 100",
-        "Combust: base_skill_show_average_damage_instead_of_dps",
-        "Combust: damage_cannot_be_reflected",
-        "Combust: is_area_damage",
-        "Combust: triggered_by_infernal_cry",
-        "Combust: triggerable_in_any_set"
+        "Cast Time: 0.8s",
+        "Cost: (19-85) Mana",
+        "Cooldown: 8s",
+        "Empowers one Attack per 10 enemy Power in\nrange, counting up to 50 Power",
+        "Empowered Attacks Gain (30-49)% of damage as extra Fire damage",
+        "Warcry radius is 4 metres",
+        "Destabilises Enemies for 8 seconds",
+        "[Combust] Attack Damage: 50–181%",
+        "[Combust] Converts 100% of Physical damage to Fire damage",
+        "[Combust] Deals 10% more Fire Damage per 1 Power of exploding Corpse",
+        "[Combust] Explosion radius is 1.6 metres",
+        "Quality (0–20%): Empowered Attacks Gain (0-10)% of damage as extra Fire damage"
       ]
     }
   },
@@ -2902,19 +2472,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lightning",
         "Duration"
       ],
       "summary": "Supports damaging Skills you use or Trigger yourself. Shocking or Electrocuting targets with Supported Skills imbues your damage with Lightning damage for a short time.",
       "stats": [
         "Tier: 1",
-        "Requires Skill Types: Hit",
-        "Adds Skill Types: Duration",
-        "Excludes Skill Types: UsedByProxy, Persistent",
-        "Effectiveness: 0.055",
-        "support_innervate_buff_grant_%_added_lightning_attack_damage = 25",
-        "support_innervate_buff_base_duration_ms = 5000",
-        "support_innervate_chance_to_shock_+%_final = -50"
+        "Gain 25% of Damage as Lightning Damage for 5 seconds on Shocking or Electrocuting targets with Supported Skills",
+        "Supported Skills have 50% less chance to Shock"
       ]
     }
   },
@@ -2929,21 +2495,17 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lineage",
         "Attack",
         "Melee"
       ],
       "summary": "Supports Skills which create fissures in the ground, causing them to create many additional fissures at the cost of damage, speed, and area of effect.",
       "stats": [
-        "Requires Skill Types: CreatesFissure",
-        "Effectiveness: 0.055",
-        "base_number_of_additional_fissures = 3",
-        "support_additional_fissures_damage_+%_final = -20",
-        "support_additional_fissures_skill_speed_+%_final = -20",
-        "support_upheaval_area_of_effect_+%_final = -30",
-        "As King Kaom delved further into Wraeclast, so, too, did he",
-        "draw closer to the Beast. One night, in a nightmarish fit, he",
-        "swung his axe at his own men, slaughtering hundreds."
+        "Supported Skills create 3 additional fissures",
+        "Supported Skills deal 20% less Damage",
+        "Supported Skills have 20% less Skill Speed",
+        "Supported Skills have 30% less Area of Effect"
       ]
     }
   },
@@ -2958,6 +2520,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Melee",
         "Slam",
         "AoE",
@@ -2968,27 +2531,16 @@
       "stats": [
         "Tier: 7",
         "Weapon: One Hand Mace, Two Hand Mace",
-        "Cast Time: 1.4",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 14 (level 1) – 97 (level 20)",
-        "Quality: active_skill_damage_+%_final_vs_fully_broken_armour = 1",
-        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
-        "Effectiveness: 0.09272",
-        "broken_armour_consume_art_variation = 1",
-        "melee_conditional_step_distance = 5",
-        "moving_melee_conditional_step_distance = 15",
-        "skill_added_attack_time_by_distance_ms = 500",
-        "leap_slam_animation_distance_threshold = 30",
-        "active_skill_consume_enemy_fully_broken_armour_to_gain_hit_damage_stun_multiplier_+% = 500",
-        "active_skill_base_area_of_effect_radius = 25",
-        "active_skill_damage_+%_final_while_dual_wielding = -30",
-        "skill_minimum_use_time_ms = 650",
-        "active_skill_hit_damage_stun_multiplier_+%_final = 50 (level 1) – 88 (level 20)",
-        "is_area_damage",
-        "leap_slam_always_knockback_within_range",
-        "base_skill_show_average_damage_instead_of_dps",
-        "cannot_break_armour",
-        "display_skill_hits_with_both_weapons_when_dual_wielding"
+        "Cast Time: 1.4s",
+        "Cost: (14-97) Mana",
+        "Attack Damage: 110–449%",
+        "Up to +0.5 seconds to Attack Time based on distance travelled",
+        "Minimum Use Time is 0.65 seconds",
+        "(50-88)% more Stun buildup",
+        "While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "Impact radius is 2.5 metres",
+        "Consumes Fully Broken Armour on enemies to cause 500% more Stun buildup",
+        "Quality (0–20%): (0-20)% more damage against targets with Fully Broken Armour"
       ]
     }
   },
@@ -3003,6 +2555,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Spell",
         "Attack",
         "Trigger",
@@ -3014,36 +2567,14 @@
       "summary": "Supports Skills which Hit. When those skills deal Lightning damage with Hits they will Trigger Living Lightning to summon bolts of living electricity that use the Matching Living Bolt skill several times. Targets will not directly engage these bolts of lightning, and can pass through them. Cannot Support Skills used by Minions.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: Hit",
-        "Living Lightning II: Effectiveness: 0.055",
-        "Living Lightning II: supported_skill_triggers_living_lightning_on_dealing_lightning_damage",
-        "Summons a Living Lightning which uses the Matching Living Bolt skill.",
-        "Living Lightning: Effectiveness: 0.055",
-        "Living Lightning: base_skill_effect_duration = 30000",
-        "Living Lightning: base_number_of_living_lightning_allowed = 8",
-        "Living Lightning: living_lightning_maximum_number_of_attacks = 3",
-        "Living Lightning: triggerable_in_any_set",
-        "Living Lightning: skill_triggered_by_support_which_grants_it",
-        "Teleports through a target by becoming a Chaining beam that deals Lightning Attack Damage.",
-        "Living Bolt (Attack): Effectiveness: 0.055",
-        "Living Bolt (Attack): living_lightning_beam_attack_time_ms = 140",
-        "Living Bolt (Attack): number_of_chains = 3",
-        "Living Bolt (Attack): active_skill_base_physical_damage_%_to_convert_to_lightning = 100",
-        "Living Bolt (Attack): is_source_of_chaining_lightning_damage",
-        "Summons a Living Lightning which uses the Matching Living Bolt skill.",
-        "Living Lightning: Effectiveness: 0.055",
-        "Living Lightning: base_skill_effect_duration = 30000",
-        "Living Lightning: base_number_of_living_lightning_allowed = 8",
-        "Living Lightning: living_lightning_maximum_number_of_attacks = 3",
-        "Living Lightning: triggerable_in_any_set",
-        "Living Lightning: skill_triggered_by_support_which_grants_it",
-        "Teleports through a target by becoming a Chaining beam that deals Lightning Spell Damage.",
-        "Living Bolt (Spell): Effectiveness: 0.13",
-        "Living Bolt (Spell): living_lightning_beam_attack_time_ms = 140",
-        "Living Bolt (Spell): number_of_chains = 3",
-        "Living Bolt (Spell): spell_minimum_base_lightning_damage = 1",
-        "Living Bolt (Spell): spell_maximum_base_lightning_damage = 2",
-        "Living Bolt (Spell): is_source_of_chaining_lightning_damage"
+        "Supported Skill Triggers Living Lightning on dealing Lightning Damage Hits",
+        "[Living Lightning] Living Lightning duration is 30 seconds",
+        "[Living Lightning] Limit 8 Living Lightnings",
+        "[Living Lightning] Living Lightnings disperse after 3 Bolts",
+        "[Living Bolt (Attack)] Converts 100% of Physical damage to Lightning damage",
+        "[Living Bolt (Attack)] Chains 3 times",
+        "[Living Bolt (Spell)] Deals 1 to 2 Lightning Damage",
+        "[Living Bolt (Spell)] Chains 3 times"
       ]
     }
   },
@@ -3077,6 +2608,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Projectile",
         "AoE",
         "Grenade",
@@ -3087,67 +2619,28 @@
       "stats": [
         "Tier: 9",
         "Weapon: Crossbow",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 9 (level 1) – 60 (level 20)",
-        "Quality: base_cooldown_speed_+% = 1",
-        "Alt Quality: skill_base_oil_exposure_-_to_total_elemental_resistance = 0.5",
-        "Primary Grenade: Effectiveness: 0.055",
-        "Primary Grenade: action_allowed_queue_time_override_ms = 1000",
-        "Primary Grenade: ground_oil_art_variation = 2000",
-        "Primary Grenade: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Primary Grenade: base_skill_detonation_time = 1600",
-        "Primary Grenade: base_secondary_skill_effect_duration = 6000",
-        "Primary Grenade: movement_speed_+%_final_while_performing_action = -70",
-        "Primary Grenade: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Primary Grenade: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Primary Grenade: skill_base_oil_movement_speed_+%_final_to_apply = -40",
-        "Primary Grenade: skill_base_oil_exposure_-_to_total_elemental_resistance = 30",
-        "Primary Grenade: fixed_projectile_spread = 30",
-        "Primary Grenade: active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles = 15",
-        "Primary Grenade: crossbow_barrage_attack_time_ratio_% = 30",
-        "Primary Grenade: subsequent_barraging_projectile_random_angle_based_on_distance_to_target_location_% = 60",
-        "Primary Grenade: active_skill_base_area_of_effect_radius = 20 (level 1) – 26 (level 20)",
-        "Primary Grenade: base_is_projectile",
-        "Primary Grenade: projectile_ballistic_angle_from_reference_event",
-        "Primary Grenade: projectile_uses_contact_position",
-        "Primary Grenade: is_area_damage",
-        "Primary Grenade: action_can_be_used_in_aiming_stance",
-        "Primary Grenade: ballistic_projectiles_always_bounce",
-        "Primary Grenade: can_perform_skill_while_moving",
-        "Primary Grenade: projectile_uses_contact_direction",
-        "Primary Grenade: base_skill_show_average_damage_instead_of_dps",
-        "Primary Grenade: projectiles_cannot_fork",
-        "Primary Grenade: projectiles_crossbow_barrage",
-        "Primary Grenade: crossbow_barrage_uses_manual_cooldown_each_time",
-        "Oil Ground: Effectiveness: 0.055",
-        "Oil Ground: action_allowed_queue_time_override_ms = 1000",
-        "Oil Ground: ground_oil_art_variation = 2000",
-        "Oil Ground: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Oil Ground: base_skill_detonation_time = 1600",
-        "Oil Ground: base_secondary_skill_effect_duration = 6000",
-        "Oil Ground: movement_speed_+%_final_while_performing_action = -70",
-        "Oil Ground: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Oil Ground: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Oil Ground: skill_base_oil_movement_speed_+%_final_to_apply = -40",
-        "Oil Ground: skill_base_oil_exposure_-_to_total_elemental_resistance = 30",
-        "Oil Ground: fixed_projectile_spread = 30",
-        "Oil Ground: active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles = 15",
-        "Oil Ground: skill_main_hand_total_attack_fire_damage_permyriad_to_add_as_unscalable_damage_to_oil_ground_ignite = 15000",
-        "Oil Ground: active_skill_base_physical_damage_%_to_convert_to_fire = 100",
-        "Oil Ground: active_skill_base_area_of_effect_radius = 20 (level 1) – 26 (level 20)",
-        "Oil Ground: base_is_projectile",
-        "Oil Ground: projectile_ballistic_angle_from_reference_event",
-        "Oil Ground: projectile_uses_contact_position",
-        "Oil Ground: is_area_damage",
-        "Oil Ground: action_can_be_used_in_aiming_stance",
-        "Oil Ground: ballistic_projectiles_always_bounce",
-        "Oil Ground: can_perform_skill_while_moving",
-        "Oil Ground: projectile_uses_contact_direction",
-        "Oil Ground: base_skill_show_average_damage_instead_of_dps",
-        "Oil Ground: projectiles_cannot_fork",
-        "Oil Ground: projectiles_crossbow_barrage",
-        "Oil Ground: display_statset_no_hit_damage"
+        "Cast Time: 1s",
+        "Cost: (9-60) Mana",
+        "Cooldown: 4s",
+        "Attack Damage: 408%",
+        "Attack Speed: 75% of base",
+        "Detonation Time is 1.6 seconds",
+        "Spends a Cooldown use per Projectile fired",
+        "Projectiles cannot Fork",
+        "Oil Slows enemy movement speed by 40%",
+        "Oil applies Exposure, lowering Total\nElemental Resistances by 30%",
+        "Damage and Oil spray radius is (2-2.6) metres",
+        "Oil Duration is 6 seconds",
+        "[Oil Ground] Attack Damage: 408%",
+        "[Oil Ground] Detonation Time is 1.6 seconds",
+        "[Oil Ground] Converts 100% of Physical damage to Fire damage",
+        "[Oil Ground] Once Ignited, Oil Ground adds 150% of this Attack's Fire Damage as unscalable Damage to the Ignite",
+        "[Oil Ground] Projectiles cannot Fork",
+        "[Oil Ground] Oil Slows enemy movement speed by 40%",
+        "[Oil Ground] Oil applies Exposure, lowering Total\nElemental Resistances by 30%",
+        "[Oil Ground] Oil Ground is (2-2.6) metres",
+        "[Oil Ground] Oil Ground Duration is 6 seconds",
+        "Quality (0–20%): (0-20)% increased Cooldown Recovery Rate"
       ]
     }
   },
@@ -3187,6 +2680,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Ammunition",
         "Projectile",
         "AoE",
@@ -3197,51 +2691,17 @@
       "stats": [
         "Tier: 1",
         "Weapon: Crossbow",
-        "Cast Time: 0.8",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0",
-        "Alt Quality: active_skill_reload_speed_+%_final = 5",
-        "Ammunition: Effectiveness: 0.055",
-        "Ammunition: base_number_of_crossbow_bolts = 1",
-        "Ammunition: action_allowed_queue_time_override_ms = 1000",
-        "Ammunition: action_can_be_used_in_aiming_stance",
-        "Ammunition: can_perform_skill_while_moving",
-        "Ammunition: base_deal_no_damage",
-        "Ammunition: display_statset_hide_usage_stats",
-        "Ammunition: can_be_used_instantly_in_any_set",
-        "Fire icy bolts that  fragment in flight, damaging enemies on hit and in a small cone behind their final target. The icy coating on the bolts makes them extremely potent at Freezing enemies. These fragments can Merge.",
-        "Projectile: Effectiveness: 0.055",
-        "Projectile: projectiles_normal_distribution_height_mean = 3",
-        "Projectile: projectiles_normal_distribution_height_standard_deviation = 20",
-        "Projectile: projectiles_normal_distribution_spread_standard_deviation = 14",
-        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Projectile: base_number_of_projectiles = 10",
-        "Projectile: projectile_distance_variance = 10",
-        "Projectile: active_skill_projectile_speed_+%_variation_final = 60",
-        "Projectile: active_skill_base_physical_damage_%_to_convert_to_cold = 80",
-        "Projectile: base_knockback_distance = 100",
-        "Projectile: burst_shot_cone_angle = 40",
-        "Projectile: active_skill_base_area_of_effect_radius = 27",
-        "Projectile: movement_speed_+%_final_while_performing_action = -70",
-        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Projectile: active_skill_hit_damage_freeze_multiplier_+%_final = 200 (level 1) – 504 (level 20)",
-        "Projectile: projectile_base_number_of_targets_to_pierce = 2 (level 1) – 4 (level 20)",
-        "Projectile: active_skill_chill_effect_+%_final = 200 (level 1) – 504 (level 20)",
-        "Projectile: base_is_projectile",
-        "Projectile: projectiles_can_shotgun",
-        "Projectile: has_modular_projectiles_enabled",
-        "Projectile: disable_visual_hit_effect",
-        "Projectile: action_requires_aiming_stance",
-        "Projectile: should_use_additive_aiming_animation",
-        "Projectile: projectile_uses_contact_position",
-        "Projectile: projectile_uses_contact_direction",
-        "Projectile: check_for_targets_between_initiator_and_projectile_source",
-        "Projectile: cannot_cancel_skill_before_contact_point",
-        "Projectile: can_perform_skill_while_moving",
-        "Projectile: base_skill_show_average_damage_instead_of_dps",
-        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Projectile: console_ignore_aim_height_offset"
+        "Cast Time: 0.8s",
+        "+1 Bolt loaded per clip",
+        "[Projectile] Cost: (6-44) Mana",
+        "[Projectile] Attack Damage: 17–49%",
+        "[Projectile] Pierces (2-4) targets",
+        "[Projectile] Converts 80% of Physical damage to Cold damage",
+        "[Projectile] (200-504)% more Magnitude of Chill inflicted",
+        "[Projectile] (200-504)% more Freeze Buildup",
+        "[Projectile] Bolts shatter on impact, dealing Damage in a 2.7 metre cone",
+        "[Projectile] Fires 10 fragments per shot",
+        "[Projectile] Quality (0–20%): Fires (0-2) fragments per shot"
       ]
     }
   },
@@ -3296,6 +2756,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Persistent",
         "Trigger",
         "Duration",
@@ -3305,22 +2766,10 @@
       "stats": [
         "Tier: 8",
         "Weapon: Spear, Bow, Crossbow",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0",
-        "Alt Quality: base_reservation_efficiency_+% = 1",
-        "Projected Mirage: Effectiveness: 0.055",
-        "SupportMirageArcherPlayer: Effectiveness: 0.055",
-        "SupportMirageArcherPlayer: support_lingering_mirage_damage_+%_final = -30",
-        "SupportMirageArcherPlayer: skill_disabled_unless_cloned = 1",
-        "SupportMirageArcherPlayer: cannot_consume_power_frenzy_endurance_charges",
-        "SupportMirageArcherPlayer: minion_treats_windstorms_as_owned_by_owner",
-        "Mirage: Effectiveness: 0.055",
-        "Mirage: base_skill_effect_duration = 5050 (level 1) – 6000 (level 20)",
-        "Mirage: triggered_by_lingering_mirage",
-        "Mirage: hide_minion_frame",
-        "Mirage: quality_display_lingering_mirage_is_gem",
-        "Mirage: base_deal_no_damage_over_time"
+        "Reservation: 60",
+        "Socketed Skills cannot consume Charges",
+        "[Mirage] Mirage duration is (5.05-6) seconds",
+        "[Mirage] Quality (0–20%): +(0-1) seconds to Mirage duration"
       ]
     }
   },
@@ -3340,9 +2789,7 @@
       "summary": "Supports Crossbow Skills, granting them more damage for each bolt Reloaded by that Skill in the last 4 seconds.",
       "stats": [
         "Tier: 4",
-        "Requires Skill Types: CrossbowAmmoSkill, CrossbowSkill",
-        "Effectiveness: 0.055",
-        "support_damage_+%_final_per_crossbow_bolt_reloaded_in_past_4_seconds = 2"
+        "Supported Crossbow Skills deal 2% more Damage for\neach bolt Reloaded by that Skill in the past 4 seconds"
       ]
     }
   },
@@ -3479,21 +2926,16 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lineage",
         "Attack"
       ],
       "summary": "Supports Attacks, granting them Attack speed at the cost of damage or damage at the cost of Attack speed depending on the Weapon Set they are used in. Cannot Support Skills used by Minions.",
       "stats": [
-        "Requires Skill Types: Attack",
-        "Excludes Skill Types: NoAttackOrCastTime, Instant",
-        "Effectiveness: 0.055",
-        "support_rigwald_attack_speed_+%_in_weapon_set_one = 30",
-        "support_rigwald_damage_+%_final_in_weapon_set_one = -15",
-        "support_rigwald_attack_speed_+%_in_weapon_set_two = -10",
-        "support_rigwald_damage_+%_final_in_weapon_set_two = 30",
-        "\"Skothe kept us idle, sitting safe on these islands, while our",
-        "brethren remain slaves. We are one and the same! We must",
-        "fight! So, I bring you his head. I am now your Wolven King!\""
+        "Supported Skills have 30% increased Attack Speed if\nused in Weapon Set I",
+        "Supported Skills deal 15% less Damage if\nused in Weapon Set I",
+        "Supported Skills have 10% reduced Attack Speed if\nused in Weapon Set II",
+        "Supported Skills deal 30% more Damage if\nused in Weapon Set II"
       ]
     }
   },
@@ -3527,6 +2969,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Melee",
         "Slam",
         "AoE"
@@ -3535,51 +2978,18 @@
       "stats": [
         "Tier: 1",
         "Weapon: One Hand Mace, Two Hand Mace",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 14 (level 1) – 96 (level 20)",
-        "Quality: active_skill_stun_threshold_+%_while_performing_action = 5",
-        "Alt Quality: active_skill_area_of_effect_+%_final = 1",
-        "Rolling Slam: Effectiveness: 0.09272",
-        "Rolling Slam: melee_conditional_step_distance = 15",
-        "Rolling Slam: attack_maximum_action_distance_+ = 20",
-        "Rolling Slam: totemified_rolling_slam_attack_maximum_action_distance_+ = 36",
-        "Rolling Slam: dps_display_statset_index = 1",
-        "Rolling Slam: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "Rolling Slam: cascade_aftershock_additional_offset_distance = 10",
-        "Rolling Slam: is_area_damage",
-        "Rolling Slam: base_skill_show_average_damage_instead_of_dps",
-        "Rolling Slam: console_do_not_cancel_from_turn_angle",
-        "Rolling Slam: base_deal_no_damage",
-        "Rolling Slam: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "First Slam: Effectiveness: 0.09272",
-        "First Slam: melee_conditional_step_distance = 15",
-        "First Slam: attack_maximum_action_distance_+ = 20",
-        "First Slam: totemified_rolling_slam_attack_maximum_action_distance_+ = 36",
-        "First Slam: dps_display_statset_index = 1",
-        "First Slam: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "First Slam: cascade_aftershock_additional_offset_distance = 10",
-        "First Slam: active_skill_base_area_of_effect_radius = 14",
-        "First Slam: active_skill_hit_damage_stun_multiplier_+%_final = 50",
-        "First Slam: is_area_damage",
-        "First Slam: base_skill_show_average_damage_instead_of_dps",
-        "First Slam: console_do_not_cancel_from_turn_angle",
-        "First Slam: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "First Slam: display_statset_hide_usage_stats",
-        "Second Slam: Effectiveness: 0.09272",
-        "Second Slam: melee_conditional_step_distance = 15",
-        "Second Slam: attack_maximum_action_distance_+ = 20",
-        "Second Slam: totemified_rolling_slam_attack_maximum_action_distance_+ = 36",
-        "Second Slam: dps_display_statset_index = 1",
-        "Second Slam: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "Second Slam: cascade_aftershock_additional_offset_distance = 10",
-        "Second Slam: active_skill_base_secondary_area_of_effect_radius = 18",
-        "Second Slam: active_skill_damage_+%_final_against_heavy_stunned_enemies = 50",
-        "Second Slam: is_area_damage",
-        "Second Slam: base_skill_show_average_damage_instead_of_dps",
-        "Second Slam: console_do_not_cancel_from_turn_angle",
-        "Second Slam: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "Second Slam: display_statset_hide_usage_stats"
+        "Cast Time: 1s",
+        "Cost: (14-96) Mana",
+        "While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "[First Slam] Attack Damage: 75–272%",
+        "[First Slam] 50% more Stun buildup",
+        "[First Slam] While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "[First Slam] Impact radius is 1.4 metres",
+        "[Second Slam] Attack Damage: 150–543%",
+        "[Second Slam] 50% more Damage against Heavy Stunned Enemies",
+        "[Second Slam] While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "[Second Slam] Impact radius is 1.8 metres",
+        "Quality (0–20%): (0-100)% increased Stun Threshold while using Skill"
       ]
     }
   },
@@ -3614,6 +3024,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Persistent",
         "Physical",
         "Duration"
@@ -3621,17 +3032,13 @@
       "summary": "While active, uses fragments of armour scavenged from enemies to bolster your own. Fully Breaking an enemy's Armour grants you stacks of Scavenged Plating for a duration based on the enemy's Rarity, and you gain Armour and Thorns per stack. Normal enemies grant 1 stack, Magic enemies grant 2 stacks, Rare enemies grant 5 stacks and Unique enemies grant 10 stacks.",
       "stats": [
         "Tier: 4",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: base_skill_effect_duration = 100",
-        "Alt Quality: scavenged_plating_armour_+%_final_per_stack = 0.05",
-        "Effectiveness: 0.2735",
-        "base_skill_effect_duration = 8000",
-        "scavenged_plating_maximum_stacks_display = 10",
-        "scavenged_plating_armour_+%_final_per_stack = 4",
-        "scavenged_plating_thorns_minimum_physical_damage = 2 (level 1) – 43 (level 20)",
-        "scavenged_plating_thorns_maximum_physical_damage = 2 (level 1) – 64 (level 20)",
-        "base_deal_no_damage"
+        "Cast Time: 1s",
+        "Reservation: 30",
+        "Scavenged Plating duration is 8 seconds",
+        "4% more Armour per Scavenged Plating",
+        "Maximum 10 Scavenged Plating",
+        "(2-43) to (2-64) Thorns per Scavenged Plating",
+        "Quality (0–20%): +(0-2) seconds to Scavenged Plating duration"
       ]
     }
   },
@@ -3646,6 +3053,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Blocking",
         "Attack",
         "Melee",
         "AoE",
@@ -3657,60 +3065,26 @@
       "stats": [
         "Tier: 3",
         "Weapon: Armoured Shield",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "ManaPerMinute Cost: 432 (level 1) – 2921 (level 20)",
-        "Quality: base_additional_damage_from_distance_+%_final = 2",
-        "Alt Quality: shield_charge_extra_distance = 1.5",
-        "Area of Effect: Effectiveness: 0.2735",
-        "Area of Effect: active_skill_base_area_of_effect_radius = 24",
-        "Area of Effect: base_minimum_channel_time_ms = 1300",
-        "Area of Effect: shield_charge_base_movement_speed = 90",
-        "Area of Effect: shield_charge_extra_distance = 80",
-        "Area of Effect: shield_charge_acceleration_duration_ms = 0",
-        "Area of Effect: shield_charge_hit_damage_stun_multiplier_when_fully_charged_+%_final = 400",
-        "Area of Effect: active_skill_on_start_gain_pushiness_+ = 10",
-        "Area of Effect: shield_charge_pushiness_+_while_fully_charged = -30",
-        "Area of Effect: shield_charge_pushiness_+_while_decelerating = -10",
-        "Area of Effect: base_additional_damage_from_distance_+%_final = 100",
-        "Area of Effect: off_hand_weapon_minimum_physical_damage = 3 (level 1) – 85 (level 20)",
-        "Area of Effect: off_hand_weapon_maximum_physical_damage = 5 (level 1) – 128 (level 20)",
-        "Area of Effect: off_hand_minimum_added_physical_damage_per_15_shield_armour = 3",
-        "Area of Effect: off_hand_maximum_added_physical_damage_per_15_shield_armour = 5",
-        "Area of Effect: base_movement_velocity_+% = 0",
-        "Area of Effect: is_area_damage",
-        "Area of Effect: attack_is_melee_override",
-        "Area of Effect: base_skill_show_average_damage_instead_of_dps",
-        "Area of Effect: active_block_cannot_be_stunned",
-        "Area of Effect: replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
-        "Area of Effect: display_charge_speed_is_move_speed",
-        "Area of Effect: attack_speed_modifiers_apply_to_over_time_cost",
-        "Collision: Effectiveness: 0.055",
-        "Collision: active_skill_base_area_of_effect_radius = 24",
-        "Collision: shield_charge_base_movement_speed = 90",
-        "Collision: shield_charge_extra_distance = 80",
-        "Collision: shield_charge_acceleration_duration_ms = 0",
-        "Collision: shield_charge_hit_damage_stun_multiplier_when_fully_charged_+%_final = 400",
-        "Collision: active_skill_on_start_gain_pushiness_+ = 10",
-        "Collision: shield_charge_pushiness_+_while_fully_charged = -30",
-        "Collision: shield_charge_pushiness_+_while_decelerating = -10",
-        "Collision: base_additional_damage_from_distance_+%_final = 100",
-        "Collision: base_knockback_distance = 900",
-        "Collision: active_skill_hit_damage_stun_multiplier_+%_final = 50",
-        "Collision: off_hand_weapon_minimum_physical_damage = 3 (level 1) – 85 (level 20)",
-        "Collision: off_hand_weapon_maximum_physical_damage = 5 (level 1) – 128 (level 20)",
-        "Collision: off_hand_minimum_added_physical_damage_per_15_shield_armour = 0",
-        "Collision: off_hand_maximum_added_physical_damage_per_15_shield_armour = 0",
-        "Collision: base_movement_velocity_+% = 0",
-        "Collision: off_hand_minimum_added_physical_damage_per_15_shield_armour = 6",
-        "Collision: off_hand_maximum_added_physical_damage_per_15_shield_armour = 8",
-        "Collision: is_area_damage",
-        "Collision: attack_is_melee_override",
-        "Collision: base_skill_show_average_damage_instead_of_dps",
-        "Collision: active_block_cannot_be_stunned",
-        "Collision: replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
-        "Collision: display_charge_speed_is_move_speed",
-        "Collision: attack_speed_modifiers_apply_to_over_time_cost"
+        "Cast Time: 0.6s",
+        "Cost: (7.2-48.7) Mana per second",
+        "Attack Damage: 30–94%",
+        "Critical Strike Chance: 5%",
+        "(3-85) to (5-128) Base Off Hand Physical Damage",
+        "3 to 5 Added Physical Damage per 15 Armour on Shield",
+        "Deals up to an additional +100% more Damage, based on the distance travelled",
+        "Run speed is affected by movement speed modifiers instead of Attack speed modifiers",
+        "Modifiers to Attack speed also affect this Skill's cost",
+        "Impact radius is 2.4 metres",
+        "[Collision] Attack Damage: 70–254%",
+        "[Collision] (3-85) to (5-128) Base Off Hand Physical Damage",
+        "[Collision] Knocks Back Enemies",
+        "[Collision] 6 to 8 Added Physical Damage per 15 Armour on Shield",
+        "[Collision] 50% more Stun buildup",
+        "[Collision] Deals up to an additional +100% more Damage, based on the distance travelled",
+        "[Collision] Run speed is affected by movement speed modifiers instead of Attack speed modifiers",
+        "[Collision] Modifiers to Attack speed also affect this Skill's cost",
+        "[Collision] Impact radius is 2.4 metres",
+        "Quality (0–20%): Deals up to an additional +(0-40)% more Damage, based on the distance travelled"
       ]
     }
   },
@@ -3725,6 +3099,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Melee",
         "AoE",
         "Physical",
@@ -3734,31 +3109,19 @@
       "stats": [
         "Tier: 7",
         "Weapon: Armoured Shield",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 13 (level 1) – 92 (level 20)",
-        "Quality: shield_wall_damage_+%_final_when_slammed = 2",
-        "Alt Quality: active_skill_base_physical_damage_%_to_gain_as_fire = 1",
-        "Effectiveness: 0.2735",
-        "base_skill_effect_duration = 6000",
-        "wall_expand_delay_ms = 40",
-        "active_skill_base_area_of_effect_radius = 40",
-        "active_skill_base_secondary_area_of_effect_radius = 14",
-        "base_number_of_shield_walls_allowed = 2",
-        "shield_wall_damage_+%_final_for_first_500_ms_when_not_killed_by_self = -80",
-        "shield_wall_damage_+%_final_when_slammed = 100",
-        "off_hand_weapon_minimum_physical_damage = 4 (level 1) – 103 (level 20)",
-        "off_hand_weapon_maximum_physical_damage = 6 (level 1) – 155 (level 20)",
-        "wall_maximum_length = 70",
-        "shield_wall_maximum_life = 36 (level 1) – 12714 (level 20)",
-        "off_hand_minimum_added_physical_damage_per_15_shield_armour = 5",
-        "off_hand_maximum_added_physical_damage_per_15_shield_armour = 7",
-        "skill_does_not_pathfind",
-        "is_shield_barricade_segment",
-        "shield_wall_segment_display_stat",
-        "quality_display_shield_wall_is_gem",
-        "replace_off_hand_unarmed_attack_stats_with_shield_wieldable_type",
-        "is_area_damage"
+        "Cast Time: 1s",
+        "Cost: (13-92) Mana",
+        "Attack Damage: 65–235%",
+        "Critical Strike Chance: 5%",
+        "(4-103) to (6-155) Base Off Hand Physical Damage",
+        "5 to 7 Added Physical Damage per 15 Armour on Shield",
+        "80% less damage if destroyed within 0.5 seconds by something other than you",
+        "100% more Damage if destroyed by your Skills",
+        "Explosion length is 4 metres",
+        "Limit 2 active Earthen Shield Walls",
+        "Wall duration is 6 seconds",
+        "Wall Segments have (36-12714) maximum Life",
+        "Quality (0–20%): (0-40)% more Damage if destroyed by your Skills"
       ]
     }
   },
@@ -3773,6 +3136,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Ammunition",
         "Projectile",
         "Lightning",
@@ -3784,77 +3148,17 @@
       "stats": [
         "Tier: 9",
         "Weapon: Crossbow",
-        "Cast Time: 0.6",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0.001",
-        "Alt Quality: base_number_of_crossbow_bolts = 0.1",
-        "Ammunition: Effectiveness: 0.055",
-        "Ammunition: base_number_of_crossbow_bolts = 1",
-        "Ammunition: action_allowed_queue_time_override_ms = 1000",
-        "Ammunition: action_can_be_used_in_aiming_stance",
-        "Ammunition: can_perform_skill_while_moving",
-        "Ammunition: base_deal_no_damage",
-        "Ammunition: display_statset_hide_usage_stats",
-        "Ammunition: quality_display_base_number_of_crossbow_bolts_is_gem",
-        "Ammunition: can_be_used_instantly_in_any_set",
-        "Rapidly fire charged bolts that fragment in flight, releasing damaging pulses upon Hitting an enemy affected by a Lightning Ailment. Can fire a limited number of bursts before needing to Reload. These fragments can Merge.",
-        "Projectile: Effectiveness: 0.055",
-        "Projectile: projectiles_normal_distribution_height_mean = 3",
-        "Projectile: projectiles_normal_distribution_height_standard_deviation = 20",
-        "Projectile: projectiles_normal_distribution_spread_standard_deviation = 14",
-        "Projectile: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Projectile: base_number_of_projectiles = 8",
-        "Projectile: projectile_distance_variance = 10",
-        "Projectile: active_skill_projectile_speed_+%_variation_final = 40",
-        "Projectile: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
-        "Projectile: base_knockback_distance = 100",
-        "Projectile: movement_speed_+%_final_while_performing_action = -70",
-        "Projectile: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Projectile: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Projectile: active_skill_electrocutes_as_though_dealt_damage_+%_final = -100",
-        "Projectile: base_is_projectile",
-        "Projectile: projectiles_can_shotgun",
-        "Projectile: has_modular_projectiles_enabled",
-        "Projectile: action_requires_aiming_stance",
-        "Projectile: should_use_additive_aiming_animation",
-        "Projectile: projectile_uses_contact_position",
-        "Projectile: projectile_uses_contact_direction",
-        "Projectile: check_for_targets_between_initiator_and_projectile_source",
-        "Projectile: cannot_cancel_skill_before_contact_point",
-        "Projectile: disable_visual_hit_effect",
-        "Projectile: can_perform_skill_while_moving",
-        "Projectile: quality_display_base_number_of_crossbow_bolts_is_gem",
-        "Projectile: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Projectile: never_shock",
-        "Pulse: Effectiveness: 0.055",
-        "Pulse: projectiles_normal_distribution_height_mean = 3",
-        "Pulse: projectiles_normal_distribution_height_standard_deviation = 20",
-        "Pulse: projectiles_normal_distribution_spread_standard_deviation = 14",
-        "Pulse: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Pulse: projectile_distance_variance = 10",
-        "Pulse: active_skill_projectile_speed_+%_variation_final = 40",
-        "Pulse: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
-        "Pulse: movement_speed_+%_final_while_performing_action = -70",
-        "Pulse: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Pulse: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Pulse: active_skill_electrocutes_as_though_dealt_damage_+%_final = -100",
-        "Pulse: active_skill_base_physical_damage_%_to_convert_to_lightning = 40",
-        "Pulse: active_skill_base_area_of_effect_radius = 15",
-        "Pulse: shockburst_shards_pulse_area_of_effect_+%_final_per_source_hit_count = 10",
-        "Pulse: base_is_projectile",
-        "Pulse: has_modular_projectiles_enabled",
-        "Pulse: action_requires_aiming_stance",
-        "Pulse: should_use_additive_aiming_animation",
-        "Pulse: projectile_uses_contact_position",
-        "Pulse: projectile_uses_contact_direction",
-        "Pulse: check_for_targets_between_initiator_and_projectile_source",
-        "Pulse: cannot_cancel_skill_before_contact_point",
-        "Pulse: can_perform_skill_while_moving",
-        "Pulse: quality_display_base_number_of_crossbow_bolts_is_gem",
-        "Pulse: precise_cursor_targeting_uses_contact_point_height_offset",
-        "Pulse: never_shock",
-        "Pulse: is_area_damage",
-        "Pulse: display_statset_hide_usage_stats"
+        "Cast Time: 0.6s",
+        "1 Bolt loaded per clip",
+        "[Projectile] Cost: (6-35) Mana",
+        "[Projectile] Attack Damage: 15–54%",
+        "[Projectile] Converts 60% of Physical damage to Lightning damage",
+        "[Projectile] Fires 8 Projectiles",
+        "[Projectile] [Pulse] Attack Damage: 13–47%",
+        "[Projectile] [Pulse] Converts 100% of Physical damage to Lightning damage",
+        "[Projectile] [Pulse] Pulse radius is 1.5 metres",
+        "[Projectile] [Pulse] 10% more Area of Effect per Merged fragment that generated the pulse",
+        "[Projectile] Quality (0–20%): Fires +(0-2) Projectiles"
       ]
     }
   },
@@ -3869,6 +3173,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Totem",
         "Melee",
         "Slam",
@@ -3880,39 +3185,18 @@
       "stats": [
         "Tier: 3",
         "Weapon: Any Martial Weapon",
-        "Cast Time: 0.6",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 4 (level 1) – 30 (level 20)",
-        "Quality: base_totem_duration = 200",
-        "Alt Quality: base_number_of_totems_allowed = 0.05",
-        "Totem: Effectiveness: 0.055",
-        "Totem: base_totem_duration = 12000",
-        "Totem: base_totem_range = 80",
-        "Totem: base_number_of_totems_allowed = 1",
-        "Totem: cascade_aftershock_angle_offset_override = 35",
-        "Totem: cascade_aftershock_additional_offset_distance = -5",
-        "Totem: console_cast_on_self_custom_range = 15",
-        "Totem: totem_elemental_resistance_% = 0 (level 1) – 75 (level 20)",
-        "Totem: totem_chaos_resistance_% = 0 (level 1) – 35 (level 20)",
-        "Totem: base_skill_summons_melee_attacking_totems",
-        "Totem: totem_targets_ignoring_action_distance",
-        "Totem: cannot_create_jagged_ground",
-        "Slam: Effectiveness: 0.055",
-        "Slam: active_skill_base_area_of_effect_radius = 30",
-        "Slam: skill_disabled_unless_cloned = 2",
-        "Slam: is_area_damage",
-        "Slam: attack_is_melee_override",
-        "Slam: skill_used_by_totem",
-        "Slam: skill_used_by_melee_totem",
-        "Slam: cannot_create_jagged_ground",
-        "Jagged Ground Eruption: Effectiveness: 0.055",
-        "Jagged Ground Eruption: active_skill_base_area_of_effect_radius = 30",
-        "Jagged Ground Eruption: skill_disabled_unless_cloned = 2",
-        "Jagged Ground Eruption: is_area_damage",
-        "Jagged Ground Eruption: attack_is_melee_override",
-        "Jagged Ground Eruption: skill_used_by_totem",
-        "Jagged Ground Eruption: skill_used_by_melee_totem",
-        "Jagged Ground Eruption: cannot_create_jagged_ground"
+        "Cast Time: 0.6s",
+        "Cost: (4-30) Mana",
+        "Totem duration is 12 seconds",
+        "Limit 1 Totem",
+        "Totem has +75% to all Elemental Resistances",
+        "Totem has +35% to Chaos Resistance",
+        "[Slam] Cost: (4-30) Mana",
+        "[Slam] Attack Damage: 25–66%",
+        "[Slam] Shockwave radius is 3 metres",
+        "[Slam] [Jagged Ground Eruption] Attack Damage: 90–237%",
+        "[Slam] [Jagged Ground Eruption] Shockwave radius is 3 metres",
+        "Quality (0–20%): +(0-4) seconds to Totem duration"
       ]
     }
   },
@@ -3927,6 +3211,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Ammunition",
         "Projectile",
         "AoE",
@@ -3937,57 +3222,21 @@
       "stats": [
         "Tier: 11",
         "Weapon: Crossbow",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: dummy_stat_display_nothing = 0.001",
-        "Alt Quality: base_number_of_crossbow_bolts = 0.1",
-        "Ammunition: Effectiveness: 0.055",
-        "Ammunition: base_number_of_crossbow_bolts = 5",
-        "Ammunition: action_allowed_queue_time_override_ms = 1000",
-        "Ammunition: action_can_be_used_in_aiming_stance",
-        "Ammunition: action_can_be_used_in_upward_aiming_stance",
-        "Ammunition: can_perform_skill_while_moving",
-        "Ammunition: base_deal_no_damage",
-        "Ammunition: display_statset_hide_usage_stats",
-        "Ammunition: quality_display_base_number_of_crossbow_bolts_is_gem",
-        "Ammunition: can_be_used_instantly_in_any_set",
-        "Aims skyward and fires charged bolts that land around the target location, dealing damage and lodging in the ground for a duration. Lightning beams and Detonator Skills will cause these bolts to explode. Can fire a limited number of bolts before needing to Reload.",
-        "Impact: Effectiveness: 0.055",
-        "Impact: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Impact: base_number_of_projectiles = 3",
-        "Impact: siege_cascade_fall_time_ms = 150",
-        "Impact: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
-        "Impact: movement_speed_+%_final_while_performing_action = -70",
-        "Impact: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Impact: active_skill_base_area_of_effect_radius = 8",
-        "Impact: active_skill_base_secondary_area_of_effect_radius = 35",
-        "Impact: base_skill_effect_duration = 10000",
-        "Impact: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Impact: stormblast_bolts_maximum_active_bolt_count = 30",
-        "Impact: base_is_projectile",
-        "Impact: is_area_damage",
-        "Impact: can_perform_skill_while_moving",
-        "Impact: has_modular_projectiles_enabled",
-        "Impact: action_requires_upward_aiming_stance",
-        "Explosion: Effectiveness: 0.055",
-        "Explosion: action_required_target_facing_angle_tolerance_degrees = 90",
-        "Explosion: siege_cascade_fall_time_ms = 150",
-        "Explosion: active_skill_base_physical_damage_%_to_convert_to_lightning = 60",
-        "Explosion: movement_speed_+%_final_while_performing_action = -70",
-        "Explosion: movement_speed_acceleration_+%_per_second_while_performing_action = 160",
-        "Explosion: active_skill_base_area_of_effect_radius = 8",
-        "Explosion: active_skill_base_secondary_area_of_effect_radius = 35",
-        "Explosion: movement_speed_while_performing_action_locked_duration_% = 50",
-        "Explosion: stormblast_bolts_maximum_active_bolt_count = 30",
-        "Explosion: active_skill_base_physical_damage_%_to_convert_to_lightning = 40",
-        "Explosion: active_skill_base_area_of_effect_radius = 8",
-        "Explosion: active_skill_damage_+%_final_if_detonated_by_detonator = 30",
-        "Explosion: base_is_projectile",
-        "Explosion: is_area_damage",
-        "Explosion: can_perform_skill_while_moving",
-        "Explosion: has_modular_projectiles_enabled",
-        "Explosion: action_requires_upward_aiming_stance",
-        "Explosion: display_statset_hide_usage_stats"
+        "Cast Time: 1s",
+        "5 Bolts loaded per clip",
+        "[Impact] Cost: (7-53) Mana",
+        "[Impact] Attack Damage: 20–72%",
+        "[Impact] Converts 60% of Physical damage to Lightning damage",
+        "[Impact] Maximum of 30 active Bolts",
+        "[Impact] Impact radius is 0.8 metres",
+        "[Impact] Fires 3 Bolts",
+        "[Impact] Charged Bolt duration is 10 seconds",
+        "[Impact] [Explosion] Attack Damage: 85–347%",
+        "[Impact] [Explosion] Converts 100% of Physical damage to Lightning damage",
+        "[Impact] [Explosion] 30% more damage when detonated by a Detonator",
+        "[Impact] [Explosion] Maximum of 30 active Bolts",
+        "[Impact] [Explosion] Explosion radius is 1.6 metres",
+        "[Impact] Quality (0–20%): Penetrates (0-20)% Lightning Resistance"
       ]
     }
   },
@@ -4021,6 +3270,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Attack",
         "Melee",
         "Slam",
         "AoE",
@@ -4031,44 +3281,18 @@
       "stats": [
         "Tier: 9",
         "Weapon: One Hand Mace, Two Hand Mace",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Mana Cost: 15 (level 1) – 106 (level 20)",
-        "Quality: accuracy_range_penalty_+% = -2.5",
-        "Alt Quality: sunder_armor_break_extra_magnitude = 0.5",
-        "Wave: Effectiveness: 0.09272",
-        "Wave: sunder_wave_radius_+_per_step = 2",
-        "Wave: sunder_wave_max_steps = 5",
-        "Wave: sunder_shockwave_limit_per_cascade = 7",
-        "Wave: active_skill_area_of_effect_radius_+%_final = 0",
-        "Wave: melee_conditional_step_distance = 11",
-        "Wave: attack_maximum_action_distance_+ = 24",
-        "Wave: active_skill_base_area_of_effect_radius = 9",
-        "Wave: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "Wave: sunder_armor_break_extra_magnitude = 25",
-        "Wave: cascade_aftershock_spacing_area_%_override = 90",
-        "Wave: cascade_aftershock_angle_offset_override = 60",
-        "Wave: is_area_damage",
-        "Wave: base_skill_show_average_damage_instead_of_dps",
-        "Wave: cannot_break_armour",
-        "Wave: skill_effect_duration_is_sundered_armour_duration",
-        "Wave: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "Shockwave: Effectiveness: 0.055",
-        "Shockwave: sunder_shockwave_limit_per_cascade = 7",
-        "Shockwave: active_skill_area_of_effect_radius_+%_final = 0",
-        "Shockwave: melee_conditional_step_distance = 11",
-        "Shockwave: attack_maximum_action_distance_+ = 24",
-        "Shockwave: active_skill_damage_+%_final_while_dual_wielding = -30",
-        "Shockwave: sunder_armor_break_extra_magnitude = 25",
-        "Shockwave: cascade_aftershock_spacing_area_%_override = 90",
-        "Shockwave: cascade_aftershock_angle_offset_override = 60",
-        "Shockwave: active_skill_base_secondary_area_of_effect_radius = 12",
-        "Shockwave: is_area_damage",
-        "Shockwave: base_skill_show_average_damage_instead_of_dps",
-        "Shockwave: cannot_break_armour",
-        "Shockwave: skill_effect_duration_is_sundered_armour_duration",
-        "Shockwave: display_skill_hits_with_both_weapons_when_dual_wielding",
-        "Shockwave: display_statset_hide_usage_stats"
+        "Cast Time: 1s",
+        "Cost: (15-106) Mana",
+        "Attack Damage: 160–653%",
+        "+0.2 metres to wave length for each wave in the Sequence",
+        "While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "Wave length is 0.9 metres",
+        "Wave causes Shockwaves from up to 7 Enemies in each Area",
+        "Inflicts Sundered Armour on hitting\nFully Armour Broken targets, causing 25% additional\nincreased Physical damage taken",
+        "[Shockwave] Attack Damage: 65–265%",
+        "[Shockwave] While Dual Wielding, both weapons Hit separately with 30%\nless damage",
+        "[Shockwave] Shockwave radius is 1.2 metres",
+        "Quality (0–20%): (0-50)% reduced Accuracy penalty based on distance"
       ]
     }
   },
@@ -4083,18 +3307,15 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Minion",
         "Persistent"
       ],
       "summary": "Recruit artillery Minions that take up positions behind you. They will lie in wait for your Command, then fire volleys of arrows at the target location.",
       "stats": [
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: active_skill_minion_damage_+%_final = 1",
-        "Effectiveness: 0.055",
-        "minion_1%_damage_+%_per_X_player_strength = 1",
-        "minion_1%_area_of_effect_+%_per_X_player_dexterity = 3",
-        "skill_desired_amount_override = 1",
-        "display_statset_no_hit_damage"
+        "Minions from this skill have 1% increased Area of Effect\nper 3 of your Dexterity",
+        "Minions from this skill have 1% increased Damage\nper 1 of your Strength",
+        "[Command] Cost: (8-83) Mana",
+        "Quality (0–20%): Minions deal (0-20)% more damage"
       ]
     }
   },
@@ -4196,6 +3417,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Buff",
         "Persistent",
         "Lightning",
         "Cold",
@@ -4204,17 +3426,10 @@
       "summary": "Become attuned to all Elements building up Fire, Cold and Lightning Affinity based off the highest Elemental Damage type dealt by your Hits. Your Elemental Damage is enhanced the more Affinity of any type you have.",
       "stats": [
         "Tier: 14",
-        "Cast Time: 0",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: trinity_skill_speed_+%_while_all_resonance_is_at_least_250_to_grant = 0.75",
-        "Alt Quality: trinity_%_physical_damage_to_convert_to_random_element_granted = 1",
-        "Effectiveness: 0.055",
-        "trinity_resonance_decay_delay_ms = 8000",
-        "trinity_resonance_loss_per_second = 10",
-        "trinity_loss_per_hit = 3",
-        "trinity_damage_+%_final_to_grant_per_50_resonance = 1 (level 1) – 6 (level 20)",
-        "trinity_resonance_to_grant = 5 (level 1) – 13 (level 20)",
-        "quality_display_trinity_is_gem"
+        "Reservation: 100",
+        "(1-6)% more Elemental Damage per 30 Affinity of any type",
+        "On dealing Elemental Damage with a Hit, gain (5-13) Affinity of the highest Elemental Damage type and lose 3 Affinity of the other types",
+        "Quality (0–20%): (0-15)% increased Skill Speed while total Affinity at least 250"
       ]
     }
   },
@@ -4239,16 +3454,12 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Support",
         "Lineage"
       ],
       "summary": "Supports Skills which have levels, granting them many additional levels as long as exactly one other Support Gem is Supporting the Skill.",
       "stats": [
-        "Excludes Skill Types: SingleLevelSkill",
-        "Effectiveness: 0.055",
-        "supported_active_skill_gem_level_+_if_one_other_support = 2",
-        "Day and night, his priests followed each of the Kalguuran",
-        "heroes. When Medved disappeared, Uhtred grew even more",
-        "paranoid. Now, only two remained... Olroth and Vorana."
+        "+2 to level of Supported Skills if exactly one other Support is modifying them"
       ]
     }
   },
@@ -4282,6 +3493,7 @@
     "pob_node_id": null,
     "detail": {
       "tags": [
+        "Banner",
         "Buff",
         "Persistent",
         "AoE",
@@ -4292,25 +3504,17 @@
       "summary": "While active, Attacking enemies builds Glory. When you have maximum Glory, you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Attack damage, Attack speed and Accuracy.",
       "stats": [
         "Tier: 4",
-        "Cast Time: 1",
-        "Level Requirement: 0 (level 1) – 90 (level 20)",
-        "Quality: base_reservation_efficiency_+% = 0.5",
-        "Alt Quality: active_skill_area_of_effect_+%_final = 1.5",
-        "War Banner: Effectiveness: 0.055",
-        "War Banner: base_deal_no_damage",
-        "War Banner: display_statset_hide_usage_stats",
-        "War Banner: Effectiveness: 0.055",
-        "War Banner: active_skill_requires_X_glory = 100",
-        "War Banner: active_skill_generates_mp_%_glory_per_attack_hit = 100",
-        "War Banner: glory_generated_from_unique_monsters_+%_final = -50",
-        "War Banner: base_skill_effect_duration = 10000",
-        "War Banner: base_skill_buff_attack_damage_+%_final_to_apply = 25",
-        "War Banner: base_skill_buff_banner_accuracy_+%_to_apply = 50",
-        "War Banner: base_skill_buff_banner_attack_speed_+%_to_apply = 25",
-        "War Banner: active_skill_base_area_of_effect_radius = 45 (level 1) – 61 (level 20)",
-        "War Banner: can_perform_skill_while_moving",
-        "War Banner: base_deal_no_damage",
-        "War Banner: active_skill_can_generate_glory_even_if_an_instance_of_this_skill_is_active"
+        "Cast Time: 1s",
+        "Reservation: 30",
+        "This skill generates 50% less Glory from Unique Monsters",
+        "Requires 100 Glory to use",
+        "This skill generates 100% of Monster Power as Glory when you Hit with an Attack",
+        "Banner Aura radius is (4.5-6.1) metres",
+        "Aura grants 25% more Attack damage",
+        "Aura grants 50% increased Accuracy Rating",
+        "Aura grants 25% increased Attack Speed",
+        "Banner duration is 10 seconds",
+        "Quality (0–20%): (0-10)% increased Reservation Efficiency"
       ]
     }
   },
