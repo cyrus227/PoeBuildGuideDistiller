@@ -93,6 +93,9 @@ def assemble(out_dir, data_dir, site_dir, prices_file):
     tree_path = data_dir / "tree.json"
     if tree_path.is_file():
         shutil.copy2(tree_path, data_out / "tree.json")
+    keywords_path = data_dir / "keywords.json"
+    if keywords_path.is_file():
+        shutil.copy2(keywords_path, data_out / "keywords.json")
     for sub in ("icons", "sources"):
         src = data_dir / sub
         if src.is_dir():

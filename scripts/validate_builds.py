@@ -391,11 +391,31 @@ def run(data_dir, schema_dir):
         check_build(build, label, build_file.name, data_dir, entities,
                     schemas["build"], errors, warnings)
 
+    keywords_path = data_dir / "keywords.json"
+    keywords = []
+    if keywords_path.is_file():
+        keywords_schema = load_schema(schema_dir, "keywords")
+        keywords = load_json(keywords_path, errors, "keywords")
+        if keywords is not None:
+            validate(keywords, keywords_schema, "keywords", errors)
+        if not isinstance(keywords, list):
+            keywords = []
+        seen_keyword_ids = set()
+        for index, keyword in enumerate(keywords):
+            if not isinstance(keyword, dict):
+                continue
+            keyword_id = keyword.get("id")
+            if keyword_id in seen_keyword_ids:
+                errors.append(
+                    f"keywords[{index}]: duplicate keyword id {keyword_id!r}")
+            seen_keyword_ids.add(keyword_id)
+
     for warning in warnings:
         print(f"WARNING: {warning}")
     for error in errors:
         print(f"ERROR: {error}")
-    print(f"Validated meta, {len(entities)} entities, {len(build_files)} builds: "
+    print(f"Validated meta, {len(entities)} entities, {len(build_files)} builds, "
+          f"{len(keywords)} keywords: "
           f"{len(errors)} errors, {len(warnings)} warnings")
     return 1 if errors else 0
 
