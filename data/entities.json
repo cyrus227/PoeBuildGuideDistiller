@@ -4350,5 +4350,980 @@
         "Warcries do not expend their Cooldown when used"
       ]
     }
+  },
+  {
+    "id": "notable:overwhelm",
+    "name": "Overwhelm",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Overwhelm",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 25513,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "15% increased Stun Buildup",
+        "25% increased Damage with Two Handed Weapons"
+      ]
+    }
+  },
+  {
+    "id": "notable:unexpected-finesse",
+    "name": "Unexpected Finesse",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Unexpected_Finesse",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 31189,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% increased Attack Damage",
+        "30% increased Accuracy Rating while moving"
+      ]
+    }
+  },
+  {
+    "id": "notable:flash-storm",
+    "name": "Flash Storm",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Flash_Storm",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 12337,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "30% increased chance to Shock",
+        "Damage Penetrates 15% Lightning Resistance"
+      ]
+    }
+  },
+  {
+    "id": "notable:lightning-rod",
+    "name": "Lightning Rod",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Lightning_Rod",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 44566,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "30% chance for Lightning Damage with Hits to be Lucky"
+      ]
+    }
+  },
+  {
+    "id": "notable:blurred-motion",
+    "name": "Blurred Motion",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Blurred_Motion",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 42177,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "5% increased Attack Speed",
+        "10% increased Accuracy Rating",
+        "30% increased Evasion Rating while moving"
+      ]
+    }
+  },
+  {
+    "id": "notable:giantslayer",
+    "name": "Giantslayer",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Giantslayer",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 9020,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "30% increased Damage with Hits against Rare and Unique Enemies",
+        "30% increased chance to inflict Ailments against Rare or Unique Enemies"
+      ]
+    }
+  },
+  {
+    "id": "notable:battle-trance",
+    "name": "Battle Trance",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Battle_Trance",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 37276,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "+8 to Maximum Rage"
+      ]
+    }
+  },
+  {
+    "id": "notable:strong-chin",
+    "name": "Strong Chin",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Strong_Chin",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 10998,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain Stun Threshold equal to the lowest of Evasion and Armour on your Helmet",
+        "25% increased Armour and Evasion Rating"
+      ]
+    }
+  },
+  {
+    "id": "notable:spray-and-pray",
+    "name": "Spray and Pray",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Spray_and_Pray",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 23736,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% reduced Accuracy Rating while moving",
+        "50% increased Attack Damage while moving",
+        "5% reduced Movement Speed Penalty from using Skills while moving"
+      ]
+    }
+  },
+  {
+    "id": "notable:sitting-duck",
+    "name": "Sitting Duck",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Sitting_Duck",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 12906,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "40% increased Attack Damage against Maimed Enemies",
+        "Enemies are Maimed for 4 seconds after becoming Unpinned"
+      ]
+    }
+  },
+  {
+    "id": "notable:pin-their-motivation",
+    "name": "Pin their Motivation",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Pin_their_Motivation",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 4447,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% increased Pin Duration",
+        "Enemies Pinned by you cannot deal Critical Hits"
+      ]
+    }
+  },
+  {
+    "id": "notable:smash",
+    "name": "Smash",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Smash",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 45363,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% increased Melee Damage",
+        "40% increased Melee Damage against Heavy Stunned enemies"
+      ]
+    }
+  },
+  {
+    "id": "notable:blood-rush",
+    "name": "Blood Rush",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Blood_Rush",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 39083,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "6% increased Skill Speed",
+        "6% of Skill Mana Costs Converted to Life Costs"
+      ]
+    }
+  },
+  {
+    "id": "notable:beef",
+    "name": "Beef",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Beef",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 25482,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "+25 to Strength"
+      ]
+    }
+  },
+  {
+    "id": "notable:admonisher",
+    "name": "Admonisher",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Admonisher",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 35876,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "25% increased Warcry Speed",
+        "25% increased Warcry Cooldown Recovery Rate"
+      ]
+    }
+  },
+  {
+    "id": "notable:burning-strikes",
+    "name": "Burning Strikes",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Burning_Strikes",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 6544,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain 12% of Physical Damage as Extra Fire Damage"
+      ]
+    }
+  },
+  {
+    "id": "notable:vocal-empowerment",
+    "name": "Vocal Empowerment",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Vocal_Empowerment",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 31373,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Warcries Empower an additional Attack"
+      ]
+    }
+  },
+  {
+    "id": "notable:unyielding",
+    "name": "Unyielding",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Unyielding",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 10774,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "15% increased Attack Speed if you've been Hit Recently",
+        "8% reduced Slowing Potency of Debuffs on You"
+      ]
+    }
+  },
+  {
+    "id": "notable:light-on-your-feet",
+    "name": "Light on your Feet",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Light_on_your_Feet",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 55131,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "3% increased Movement Speed",
+        "Immune to Hinder",
+        "Immune to Maim"
+      ]
+    }
+  },
+  {
+    "id": "notable:momentum",
+    "name": "Momentum",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Momentum",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 44765,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Ignore all Movement Penalties from Armour",
+        "5% reduced Slowing Potency of Debuffs on You"
+      ]
+    }
+  },
+  {
+    "id": "notable:jade-heritage",
+    "name": "Jade Heritage",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Jade_Heritage",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 6127,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain a stack of Jade every second",
+        "Grants Skill: Encase in Jade"
+      ]
+    }
+  },
+  {
+    "id": "notable:gem-enthusiast",
+    "name": "Gem Enthusiast",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Gem_Enthusiast",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 32976,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "5% increased Maximum Life if you have at least 10 Red Support Gems Socketed",
+        "5% increased Maximum Mana if you have at least 10 Blue Support Gems Socketed",
+        "5% increased Movement Speed if you have at least 10 Green Support Gems Socketed"
+      ]
+    }
+  },
+  {
+    "id": "notable:pile-on",
+    "name": "Pile On",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Pile_On",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 51129,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "30% increased effect of Fully Broken Armour"
+      ]
+    }
+  },
+  {
+    "id": "notable:irreparable",
+    "name": "Irreparable",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Irreparable",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 22626,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "100% increased Armour Break Duration"
+      ]
+    }
+  },
+  {
+    "id": "notable:crushing-verdict",
+    "name": "Crushing Verdict",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Crushing_Verdict",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 18505,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "5% reduced Attack Speed",
+        "30% increased Stun Buildup",
+        "50% increased Attack Damage"
+      ]
+    }
+  },
+  {
+    "id": "notable:lay-siege",
+    "name": "Lay Siege",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Lay_Siege",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 45599,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "1% increased Damage per 1% Chance to Block"
+      ]
+    }
+  },
+  {
+    "id": "notable:blur",
+    "name": "Blur",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Blur",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 35987,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "4% increased Movement Speed",
+        "20% increased Evasion Rating",
+        "+10 to Dexterity"
+      ]
+    }
+  },
+  {
+    "id": "notable:beastial-skin",
+    "name": "Beastial Skin",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Beastial_Skin",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 59720,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "100% increased Evasion Rating from Equipped Body Armour"
+      ]
+    }
+  },
+  {
+    "id": "notable:catlike-agility",
+    "name": "Catlike Agility",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Catlike_Agility",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 20831,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "25% increased Evasion Rating",
+        "40% increased Evasion Rating if you've Dodge Rolled Recently",
+        "3% reduced Movement Speed Penalty from using Skills while moving"
+      ]
+    }
+  },
+  {
+    "id": "notable:escape-velocity",
+    "name": "Escape Velocity",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Escape_Velocity",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 17854,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "3% increased Movement Speed",
+        "30% increased Evasion Rating"
+      ]
+    }
+  },
+  {
+    "id": "notable:the-quick-fox",
+    "name": "The Quick Fox",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "The_Quick_Fox",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 21349,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "3% increased Movement Speed",
+        "20% increased Deflection Rating while moving"
+      ]
+    }
+  },
+  {
+    "id": "notable:trained-deflection",
+    "name": "Trained Deflection",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Trained_Deflection",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 52180,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Prevent +6% of Damage from Deflected Hits"
+      ]
+    }
+  },
+  {
+    "id": "notable:enduring-deflection",
+    "name": "Enduring Deflection",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Enduring_Deflection",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 42103,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% increased Evasion Rating",
+        "Prevent +3% of Damage from Deflected Hits"
+      ]
+    }
+  },
+  {
+    "id": "notable:avoiding-deflection",
+    "name": "Avoiding Deflection",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Avoiding_Deflection",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 50673,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "-5% to amount of Damage Prevented by Deflection",
+        "20% increased Deflection Rating"
+      ]
+    }
+  },
+  {
+    "id": "notable:inspiring-ally",
+    "name": "Inspiring Ally",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Inspiring_Ally",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 16150,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Increases and Reductions to Companion Damage also apply to you"
+      ]
+    }
+  },
+  {
+    "id": "notable:brother-in-arms",
+    "name": "Brother in Arms",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Brother_in_Arms",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 17600,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Leeching Life from your Hits causes your Companion to also Leech the same amount of Life"
+      ]
+    }
+  },
+  {
+    "id": "notable:sturdy-ally",
+    "name": "Sturdy Ally",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Sturdy_Ally",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 8791,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Companions gain your Strength",
+        "+15 to Strength"
+      ]
+    }
+  },
+  {
+    "id": "notable:unspoken-bond",
+    "name": "Unspoken Bond",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Unspoken_Bond",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 33585,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Companions have +30% to Chaos Resistance",
+        "Companions have +30% to all Elemental Resistances"
+      ]
+    }
+  },
+  {
+    "id": "notable:long-distance-relationship",
+    "name": "Long Distance Relationship",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Long_Distance_Relationship",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 31826,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "30% increased Presence Area of Effect",
+        "Minions have 15% increased Area of Effect"
+      ]
+    }
+  },
+  {
+    "id": "notable:bond-of-the-wolf",
+    "name": "Bond of the Wolf",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Bond_of_the_Wolf",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 5191,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "6% increased Attack Speed",
+        "Companions have 50% chance to gain Onslaught on Kill"
+      ]
+    }
+  },
+  {
+    "id": "notable:bond-of-the-cat",
+    "name": "Bond of the Cat",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Bond_of_the_Cat",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 1448,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Companions have 20% increased Movement Speed",
+        "5% reduced Movement Speed Penalty from using Skills while moving"
+      ]
+    }
+  },
+  {
+    "id": "notable:bond-of-the-ape",
+    "name": "Bond of the Ape",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Bond_of_the_Ape",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 712,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "12% increased Area of Effect",
+        "Companions have 30% increased Area of Effect"
+      ]
+    }
+  },
+  {
+    "id": "notable:bond-of-the-mamba",
+    "name": "Bond of the Mamba",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Bond_of_the_Mamba",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 47853,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain 4% of Physical Damage as extra Chaos Damage",
+        "Companions gain 12% Damage as Extra Chaos Damage"
+      ]
+    }
+  },
+  {
+    "id": "notable:bond-of-the-owl",
+    "name": "Bond of the Owl",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Bond_of_the_Owl",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 52568,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Gain 6% of Damage as Extra Cold Damage",
+        "Companions gain 12% Damage as Extra Cold Damage",
+        "+10 to Intelligence"
+      ]
+    }
+  },
+  {
+    "id": "notable:bond-of-the-viper",
+    "name": "Bond of the Viper",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Bond_of_the_Viper",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 34478,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "16% increased Skill Effect Duration",
+        "Companions have a 10% chance to Poison on Hit",
+        "16% increased Magnitude of Poison you inflict"
+      ]
+    }
+  },
+  {
+    "id": "notable:sic-em",
+    "name": "Sic 'Em",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Sic_Em",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 47088,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Companions deal 60% increased damage against Immobilised enemies"
+      ]
+    }
+  },
+  {
+    "id": "notable:marked-for-sickness",
+    "name": "Marked for Sickness",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Marked_for_Sickness",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 63830,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "Enemies you Mark have 10% reduced Accuracy Rating",
+        "Enemies you Mark take 10% increased Damage"
+      ]
+    }
+  },
+  {
+    "id": "notable:the-spring-hare",
+    "name": "The Spring Hare",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "The_Spring_Hare",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 11774,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "20% chance for Damage of Enemies Hitting you to be Unlucky",
+        "20% chance for Damage with Hits to be Lucky"
+      ]
+    }
+  },
+  {
+    "id": "notable:proficiency",
+    "name": "Proficiency",
+    "name_zh": null,
+    "kind": "notable",
+    "poe2db_slug": "Proficiency",
+    "icon": null,
+    "poe_ninja_name": null,
+    "pob_node_id": 58397,
+    "detail": {
+      "tags": [
+        "Notable"
+      ],
+      "summary": "",
+      "stats": [
+        "+25 to Dexterity"
+      ]
+    }
   }
 ]
